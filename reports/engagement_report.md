@@ -1,10 +1,10 @@
 # Boardwire Engagement Report
 
-Generated: `2026-11-28T12:33:24.710806Z`
+Generated: `2026-11-29T12:46:44.107143Z`
 
 ## Account
 
-- @boardwire.bsky.social: **39** followers (1d: +1, 7d: +3) · following 169 · posts 80 · snapshots 71 · as of `2026-11-28T12:33:11.357395Z`
+- @boardwire.bsky.social: **38** followers (1d: -1, 7d: +1) · following 169 · posts 80 · snapshots 72 · as of `2026-11-29T12:46:31.474112Z`
 
 ## Summary
 
