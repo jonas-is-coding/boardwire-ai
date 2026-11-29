@@ -18066,7 +18066,7 @@
   },
   {
     "id": "91b075b7dfb5",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-26T19:31:38.527305Z",
     "score": 85,
     "reason": "OpenAI released a concrete benchmark tool for drug discovery AI, usable today for model evaluation.",
@@ -18104,11 +18104,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-26T19:31:38.527305Z"
+    "reactivated_at": "2026-11-26T19:31:38.527305Z",
+    "expired_at": "2026-11-29T23:58:12.368052Z"
   },
   {
     "id": "c3c8c0936467",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-26T19:31:38.723826Z",
     "score": 85,
     "reason": "Concrete security finding impacting model deployment. Actionable for builders today to review isolation strategies.",
@@ -18146,11 +18147,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-26T19:31:38.723826Z"
+    "reactivated_at": "2026-11-26T19:31:38.723826Z",
+    "expired_at": "2026-11-29T23:58:12.368052Z"
   },
   {
     "id": "51926d0a85b4",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-27T19:26:34.179665Z",
     "score": 90,
     "reason": "New SDK version with concrete features (Claude Code Admin API settings, structured output perf) for Claude. Ships today.",
@@ -18191,7 +18193,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-27T19:26:34.179665Z"
+    "reactivated_at": "2026-11-27T19:26:34.179665Z",
+    "expired_at": "2026-11-29T23:58:12.368052Z"
   },
   {
     "id": "d6e60634aea2",
@@ -18247,7 +18250,7 @@
   },
   {
     "id": "beae3504ff9e",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-27T19:26:34.301579Z",
     "score": 90,
     "reason": "New SDK version with concrete features for production management and cost control. Passes Ships Test.",
@@ -18287,7 +18290,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-27T19:26:34.301579Z"
+    "reactivated_at": "2026-11-27T19:26:34.301579Z",
+    "expired_at": "2026-11-29T23:58:12.368052Z"
   },
   {
     "id": "f4dc43ca260a",
