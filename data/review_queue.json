@@ -18345,12 +18345,12 @@
   },
   {
     "id": "68cefabbb09a",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-11-27T19:26:29.218394Z",
+    "status": "approved",
+    "created_at": "2026-11-30T00:44:29.633658Z",
     "score": 90,
-    "reason": "New Anthropic Python SDK v2.9.0 released with API for updating Claude Tag Bundle instructions and RBAC improvements.",
-    "proposed_post": "Anthropic Python SDK v2.9.0 adds API to update Claude Tag Bundle instructions. Builders can now programmatically manage Claude's contextual behavior or prompt configurations for specific use cases.",
-    "source_angle": "Anthropic SDK release adds new API for Claude configuration",
+    "reason": "New SDK version with concrete API additions for programmatic control and improved RBAC. Immediately usable.",
+    "proposed_post": "Anthropic Python SDK v2.9.0 adds API for updating Claude Tag Bundle instructions and RBAC improvements. Builders can now programmatically manage Claude's instruction sets and leverage enhanced access control for their applications.",
+    "source_angle": "Anthropic SDK update for Claude instruction management & RBAC",
     "source_item": {
       "title": "Anthropic Python SDK v2.9.0",
       "source": "Anthropic Python SDK Releases",
@@ -18382,10 +18382,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-11-27T22:37:03.114474Z",
-    "defer_count": 2,
-    "original_score": 90,
-    "original_reason": "New Anthropic Python SDK v2.9.0 released with API for updating Claude Tag Bundle instructions and RBAC improvements."
+    "breaking": false,
+    "reactivated_at": "2026-11-30T00:44:29.633658Z"
   },
   {
     "id": "302f539aefe5",
@@ -18429,19 +18427,19 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-11-27T22:37:03.208286Z",
-    "defer_count": 1,
+    "deferred_at": "2026-11-30T00:44:29.898171Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "New version of a core LangChain integration (Ollama) released, actionable for developers."
   },
   {
     "id": "8b828bf9589a",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-11-27T22:36:51.501767Z",
-    "score": 90,
-    "reason": "New Claude Code CLI feature for secure MCP server configuration.",
-    "proposed_post": "Claude Code v2.1.327 adds `claude mcp add-json -` to read server JSON from stdin. This enables more secure MCP server configuration by keeping tokens off the command line for builders.",
-    "source_angle": "Claude Code CLI update for secure MCP server management.",
+    "status": "approved",
+    "created_at": "2026-11-30T00:44:29.723324Z",
+    "score": 95,
+    "reason": "New Claude Code CLI version with a concrete feature for secure MCP server configuration. Directly actionable for builders.",
+    "proposed_post": "Claude Code CLI v2.1.327 adds a new feature for secure MCP server configuration. Builders can now manage Claude Code deployments with enhanced security directly via the CLI.",
+    "source_angle": "Official Claude Code CLI release with new security feature.",
     "source_item": {
       "title": "Claude Code v2.1.327",
       "source": "Claude Code Releases",
@@ -18475,10 +18473,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-11-27T22:37:03.300602Z",
-    "defer_count": 1,
-    "original_score": 90,
-    "original_reason": "New Claude Code CLI feature for secure MCP server configuration."
+    "breaking": false,
+    "reactivated_at": "2026-11-30T00:44:29.723324Z"
   },
   {
     "id": "dcfa575530e8",
@@ -18519,8 +18515,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-11-27T22:37:03.392735Z",
-    "defer_count": 1,
+    "deferred_at": "2026-11-30T00:44:29.810296Z",
+    "defer_count": 2,
     "original_score": 90,
     "original_reason": "New Ollama RC ships batch speculative verification for mlxrunner, directly improving concurrent local LLM inference. Passes Ships Test."
   }

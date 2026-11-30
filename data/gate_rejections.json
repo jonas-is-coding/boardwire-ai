@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-06T19:24:15.770890Z",
-    "stage": "review",
-    "title": "Ollama v0.40.0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-06T19:24:15.926955Z",
-    "stage": "review",
-    "title": "LangChain v1.6.7",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.7",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.6.7'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-06T19:24:16.081364Z",
-    "stage": "review",
-    "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
-    "link": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-07T17:25:09.916964Z",
     "stage": "review",
     "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
@@ -1985,6 +1955,36 @@
     "stage": "review",
     "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
     "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-11-30T00:44:29.975833Z",
+    "stage": "review",
+    "title": "LangChain v1.2.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-tests%3D%3D1.2.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-11-30T00:44:30.053315Z",
+    "stage": "review",
+    "title": "Servers v2.5.0",
+    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-11-30T00:44:30.128728Z",
+    "stage": "review",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
