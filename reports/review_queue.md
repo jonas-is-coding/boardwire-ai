@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-11-30T23:19:15.777105Z` [review] **I built an LLM where Gemini 4 wrote the initial weights as code** — Post is empty; Post lacks a clear claim or insight
+- `2026-11-30T23:19:15.594706Z` [review] **AWS Launches Quick Docs, Sheets and Slides** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T00:44:30.128728Z` [review] **GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T00:44:30.053315Z` [review] **Servers v2.5.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T00:44:29.975833Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-11-24T23:27:37.418661Z` [review] **Managing frontier AI risk: From training to deployment** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-24T23:27:37.313780Z` [review] **Richpanel helps companies automate 50% of support in 30 days** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-24T20:37:13.881408Z` [review] **Advancing chip design with OpenAI models** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-24T20:37:13.704163Z` [review] **LangChain v1.8.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.0'
-- `2026-11-24T20:37:13.524681Z` [review] **vLLM v0.34.1rc0** — Post is empty; Post lacks a clear claim or insight
