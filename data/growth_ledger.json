@@ -2052,6 +2052,70 @@
         "follows @emollick.bsky.social"
       ],
       "followed_at": "2026-11-26T17:53:59.989947Z"
+    },
+    "did:plc:nsdwnmgz5pyhdvisezpx7utr": {
+      "handle": "carrett.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3kl6rt33h2g",
+      "channel": "seed_followers",
+      "score": 2.5,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @rasbt.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-11-30T20:30:56.800689Z"
+    },
+    "did:plc:cparfwjkkdr42ctu4y4umj7k": {
+      "handle": "julian.levhicks.com",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3kl7r5q272g",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @hamel.bsky.social",
+        "follows @rasbt.bsky.social"
+      ],
+      "followed_at": "2026-11-30T20:31:29.645484Z"
+    },
+    "did:plc:2r72trnmgvwiiocjczxvzcdc": {
+      "handle": "ruhmer.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3klam6fb22r",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-11-30T20:31:57.978613Z"
+    },
+    "did:plc:johrx4zvjlf3mpovalc733zg": {
+      "handle": "nmw.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3klbardky2z",
+      "channel": "seed_follows",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "@natolambert.bsky.social follows",
+        "follows @rasbt.bsky.social"
+      ],
+      "followed_at": "2026-11-30T20:32:19.585112Z"
+    },
+    "did:plc:ix2f3msunwk55l5hme3q5swq": {
+      "handle": "ash243x.net",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3klc7fvtp2w",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-11-30T20:32:51.709279Z"
     }
   },
   "runs": [
@@ -2783,6 +2847,25 @@
       ],
       "started_at": "2026-11-26T17:53:59.846008Z",
       "finished_at": "2026-11-26T17:53:59.992404Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 5,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "carrett.bsky.social",
+        "julian.levhicks.com",
+        "ruhmer.bsky.social",
+        "nmw.bsky.social",
+        "ash243x.net"
+      ],
+      "started_at": "2026-11-30T20:30:56.623072Z",
+      "finished_at": "2026-11-30T20:32:51.711224Z"
     }
   ],
   "pinned_thread": {
