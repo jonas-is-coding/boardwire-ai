@@ -1,36 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-07T17:25:10.198012Z",
-    "stage": "review",
-    "title": "vLLM v0.31.1rc0",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.31.1rc0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.31.1rc0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-07T19:51:53.206815Z",
-    "stage": "review",
-    "title": "Helping teens learn, plan, and shape the future of AI",
-    "link": "https://openai.com/index/teens-learn-and-plan",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-07T19:51:53.361802Z",
-    "stage": "review",
-    "title": "Anthropic Python SDK v1.12.0",
-    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.12.0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-07T19:51:53.517124Z",
     "stage": "review",
     "title": "Show HN: NanoMuse – An open-source AI agent for your phone and computer",
@@ -1985,6 +1954,36 @@
     "stage": "review",
     "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
     "link": "https://weights-as-code.pages.dev/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-01T04:35:17.106595Z",
+    "stage": "review",
+    "title": "LangChain v1.2.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.2.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-01T04:35:17.203630Z",
+    "stage": "review",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "link": "https://openai.com/business/customer-stories/hebbia",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-01T04:35:17.300643Z",
+    "stage": "review",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
