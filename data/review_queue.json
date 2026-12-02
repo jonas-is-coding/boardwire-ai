@@ -18345,7 +18345,7 @@
   },
   {
     "id": "68cefabbb09a",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-30T00:44:29.633658Z",
     "score": 90,
     "reason": "New SDK version with concrete API additions for programmatic control and improved RBAC. Immediately usable.",
@@ -18383,7 +18383,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-30T00:44:29.633658Z"
+    "reactivated_at": "2026-11-30T00:44:29.633658Z",
+    "expired_at": "2026-12-02T07:46:36.407772Z"
   },
   {
     "id": "302f539aefe5",
@@ -18434,7 +18435,7 @@
   },
   {
     "id": "8b828bf9589a",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-11-30T00:44:29.723324Z",
     "score": 95,
     "reason": "New Claude Code CLI version with a concrete feature for secure MCP server configuration. Directly actionable for builders.",
@@ -18474,7 +18475,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-11-30T00:44:29.723324Z"
+    "reactivated_at": "2026-11-30T00:44:29.723324Z",
+    "expired_at": "2026-12-02T07:46:36.407772Z"
   },
   {
     "id": "dcfa575530e8",
