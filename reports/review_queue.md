@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-02T12:22:14.829038Z` [review] **Show HN: GoModel – an open-source AI gateway – LiteLLM alternative** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-02T12:22:14.648528Z` [review] **Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-02T12:22:14.464125Z` [review] **Clairic and Clairic-flash are now open-weight** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T07:51:30.445843Z` [review] **Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T07:51:30.266077Z` [review] **vLLM v0.35.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0rc0'
 - `2026-12-02T07:51:30.088756Z` [review] **Anthropic Python SDK v2.16.0** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-11-25T23:02:12.185802Z` [review] **Anthropic Python SDK v2.12.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-25T23:02:12.004533Z` [review] **Simon Willison v2.25** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-25T23:02:11.823697Z` [review] **GPT-6 models demonstrate intrinsic protein-design capabilities** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T23:02:11.642549Z` [review] **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T19:53:39.470286Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T19:53:39.345799Z` [review] **Claude Code v2.1.332** — Post is empty; Post lacks a clear claim or insight

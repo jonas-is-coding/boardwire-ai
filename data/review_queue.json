@@ -18643,8 +18643,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-02T07:51:29.909133Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-02T12:22:14.079562Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Direct release with tangible CLI features and Windows ARM desktop support."
   },
@@ -18690,5 +18690,49 @@
     "breaking": false,
     "claire_note": "Yo Chloe, Amazon droppt gerade Ergo als Open-Weights-Modell und die HN-Kommentare explodieren deswegen komplett. Klingt nach dem üblichen Corporate-Hype, aber bei dem Score von über 1300 Punkten schauen sich die Leute das Ding gerade genau an, weil es verdammt schnell und günstig laufen soll. Wenn du heute Abend noch lokal experimentieren willst oder eine günstige Alternative für den Stack suchst, lohnt sich ein Blick auf die Benchmarks im Thread.",
     "chloe_note": "Ergo besteht den Ships Test. Amazon liefert hier tatsächlich Open-Weights-Gewichte und Benchmarks zum direkten Testen und Deployen, statt nur vage Pressemitteilungen zu droppen. Das Momentum auf HN ist hoch genug, also machen wir daraus ein Signal."
+  },
+  {
+    "id": "513089955323",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-02T12:22:09.226754Z",
+    "score": 85,
+    "reason": "Amazon released its first open-weight model, Ergo, with available weights.",
+    "proposed_post": "Amazon released Ergo, its first open-weight enterprise model. You can download and deploy it locally for self-hosted LLM pipelines.",
+    "source_angle": "Open-weight model release",
+    "source_item": {
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "source": "HackerNews",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_tier": 3,
+      "engagement_score": 178.0,
+      "local_newsworthiness_score": 10,
+      "summary": "176 points, 4 comments on Hacker News — submitted by jaredwiener — original: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\n[Cluster context: 1 sources, engagement 178, common terms: ergo, submitted, comments, points, hacker.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 178,
+        "common_terms": [
+          "ergo",
+          "submitted",
+          "comments",
+          "points",
+          "hacker",
+          "first",
+          "its",
+          "amazon"
+        ],
+        "cluster_summary": "1 sources, engagement 178. Common terms: ergo, submitted, comments, points. Lead: Amazon releases its first open-weight model, Ergo",
+        "alternative_titles": [],
+        "cluster_score": 30
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-02T12:22:14.282825Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Amazon released its first open-weight model, Ergo, with available weights."
   }
 ]

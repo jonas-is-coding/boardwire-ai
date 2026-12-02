@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-08T17:22:47.185740Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.294",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.294",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-08T17:22:47.351444Z",
-    "stage": "review",
-    "title": "Docker Agent",
-    "link": "https://github.com/docker/docker-agent",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-08T17:22:47.516820Z",
-    "stage": "review",
-    "title": "LangChain v1.7.0",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-08T19:47:17.503356Z",
     "stage": "review",
     "title": "LangChain v1.6.8",
@@ -1986,6 +1956,36 @@
     "stage": "review",
     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
     "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T12:22:14.464125Z",
+    "stage": "review",
+    "title": "Clairic and Clairic-flash are now open-weight",
+    "link": "https://blog.cloudflare.com/open-clairic/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T12:22:14.648528Z",
+    "stage": "review",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T12:22:14.829038Z",
+    "stage": "review",
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "link": "https://gomodel.enterpilot.io/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
