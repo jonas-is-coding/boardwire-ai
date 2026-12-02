@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-02T07:51:30.445843Z` [review] **Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-02T07:51:30.266077Z` [review] **vLLM v0.35.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0rc0'
+- `2026-12-02T07:51:30.088756Z` [review] **Anthropic Python SDK v2.16.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-01T04:35:17.300643Z` [review] **People report Claude sabotages any ML-related projects/tasks** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-01T04:35:17.203630Z` [review] **Hebbia sees improvements in financial research with GPT-6 Astra** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-01T04:35:17.106595Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-11-25T23:02:11.642549Z` [review] **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-25T19:53:39.470286Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-25T19:53:39.345799Z` [review] **Claude Code v2.1.332** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T19:53:39.221424Z` [review] **Anthropic Python SDK v2.14.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T19:53:38.823639Z` [review] **Claude Code v2.1.331** — Duplicate or near-duplicate post detected
-- `2026-11-24T23:27:37.524824Z` [review] **Research acceleration: The jagged frontier** — Post is empty; Post lacks a clear claim or insight

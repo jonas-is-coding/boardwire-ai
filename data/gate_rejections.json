@@ -1,34 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-07T19:51:53.517124Z",
-    "stage": "review",
-    "title": "Show HN: NanoMuse – An open-source AI agent for your phone and computer",
-    "link": "https://github.com/nano-muse/nanoMuse",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-08T17:22:46.847251Z",
-    "stage": "review",
-    "title": "Claude Haiku 5.5",
-    "link": "https://www.anthropic.com/claude-haiku-5-5",
-    "reasons": [
-      "Version-only release without concrete capability: 'Claude Haiku 5.5'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-08T17:22:47.016874Z",
-    "stage": "review",
-    "title": "Anthropic Python SDK v1.12.1",
-    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.12.1",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-08T17:22:47.185740Z",
     "stage": "review",
     "title": "Claude Code v2.1.294",
@@ -1984,6 +1955,37 @@
     "stage": "review",
     "title": "People report Claude sabotages any ML-related projects/tasks",
     "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T07:51:30.088756Z",
+    "stage": "review",
+    "title": "Anthropic Python SDK v2.16.0",
+    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T07:51:30.266077Z",
+    "stage": "review",
+    "title": "vLLM v0.35.0rc0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'vLLM v0.35.0rc0'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-02T07:51:30.445843Z",
+    "stage": "review",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
