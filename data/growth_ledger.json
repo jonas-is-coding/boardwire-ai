@@ -2116,6 +2116,34 @@
         "follows @dorialexander.bsky.social"
       ],
       "followed_at": "2026-11-30T20:32:51.709279Z"
+    },
+    "did:plc:dalx6w2mudjt237am4jghe64": {
+      "handle": "wimsy-original.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3ny35qbky2u",
+      "channel": "seed_followers",
+      "score": 3.0,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @rasbt.bsky.social",
+        "follows @emollick.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-12-02T04:59:32.937968Z"
+    },
+    "did:plc:gkgfbuq7uawrppvcpi4cpgfv": {
+      "handle": "tmo9d.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3ny4aprvd23",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @hamel.bsky.social",
+        "follows @rasbt.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-12-02T05:00:09.616423Z"
     }
   },
   "runs": [
@@ -2866,6 +2894,22 @@
       ],
       "started_at": "2026-11-30T20:30:56.623072Z",
       "finished_at": "2026-11-30T20:32:51.711224Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 2,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "wimsy-original.bsky.social",
+        "tmo9d.bsky.social"
+      ],
+      "started_at": "2026-12-02T04:59:32.763778Z",
+      "finished_at": "2026-12-02T05:00:09.618846Z"
     }
   ],
   "pinned_thread": {
