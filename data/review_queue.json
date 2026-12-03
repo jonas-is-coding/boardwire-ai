@@ -18772,8 +18772,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-03T12:30:27.546817Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-03T16:25:09.310018Z",
+    "defer_count": 2,
     "original_score": 95,
     "original_reason": "Ships today: Claude Code v2.1.335 adds remote MCP CLI connector and side-by-side file viewing."
   },
@@ -18815,9 +18815,50 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-03T12:30:27.647905Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-03T16:25:09.433012Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Hugging Face blog details MolmoWeb 2 open visual web agents trained with RL, complete with downloadable weights."
+  },
+  {
+    "id": "439d324a0ea3",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-03T16:25:04.928448Z",
+    "score": 85,
+    "reason": "AllenAI released Molmo 3 on Hugging Face with open weights for 3D vision grounding.",
+    "proposed_post": "AllenAI released Molmo 3 with open weights and native 3D vision-language grounding. You can download the model weights from Hugging Face today to integrate spatial 3D understanding into local multimodal pipelines.",
+    "source_angle": "Open weights 3D vision model release",
+    "source_item": {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "source": "Hugging Face Blog",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model\n[Cluster context: 1 sources, engagement 0, common terms: understanding, bringing, vision-language, molmo, grounding.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Hugging Face Blog"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "understanding",
+          "bringing",
+          "vision-language",
+          "molmo",
+          "grounding"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: understanding, bringing, vision-language, molmo. Lead: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-03T16:25:09.530657Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "AllenAI released Molmo 3 on Hugging Face with open weights for 3D vision grounding."
   }
 ]

@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-03T16:25:09.758683Z` [review] **How GoDaddy brings OpenAI Daybreak into everyday security work** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-03T16:25:09.684825Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-03T16:25:09.606357Z` [review] **Intuit and OpenAI build NightFalcon to secure complex workflows** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T12:30:27.886811Z` [review] **Joint statement on transition to post-quantum cryptography** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T12:30:27.807183Z` [review] **CellGemma: Predicting cell responses to help accelerate cancer research** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T12:30:27.726486Z` [review] **Accurate scientific data curation and citation verification with Google Antigravity** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-11-27T19:26:34.530345Z` [review] **Claude Code v2.1.328** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-27T19:26:34.054573Z` [review] **Claude Code v2.1.329** — Version-only release without concrete capability: 'Claude Code v2.1.329'
 - `2026-11-26T22:54:59.570793Z` [review] **vLLM v0.34.0rc3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.34.0rc3'
-- `2026-11-26T22:54:59.475147Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-26T22:54:59.140451Z` [review] **Claude Code v2.1.330** — Version-only release without concrete capability: 'Claude Code v2.1.330'
-- `2026-11-26T19:31:39.285219Z` [review] **LangChain v1.7.13** — Post is empty; Post lacks a clear claim or insight

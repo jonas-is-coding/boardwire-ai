@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-09T16:58:31.590032Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.295",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.295",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-09T16:58:31.745242Z",
-    "stage": "review",
-    "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure",
-    "link": "https://github.com/BerriAI/litellm",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-09T16:58:31.902345Z",
-    "stage": "review",
-    "title": "Simon Willison v5.5",
-    "link": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-09T19:24:15.633215Z",
     "stage": "review",
     "title": "Introducing Falcon ASR",
@@ -1987,6 +1957,36 @@
     "stage": "review",
     "title": "Joint statement on transition to post-quantum cryptography",
     "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-03T16:25:09.606357Z",
+    "stage": "review",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-03T16:25:09.684825Z",
+    "stage": "review",
+    "title": "LangChain v1.2.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-ollama%3D%3D1.2.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-03T16:25:09.758683Z",
+    "stage": "review",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "link": "https://openai.com/business/customer-stories/godaddy",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
