@@ -18480,7 +18480,7 @@
   },
   {
     "id": "dcfa575530e8",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-01T04:35:16.654973Z",
     "score": 90,
     "reason": "Ollama RC ships with concrete performance improvement for local LLM inference. Directly usable by builders.",
@@ -18518,7 +18518,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-01T04:35:16.654973Z"
+    "reactivated_at": "2026-12-01T04:35:16.654973Z",
+    "expired_at": "2026-12-03T12:25:23.476284Z"
   },
   {
     "id": "1e3691eccb9f",
@@ -18564,7 +18565,7 @@
   },
   {
     "id": "fa34a083dd8a",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-01T04:35:16.774261Z",
     "score": 90,
     "reason": "Direct release of Claude Code v2.1.333 with concrete features for code review and agent control. Passes Ships Test.",
@@ -18602,7 +18603,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-01T04:35:16.774261Z"
+    "reactivated_at": "2026-12-01T04:35:16.774261Z",
+    "expired_at": "2026-12-03T12:25:23.476284Z"
   },
   {
     "id": "87bbc0779b2f",
