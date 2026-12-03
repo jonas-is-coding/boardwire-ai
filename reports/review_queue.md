@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-03T12:30:27.886811Z` [review] **Joint statement on transition to post-quantum cryptography** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-03T12:30:27.807183Z` [review] **CellGemma: Predicting cell responses to help accelerate cancer research** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-03T12:30:27.726486Z` [review] **Accurate scientific data curation and citation verification with Google Antigravity** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T12:22:14.829038Z` [review] **Show HN: GoModel – an open-source AI gateway – LiteLLM alternative** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T12:22:14.648528Z` [review] **Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T12:22:14.464125Z` [review] **Clairic and Clairic-flash are now open-weight** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-11-26T22:54:59.475147Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-26T22:54:59.140451Z` [review] **Claude Code v2.1.330** — Version-only release without concrete capability: 'Claude Code v2.1.330'
 - `2026-11-26T19:31:39.285219Z` [review] **LangChain v1.7.13** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T23:02:12.185802Z` [review] **Anthropic Python SDK v2.12.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T23:02:12.004533Z` [review] **Simon Willison v2.25** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-25T23:02:11.823697Z` [review] **GPT-6 models demonstrate intrinsic protein-design capabilities** — Post is empty; Post lacks a clear claim or insight
