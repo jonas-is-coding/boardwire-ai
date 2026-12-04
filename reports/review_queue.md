@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-04T18:56:41.748600Z` [review] **Claude Code v2.1.336** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-04T18:56:41.648062Z` [review] **Ollama v0.40.21** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-04T18:56:41.548648Z` [review] **vLLM v0.35.0rc1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0rc1'
+- `2026-12-04T18:56:41.448740Z` [review] **MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.758683Z` [review] **How GoDaddy brings OpenAI Daybreak into everyday security work** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.684825Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.606357Z` [review] **Intuit and OpenAI build NightFalcon to secure complex workflows** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-11-30T00:44:30.053315Z` [review] **Servers v2.5.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T00:44:29.975833Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-27T19:26:34.744486Z` [review] **Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-27T19:26:34.637925Z` [review] **LangChain v1.5.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-27T19:26:34.530345Z` [review] **Claude Code v2.1.328** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-27T19:26:34.054573Z` [review] **Claude Code v2.1.329** — Version-only release without concrete capability: 'Claude Code v2.1.329'
-- `2026-11-26T22:54:59.570793Z` [review] **vLLM v0.34.0rc3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.34.0rc3'

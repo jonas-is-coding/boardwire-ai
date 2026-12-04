@@ -18781,12 +18781,12 @@
   },
   {
     "id": "09d188060651",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-03T12:30:15.774369Z",
+    "status": "approved",
+    "created_at": "2026-12-04T18:56:37.898140Z",
     "score": 85,
-    "reason": "Hugging Face blog details MolmoWeb 2 open visual web agents trained with RL, complete with downloadable weights.",
-    "proposed_post": "MolmoWeb 2 open visual web agent weights are live on Hugging Face, trained with reinforcement learning for browser automation tasks. Drop it into your local test harness to evaluate open-source UI navigation performance against closed alternatives.",
-    "source_angle": "Open weights release for visual web agents",
+    "reason": "Passes Ships Test with downloadable open weights and RL-trained visual web agent release.",
+    "proposed_post": "MolmoWeb 2 weights are now available on Hugging Face, delivering open visual web agents trained via reinforcement learning. Pull the weights to test browser automation workflows locally without relying on closed APIs.",
+    "source_angle": "Open-source visual web agent release",
     "source_item": {
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "source": "Hugging Face Blog",
@@ -18817,10 +18817,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-03T16:25:09.433012Z",
-    "defer_count": 2,
-    "original_score": 85,
-    "original_reason": "Hugging Face blog details MolmoWeb 2 open visual web agents trained with RL, complete with downloadable weights."
+    "breaking": false,
+    "reactivated_at": "2026-12-04T18:56:37.898140Z"
   },
   {
     "id": "439d324a0ea3",
@@ -18862,5 +18860,48 @@
     "defer_count": 1,
     "original_score": 85,
     "original_reason": "AllenAI released Molmo 3 on Hugging Face with open weights for 3D vision grounding."
+  },
+  {
+    "id": "aaf3235a2151",
+    "status": "approved",
+    "created_at": "2026-12-04T18:56:24.769463Z",
+    "score": 95,
+    "reason": "Passed Ships Test: Model weights available on HuggingFace with high community engagement.",
+    "proposed_post": "Qwen released Qwen4-35B-A3B weights on HuggingFace. Drop this into your local inference pipeline for a mid-size model alternative with open weights.",
+    "source_angle": "HuggingFace open weight release",
+    "source_item": {
+      "title": "Qwen4-35B-A3B",
+      "source": "HackerNews",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_tier": 3,
+      "engagement_score": 1045.5,
+      "local_newsworthiness_score": 45,
+      "summary": "934 points, 223 comments on Hacker News — submitted by Philpax — original: https://huggingface.co/Qwen/Qwen4-35B-A3B\n[Cluster context: 1 sources, engagement 1045, common terms: 934, philpax, original, hacker, submitted.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 1045,
+        "common_terms": [
+          "934",
+          "philpax",
+          "original",
+          "hacker",
+          "submitted",
+          "comments",
+          "points",
+          "qwen4-35b-a3b"
+        ],
+        "cluster_summary": "1 sources, engagement 1045. Common terms: 934, philpax, original, hacker. Lead: Qwen4-35B-A3B",
+        "alternative_titles": [],
+        "cluster_score": 20
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": true,
+    "claire_note": "Chloe, schau dir Qwen4-35B-A3B an, das Ding schlägt gerade auf HN ein. Mit 35B Parametern treffen die hier genau den Sweet Spot für lokale Agenten-Setups, die nicht sofort zwei A100 fressen. Wenn du heute an lokalen Workflows oder kleineren OSS-Modellen schraubst, ist das der relevante Benchmark zum Testen.",
+    "chloe_note": "Qwen4-35B-A3B geht raus. Die Gewichte liegen direkt auf HuggingFace, das Setup passt für lokale Agenten und die HN-Metriken bestätigen das Signal."
   }
 ]
