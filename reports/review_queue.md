@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-04T21:56:32.367814Z` [review] **How far behind are open-weight models?** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-04T21:56:32.288469Z` [review] **Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-04T21:56:32.209200Z` [review] **Anthropic Python SDK v2.17.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T18:56:41.748600Z` [review] **Claude Code v2.1.336** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T18:56:41.648062Z` [review] **Ollama v0.40.21** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T18:56:41.548648Z` [review] **vLLM v0.35.0rc1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0rc1'
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-11-30T23:19:15.777105Z` [review] **I built an LLM where Gemini 4 wrote the initial weights as code** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T23:19:15.594706Z` [review] **AWS Launches Quick Docs, Sheets and Slides** — Post is empty; Post lacks a clear claim or insight
 - `2026-11-30T00:44:30.128728Z` [review] **GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-30T00:44:30.053315Z` [review] **Servers v2.5.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-30T00:44:29.975833Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-27T19:26:34.744486Z` [review] **Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference** — Post is empty; Post lacks a clear claim or insight

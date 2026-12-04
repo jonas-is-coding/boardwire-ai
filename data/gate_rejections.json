@@ -1,33 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-11T22:26:19.365216Z",
-    "stage": "review",
-    "title": "LangChain v1.4.4",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.4",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.4.4'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-11T22:26:19.925897Z",
-    "stage": "review",
-    "title": "Ollama v0.40.3",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.3",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.3'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-11T22:26:20.088152Z",
-    "stage": "review",
-    "title": "Servers v1.0.0",
-    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v1.0.0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-11T22:26:20.247430Z",
     "stage": "review",
     "title": "Claude Code v2.1.296",
@@ -1990,6 +1962,36 @@
     "stage": "review",
     "title": "Claude Code v2.1.336",
     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-04T21:56:32.209200Z",
+    "stage": "review",
+    "title": "Anthropic Python SDK v2.17.0",
+    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-04T21:56:32.288469Z",
+    "stage": "review",
+    "title": "Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "link": "https://github.com/Infisical/infisical",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-04T21:56:32.367814Z",
+    "stage": "review",
+    "title": "How far behind are open-weight models?",
+    "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
