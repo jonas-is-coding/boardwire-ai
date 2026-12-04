@@ -2144,6 +2144,45 @@
         "follows @dorialexander.bsky.social"
       ],
       "followed_at": "2026-12-02T05:00:09.616423Z"
+    },
+    "did:plc:5zds6jotxsopulybt3kfihdp": {
+      "handle": "dsanchezp.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3u7d3bkbm2r",
+      "channel": "seed_followers",
+      "score": 2.5,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @hamel.bsky.social",
+        "follows @emollick.bsky.social",
+        "follows @stellaathena.bsky.social"
+      ],
+      "followed_at": "2026-12-04T16:25:13.421191Z"
+    },
+    "did:plc:iecxfdux3n57eiuq4fec3cel": {
+      "handle": "francisca.cr",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3u7e5uvoh2t",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @hamel.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-12-04T16:25:49.712341Z"
+    },
+    "did:plc:xhsuaoeg2mmuv4eh6hhwt7uo": {
+      "handle": "wzuidema.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n3u7etznj42r",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@dorialexander.bsky.social follows",
+        "follows @ai2.bsky.social"
+      ],
+      "followed_at": "2026-12-04T16:26:12.935752Z"
     }
   },
   "runs": [
@@ -2910,6 +2949,23 @@
       ],
       "started_at": "2026-12-02T04:59:32.763778Z",
       "finished_at": "2026-12-02T05:00:09.618846Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 3,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "dsanchezp.bsky.social",
+        "francisca.cr",
+        "wzuidema.bsky.social"
+      ],
+      "started_at": "2026-12-04T16:25:13.147540Z",
+      "finished_at": "2026-12-04T16:26:12.938731Z"
     }
   ],
   "pinned_thread": {
