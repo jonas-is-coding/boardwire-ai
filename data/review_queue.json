@@ -18609,7 +18609,7 @@
   },
   {
     "id": "87bbc0779b2f",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-03T12:30:27.353429Z",
     "score": 95,
     "reason": "Official CLI release with Windows ARM support and tangible feature updates.",
@@ -18647,7 +18647,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-03T12:30:27.353429Z"
+    "reactivated_at": "2026-12-03T12:30:27.353429Z",
+    "expired_at": "2026-12-07T00:05:16.251505Z"
   },
   {
     "id": "ab755137f100",
@@ -18695,7 +18696,7 @@
   },
   {
     "id": "513089955323",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-03T12:30:27.447872Z",
     "score": 85,
     "reason": "Passes Ships Test: Amazon released open weights for Ergo. High HN engagement.",
@@ -18733,11 +18734,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-03T12:30:27.447872Z"
+    "reactivated_at": "2026-12-03T12:30:27.447872Z",
+    "expired_at": "2026-12-07T00:05:16.251505Z"
   },
   {
     "id": "8cf2bf302764",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-04T21:56:31.841438Z",
     "score": 95,
     "reason": "Official Tier 1 release with immediate utility for developers using MCP.",
@@ -18775,11 +18777,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-04T21:56:31.841438Z"
+    "reactivated_at": "2026-12-04T21:56:31.841438Z",
+    "expired_at": "2026-12-07T00:05:16.251505Z"
   },
   {
     "id": "09d188060651",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-04T18:56:37.898140Z",
     "score": 85,
     "reason": "Passes Ships Test with downloadable open weights and RL-trained visual web agent release.",
@@ -18816,7 +18819,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-04T18:56:37.898140Z"
+    "reactivated_at": "2026-12-04T18:56:37.898140Z",
+    "expired_at": "2026-12-07T00:05:16.251505Z"
   },
   {
     "id": "439d324a0ea3",
@@ -18861,7 +18865,7 @@
   },
   {
     "id": "aaf3235a2151",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-04T18:56:24.769463Z",
     "score": 95,
     "reason": "Passed Ships Test: Model weights available on HuggingFace with high community engagement.",
@@ -18900,7 +18904,8 @@
     "is_llm_mode": true,
     "breaking": true,
     "claire_note": "Chloe, schau dir Qwen4-35B-A3B an, das Ding schlägt gerade auf HN ein. Mit 35B Parametern treffen die hier genau den Sweet Spot für lokale Agenten-Setups, die nicht sofort zwei A100 fressen. Wenn du heute an lokalen Workflows oder kleineren OSS-Modellen schraubst, ist das der relevante Benchmark zum Testen.",
-    "chloe_note": "Qwen4-35B-A3B geht raus. Die Gewichte liegen direkt auf HuggingFace, das Setup passt für lokale Agenten und die HN-Metriken bestätigen das Signal."
+    "chloe_note": "Qwen4-35B-A3B geht raus. Die Gewichte liegen direkt auf HuggingFace, das Setup passt für lokale Agenten und die HN-Metriken bestätigen das Signal.",
+    "expired_at": "2026-12-07T00:05:16.251505Z"
   },
   {
     "id": "b544de514aac",
