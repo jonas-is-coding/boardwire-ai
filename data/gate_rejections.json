@@ -1,46 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-11T22:26:20.247430Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.296",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.296",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-11T22:26:20.406157Z",
-    "stage": "review",
-    "title": "LangChain v1.6.9",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.9",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.6.9'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-12T19:46:55.499148Z",
-    "stage": "review",
-    "title": "Ollama v0.40.4",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.4'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-12T19:46:56.920025Z",
-    "stage": "review",
-    "title": "LangChain v1.4.5",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.5",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.4.5'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-12T19:46:57.023751Z",
     "stage": "review",
     "title": "vLLM v0.31.0rc1",
@@ -1992,6 +1951,46 @@
     "stage": "review",
     "title": "How far behind are open-weight models?",
     "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-07T00:36:19.167839Z",
+    "stage": "review",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-07T00:36:19.266646Z",
+    "stage": "review",
+    "title": "RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "link": "https://github.com/RinDig/icm-architect",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-07T00:36:19.366061Z",
+    "stage": "review",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "link": "https://mistral.ai/products/vibe/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-07T00:36:19.466334Z",
+    "stage": "review",
+    "title": "jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell",
+    "link": "https://github.com/jesdga95/basalt",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

@@ -18858,8 +18858,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-04T21:56:31.934963Z",
-    "defer_count": 2,
+    "deferred_at": "2026-12-07T00:36:19.069436Z",
+    "defer_count": 3,
     "original_score": 85,
     "original_reason": "AllenAI released Molmo 3 on Hugging Face with open weights for 3D vision grounding."
   },
@@ -18909,12 +18909,12 @@
   },
   {
     "id": "b544de514aac",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-04T21:56:04.293163Z",
+    "status": "approved",
+    "created_at": "2026-12-07T00:36:18.831299Z",
     "score": 95,
-    "reason": "Claude Code v2.1.337 released with direct git address plugin installs and built-in MCP server tracking.",
-    "proposed_post": "Claude Code v2.1.337 shipped with `/plugin install` for direct git address installation and `built_in` tracking for MCP servers. Update your CLI to streamline custom plugin distribution and inspect native server capabilities directly in hooks.",
-    "source_angle": "Official CLI release with immediate builder capabilities.",
+    "reason": "Official CLI release with immediate builder utility: direct git plugins and MCP tracking.",
+    "proposed_post": "Claude Code v2.1.337 shipped with direct git address plugin installs and built-in MCP server tracking. Update your CLI to streamline custom tool distribution and monitor active context servers without manual config overhead.",
+    "source_angle": "Developer tooling / CLI release",
     "source_item": {
       "title": "Claude Code v2.1.337",
       "source": "Claude Code Releases",
@@ -18946,19 +18946,17 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-04T21:56:32.033863Z",
-    "defer_count": 1,
-    "original_score": 95,
-    "original_reason": "Claude Code v2.1.337 released with direct git address plugin installs and built-in MCP server tracking."
+    "breaking": false,
+    "reactivated_at": "2026-12-07T00:36:18.831299Z"
   },
   {
     "id": "16cf358a77e7",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-04T21:56:06.193048Z",
-    "score": 95,
-    "reason": "Ships immediately: Ollama release adds Medgemma 2 and Molmo 3 with local run commands.",
-    "proposed_post": "Ollama added support for Medgemma 2 and Ai2's Molmo 3 (4B and 8B vision models) via `ollama run`. Run local clinical AI and spatial vision models with pointing and segmentation immediately.",
-    "source_angle": "Local model runtimes",
+    "status": "approved",
+    "created_at": "2026-12-07T00:36:18.951265Z",
+    "score": 90,
+    "reason": "Ollama version update ships Medgemma 2 and Molmo 3 with immediate local run commands.",
+    "proposed_post": "Ollama v0.40.20 ships with local run support for Medgemma 2 and Molmo 3 models. Pull and run these new vision and medical models locally today without writing custom inference glue.",
+    "source_angle": "Local model runtimes and weights",
     "source_item": {
       "title": "Ollama v0.40.20",
       "source": "Ollama Releases",
@@ -18994,9 +18992,7 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-04T21:56:32.128785Z",
-    "defer_count": 1,
-    "original_score": 95,
-    "original_reason": "Ships immediately: Ollama release adds Medgemma 2 and Molmo 3 with local run commands."
+    "breaking": false,
+    "reactivated_at": "2026-12-07T00:36:18.951265Z"
   }
 ]

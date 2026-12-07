@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-07T00:36:19.466334Z` [review] **jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T00:36:19.366061Z` [review] **Mistral Vibe: The coding agent for chonky codebases** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T00:36:19.266646Z` [review] **RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T00:36:19.167839Z` [review] **Mid-conversation system instructions in the Gemini API** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T21:56:32.367814Z` [review] **How far behind are open-weight models?** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T21:56:32.288469Z` [review] **Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-04T21:56:32.209200Z` [review] **Anthropic Python SDK v2.17.0** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-02T07:51:30.088756Z` [review] **Anthropic Python SDK v2.16.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-01T04:35:17.300643Z` [review] **People report Claude sabotages any ML-related projects/tasks** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-01T04:35:17.203630Z` [review] **Hebbia sees improvements in financial research with GPT-6 Astra** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-01T04:35:17.106595Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-30T23:19:15.777105Z` [review] **I built an LLM where Gemini 4 wrote the initial weights as code** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-30T23:19:15.594706Z` [review] **AWS Launches Quick Docs, Sheets and Slides** — Post is empty; Post lacks a clear claim or insight
-- `2026-11-30T00:44:30.128728Z` [review] **GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims** — Post is empty; Post lacks a clear claim or insight
