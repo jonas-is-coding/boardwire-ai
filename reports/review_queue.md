@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-07T23:45:41.126843Z` [review] **jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T23:45:41.020923Z` [review] **BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T23:45:40.915768Z` [review] **vLLM v0.35.0rc2** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-07T23:45:40.809816Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
 - `2026-12-07T00:36:19.466334Z` [review] **jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-07T00:36:19.366061Z` [review] **Mistral Vibe: The coding agent for chonky codebases** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-07T00:36:19.266646Z` [review] **RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-02T12:22:14.648528Z` [review] **Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T12:22:14.464125Z` [review] **Clairic and Clairic-flash are now open-weight** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-02T07:51:30.445843Z` [review] **Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-02T07:51:30.266077Z` [review] **vLLM v0.35.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0rc0'
-- `2026-12-02T07:51:30.088756Z` [review] **Anthropic Python SDK v2.16.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-01T04:35:17.300643Z` [review] **People report Claude sabotages any ML-related projects/tasks** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-01T04:35:17.203630Z` [review] **Hebbia sees improvements in financial research with GPT-6 Astra** — Post is empty; Post lacks a clear claim or insight
