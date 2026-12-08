@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-08T21:54:08.359516Z` [review] **On Donald Knuth’s lecture “Claude and The Art of Computer Programming”** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-08T21:54:08.211552Z` [review] **Ash: a leading Physical AI model built for the edge** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-08T21:54:07.716470Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
 - `2026-12-08T03:27:33.733593Z` [review] **Joint statement from OpenAI and Anthropic on recent advances in cryptography** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-08T03:27:33.546744Z` [review] **vLLM v0.35.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0'
 - `2026-12-08T03:27:33.358243Z` [review] **Copilot Fusion: #1 among coding agents, at one-third the cost** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-03T16:25:09.758683Z` [review] **How GoDaddy brings OpenAI Daybreak into everyday security work** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.684825Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.606357Z` [review] **Intuit and OpenAI build NightFalcon to secure complex workflows** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-03T12:30:27.886811Z` [review] **Joint statement on transition to post-quantum cryptography** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-03T12:30:27.807183Z` [review] **CellGemma: Predicting cell responses to help accelerate cancer research** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-03T12:30:27.726486Z` [review] **Accurate scientific data curation and citation verification with Google Antigravity** — Post is empty; Post lacks a clear claim or insight

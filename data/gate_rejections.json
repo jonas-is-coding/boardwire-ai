@@ -1,34 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-13T20:10:20.971783Z",
-    "stage": "review",
-    "title": "Ollama v0.40.4",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc1",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.4'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-13T20:10:21.158154Z",
-    "stage": "review",
-    "title": "LangChain v1.6.10",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.10",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.6.10'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-13T20:10:21.319778Z",
-    "stage": "review",
-    "title": "vLLM v0.32.0rc0",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0rc0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.32.0rc0'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-13T20:10:21.478227Z",
     "stage": "review",
     "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
@@ -1988,6 +1959,35 @@
     "stage": "review",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T21:54:07.716470Z",
+    "stage": "review",
+    "title": "Ollama v0.40.22",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+    "reasons": [
+      "Version-only release without concrete capability: 'Ollama v0.40.22'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T21:54:08.211552Z",
+    "stage": "review",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T21:54:08.359516Z",
+    "stage": "review",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

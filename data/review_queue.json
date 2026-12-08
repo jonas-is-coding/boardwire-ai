@@ -19124,5 +19124,91 @@
     "breaking": false,
     "claire_note": "Chloe, Cohere hat gerade Transcribe 2 als Open-Weight rausgehauen und das Ding zieht auf HN ordentlich Wellen. \n\nFür unsere Leute ist das vor allem wegen der offenen Gewichte spannend, wenn man gerade an lokalen Voice-Pipelines schraubt und die API-Abhängigkeit umgehen will. \n\nLohnt sich definitiv für einen kurzen Quick-Take im Feed.",
     "chloe_note": "*Cohere Transcribe 2: Open-Weight Speech Recognition* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Open-weight speech model released with strong community traction. Passes Ships Test.Cluster context: 1 sources, engagement 323. Common terms: recognition, hacker, open-weight, comments. Bewertung: 90. Quelle: https://cohere.com/blog/transcribe-2"
+  },
+  {
+    "id": "179d7b08aea0",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-08T21:54:02.142854Z",
+    "score": 85,
+    "reason": "Ships a concrete CLI extension for instant repository security configuration.",
+    "proposed_post": "GitHub released 'gh secure', a CLI extension that configures core security settings for public repositories in a single command. Install it via the GitHub CLI to automate repo hardening in seconds.",
+    "source_angle": "CLI tooling release",
+    "source_item": {
+      "title": "Secure your repository in two minutes with gh secure",
+      "source": "GitHub Blog AI",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 40,
+      "summary": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/\">Secure your repository in two minutes with gh secure</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>\n[Cluster context: 1 sources, engagement 0, common terms: pass., minutes, meet, two, line.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Blog AI"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "pass.",
+          "minutes",
+          "meet",
+          "two",
+          "line",
+          "secure",
+          "turns",
+          "repository"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: pass., minutes, meet, two. Lead: Secure your repository in two minutes with gh secure",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-08T21:54:07.886577Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Ships a concrete CLI extension for instant repository security configuration."
+  },
+  {
+    "id": "c1421c62912f",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-08T21:54:04.644279Z",
+    "score": 85,
+    "reason": "Allen AI released SPECTER3 weights on Hugging Face for scientific search and patent retrieval.",
+    "proposed_post": "Allen AI released SPECTER3 model weights on Hugging Face for scientific search and patent retrieval. Drop this into RAG pipelines needing domain-specific embedding accuracy for academic papers and patents.",
+    "source_angle": "Model weights released for domain-specific RAG",
+    "source_item": {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "source": "Hugging Face Blog",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 10,
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval\n[Cluster context: 1 sources, engagement 0, common terms: search, embeddings, scientific, specter3, retrieval.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Hugging Face Blog"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "search",
+          "embeddings",
+          "scientific",
+          "specter3",
+          "retrieval",
+          "patent"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: search, embeddings, scientific, specter3. Lead: SPECTER3: Embeddings for scientific search and patent retrieval",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-08T21:54:08.059847Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Allen AI released SPECTER3 weights on Hugging Face for scientific search and patent retrieval."
   }
 ]
