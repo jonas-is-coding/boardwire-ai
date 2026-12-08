@@ -1,46 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-12T22:03:52.126775Z",
-    "stage": "review",
-    "title": "Disrupting AI-enabled “false front” operations",
-    "link": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-13T17:32:47.896437Z",
-    "stage": "review",
-    "title": "'AI' Is Not a Tool by Rich Hickey",
-    "link": "https://www.linkedin.com/pulse/ai-tool-rich-hickey-kjl8e",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-13T17:32:48.005729Z",
-    "stage": "review",
-    "title": "LangChain v1.7.1",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.1",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.7.1'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-13T17:32:48.113459Z",
-    "stage": "review",
-    "title": "Muse Wonder",
-    "link": "https://research.meta.ai/blog/muse-wonder",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-13T20:10:20.971783Z",
     "stage": "review",
     "title": "Ollama v0.40.4",
@@ -1989,6 +1948,46 @@
     "stage": "review",
     "title": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
     "link": "https://github.com/jackwener/OpenCLI",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T03:27:22.597869Z",
+    "stage": "review",
+    "title": "Claude Code v2.1.339",
+    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "reasons": [
+      "Version-only release without concrete capability: 'Claude Code v2.1.339'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T03:27:33.358243Z",
+    "stage": "review",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T03:27:33.546744Z",
+    "stage": "review",
+    "title": "vLLM v0.35.0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'vLLM v0.35.0'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-08T03:27:33.733593Z",
+    "stage": "review",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

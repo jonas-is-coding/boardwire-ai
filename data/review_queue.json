@@ -18997,7 +18997,7 @@
   },
   {
     "id": "9250d07891ac",
-    "status": "deferred_due_to_cap",
+    "status": "rejected",
     "created_at": "2026-12-07T23:45:29.018314Z",
     "score": 90,
     "reason": "Ships today: Claude Code v2.1.339 adds Haiku 5.5 support and Remote Control features.",
@@ -19037,16 +19037,17 @@
     "deferred_at": "2026-12-07T23:45:40.560261Z",
     "defer_count": 1,
     "original_score": 90,
-    "original_reason": "Ships today: Claude Code v2.1.339 adds Haiku 5.5 support and Remote Control features."
+    "original_reason": "Ships today: Claude Code v2.1.339 adds Haiku 5.5 support and Remote Control features.",
+    "rejected_at": "2026-12-08T03:27:22.599749Z"
   },
   {
     "id": "595cca999f23",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-07T23:45:30.710272Z",
+    "status": "approved",
+    "created_at": "2026-12-08T03:27:22.814741Z",
     "score": 85,
-    "reason": "Official SDK update adding plugin_id and policy attestations to beta user profiles.",
-    "proposed_post": "Anthropic Python SDK v2.18.0 is out with new plugin_id support for organization skills analytics and policy attestations on user profiles. Upgrade your dependencies to access the new beta enforcement status filters and eligibility list endpoints.",
-    "source_angle": "Official SDK release",
+    "reason": "Official Tier 1 SDK release adding concrete beta features for user profiling and attestations.",
+    "proposed_post": "Anthropic Python SDK v2.18.0 is out with new plugin_id and policy attestation support for beta user profiles. Update your dependencies to integrate these fields into your Anthropic client calls today.",
+    "source_angle": "Official SDK Release",
     "source_item": {
       "title": "Anthropic Python SDK v2.18.0",
       "source": "Anthropic Python SDK Releases",
@@ -19078,9 +19079,50 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-07T23:45:40.685945Z",
-    "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Official SDK update adding plugin_id and policy attestations to beta user profiles."
+    "breaking": false,
+    "reactivated_at": "2026-12-08T03:27:22.814741Z"
+  },
+  {
+    "id": "b06d076fedfb",
+    "status": "approved",
+    "created_at": "2026-12-08T03:27:04.752204Z",
+    "score": 90,
+    "reason": "Open-weight speech model released with strong community traction. Passes Ships Test.",
+    "proposed_post": "Cohere released Transcribe 2 as an open-weight speech recognition model. Drop it into your local pipeline for production transcription without third-party API dependencies.",
+    "source_angle": "Open-weight release",
+    "source_item": {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "HackerNews",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "source_tier": 3,
+      "engagement_score": 323.0,
+      "local_newsworthiness_score": 10,
+      "summary": "276 points, 94 comments on Hacker News — submitted by handfuloflight — original: https://cohere.com/blog/transcribe-2\n[Cluster context: 1 sources, engagement 323, common terms: recognition, hacker, open-weight, comments, speech.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 323,
+        "common_terms": [
+          "recognition",
+          "hacker",
+          "open-weight",
+          "comments",
+          "speech",
+          "transcribe",
+          "handfuloflight",
+          "points"
+        ],
+        "cluster_summary": "1 sources, engagement 323. Common terms: recognition, hacker, open-weight, comments. Lead: Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "alternative_titles": [],
+        "cluster_score": 10
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, Cohere hat gerade Transcribe 2 als Open-Weight rausgehauen und das Ding zieht auf HN ordentlich Wellen. \n\nFür unsere Leute ist das vor allem wegen der offenen Gewichte spannend, wenn man gerade an lokalen Voice-Pipelines schraubt und die API-Abhängigkeit umgehen will. \n\nLohnt sich definitiv für einen kurzen Quick-Take im Feed.",
+    "chloe_note": "*Cohere Transcribe 2: Open-Weight Speech Recognition* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Open-weight speech model released with strong community traction. Passes Ships Test.Cluster context: 1 sources, engagement 323. Common terms: recognition, hacker, open-weight, comments. Bewertung: 90. Quelle: https://cohere.com/blog/transcribe-2"
   }
 ]
