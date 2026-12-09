@@ -2270,6 +2270,30 @@
         "@danielvanstrien.bsky.social follows"
       ],
       "followed_at": "2026-12-08T19:47:48.874809Z"
+    },
+    "did:plc:bifug25gzvsmm4nvzo7s4b6w": {
+      "handle": "dan-saunders.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4bgwiolea2t",
+      "channel": "seed_follows",
+      "score": 1.8,
+      "mode": "discover",
+      "via": [
+        "@dorialexander.bsky.social follows",
+        "list 3l7i7cijlhl2f"
+      ],
+      "followed_at": "2026-12-09T22:45:57.811710Z"
+    },
+    "did:plc:fjg6pzaigjmfpsfnbyp6m5oc": {
+      "handle": "alice-i-cecile.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4bgxtr5gc2r",
+      "channel": "seed_followers",
+      "score": 1.0,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @stellaathena.bsky.social"
+      ],
+      "followed_at": "2026-12-09T22:46:42.983330Z"
     }
   },
   "runs": [
@@ -3088,6 +3112,22 @@
       ],
       "started_at": "2026-12-08T19:47:15.578278Z",
       "finished_at": "2026-12-08T19:47:48.877802Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 2,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "dan-saunders.bsky.social",
+        "alice-i-cecile.bsky.social"
+      ],
+      "started_at": "2026-12-09T22:45:57.539566Z",
+      "finished_at": "2026-12-09T22:46:42.985981Z"
     }
   ],
   "pinned_thread": {
