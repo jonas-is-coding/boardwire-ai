@@ -6,6 +6,7 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-09T00:36:56.271055Z` [review] **Show HN: Minimail – A Gmail client for multiple accounts and AI agents** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-08T21:54:08.359516Z` [review] **On Donald Knuth’s lecture “Claude and The Art of Computer Programming”** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-08T21:54:08.211552Z` [review] **Ash: a leading Physical AI model built for the edge** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-08T21:54:07.716470Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
@@ -30,4 +31,3 @@ No pending review items.
 - `2026-12-04T18:56:41.448740Z` [review] **MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.758683Z` [review] **How GoDaddy brings OpenAI Daybreak into everyday security work** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-03T16:25:09.684825Z` [review] **LangChain v1.2.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-03T16:25:09.606357Z` [review] **Intuit and OpenAI build NightFalcon to secure complex workflows** — Post is empty; Post lacks a clear claim or insight

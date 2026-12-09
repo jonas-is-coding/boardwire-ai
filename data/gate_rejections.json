@@ -1,15 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-13T20:10:21.478227Z",
-    "stage": "review",
-    "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-14T15:01:06.672517Z",
     "stage": "review",
     "title": "ifixai-ai/iFixAi — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFi",
@@ -1988,6 +1978,16 @@
     "stage": "review",
     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
     "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-09T00:36:56.271055Z",
+    "stage": "review",
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "link": "https://github.com/riseandignite/minimail",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
