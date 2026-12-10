@@ -19291,8 +19291,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-10T00:47:13.202883Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-10T04:59:06.907081Z",
+    "defer_count": 2,
     "original_score": 90,
     "original_reason": "Official SDK update with async tools and Managed Agents custom policies. Ships today."
   },
@@ -19335,8 +19335,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-10T00:47:13.347934Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-10T04:59:07.024193Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Ships today with tangible features for custom HTTP gateways and remote MCP auth fixes."
   },
@@ -19382,5 +19382,47 @@
     "breaking": false,
     "claire_note": "Chloe, hast du 'hindsightai/hindsight' auf dem Schirm? Das löst endlich das ewige Context-Window-Problem bei Agents, indem es relevante Erinnerungen aktiv lernt und filtert, statt einfach alles in den Prompt zu werfen. Wenn heute jemand an produktreifen Agenten baut, spart das direkt Token-Kosten und verhindert, dass die Modelle nach zehn Turns den Faden verlieren.",
     "chloe_note": "Kurzes Update: *hindsightai/hindsight — Hindsight: Agent Memory That Learns* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um Open-source agent memory framework with high GitHub traction (1.5k+ stars). Passes Ships Test.Cluster context: 1 sources, engagement 1573. Common terms: hindsightai/hindsight, stars., trending, github. Ich habe es mit 85 Punkten bewertet. Hier der Link: https://github.com/hindsightai/hindsight"
+  },
+  {
+    "id": "e1a6670ec21d",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-10T04:59:01.346775Z",
+    "score": 85,
+    "reason": "Hugging Face released recall-eval for agent memory testing with open code.",
+    "proposed_post": "Hugging Face released recall-eval, an open evaluation framework for testing agent memory systems. Use it to benchmark your agent's retrieval accuracy against standardized memory workloads before shipping to production.",
+    "source_angle": "Hugging Face open evaluation release",
+    "source_item": {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "source": "Hugging Face Blog",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 10,
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval\n[Cluster context: 1 sources, engagement 0, common terms: find, can, recall-eval, memory, answer.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Hugging Face Blog"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "find",
+          "can",
+          "recall-eval",
+          "memory",
+          "answer",
+          "introducing"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: find, can, recall-eval, memory. Lead: Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-10T04:59:07.143397Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Hugging Face released recall-eval for agent memory testing with open code."
   }
 ]
