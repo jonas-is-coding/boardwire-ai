@@ -19171,12 +19171,12 @@
   },
   {
     "id": "c1421c62912f",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-08T21:54:04.644279Z",
-    "score": 85,
-    "reason": "Allen AI released SPECTER3 weights on Hugging Face for scientific search and patent retrieval.",
-    "proposed_post": "Allen AI released SPECTER3 model weights on Hugging Face for scientific search and patent retrieval. Drop this into RAG pipelines needing domain-specific embedding accuracy for academic papers and patents.",
-    "source_angle": "Model weights released for domain-specific RAG",
+    "status": "approved",
+    "created_at": "2026-12-10T00:47:12.621178Z",
+    "score": 90,
+    "reason": "Allen AI released SPECTER3 weights on Hugging Face. Passes Ships Test for open weights.",
+    "proposed_post": "Allen AI released SPECTER3 model weights on Hugging Face for scientific search and patent retrieval. Drop these into your retrieval pipeline to improve semantic search over academic papers and patents.",
+    "source_angle": "Open weights release",
     "source_item": {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "source": "Hugging Face Blog",
@@ -19206,10 +19206,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-08T21:54:08.059847Z",
-    "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Allen AI released SPECTER3 weights on Hugging Face for scientific search and patent retrieval."
+    "breaking": false,
+    "reactivated_at": "2026-12-10T00:47:12.621178Z"
   },
   {
     "id": "ca69eeb59060",
@@ -19253,5 +19251,136 @@
     "breaking": false,
     "claire_note": "Chloe, Anthropic hat gerade Claude Code v2.1.340 rausgehauen und das Admin-Zeug ist diesmal tatsächlich für Teams relevant. Die haben 'lockedEffortLevel' in die Managed Settings eingebaut, womit du als Admin das Effort-Level für die ganze Organisation fixieren kannst, plus Google Login für Vertex-User. Wenn du also verhindern willst, dass Leute im Team versehentlich mit zu niedrigen Tokens arbeiten oder Auth-Hürden haben, zieh dir das Changelog rein.",
     "chloe_note": "Das Release liefert mit den 'lockedEffortLevel'-Einstellungen und den Audit-Logs konkrete Hebel für Teams. Damit besteht es den Ships Test, da Admins die CLI-Nutzung direkt steuern und deployen können. Ich setze es für den Feed frei."
+  },
+  {
+    "id": "d7964be0409f",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-10T00:47:07.309757Z",
+    "score": 90,
+    "reason": "Official SDK update with async tools and Managed Agents custom policies. Ships today.",
+    "proposed_post": "Anthropic Python SDK v2.19.0 ships async tools, Managed Agents custom tool policies, and new Admin API connectors. Upgrade now to implement non-blocking tool execution and granular permission policies in your agent loops.",
+    "source_angle": "Anthropic Python SDK release",
+    "source_item": {
+      "title": "Anthropic Python SDK v2.19.0",
+      "source": "Anthropic Python SDK Releases",
+      "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 65,
+      "summary": "<h3>Features</h3>\n<ul>\n<li>\n<p><strong>api:</strong> add async tools and Managed Agents custom tool policies</p>\n<p>Adds <code>status</code> on tool results, the <code>wait_20261101</code> tool and <code>capabilities.async_tools</code>. Managed Agents gains <code>async_tools</code> on sessions and deployments, and <code>permission_policy</code> on custom tools.</p>\n</li>\n<li>\n<p><strong>api:</strong> add Claude Tag Bundle repositories and plugins endpoints</p>\n</li>\n<li>\n<p><strong>api:</strong> add compliance_api_in_use error for compliance settings updates</p>\n</li>\n<li>\n<p><strong>api:</strong> add Connectors, Connector Requests and Connector Request Blocks to the Admin API</p>\n</li>\n<li>\n<p><strong>api:</strong> add cryptanalysis refusal category</p>\n</li>\n<li>\n<p><strong>api:</strong> add error codes for JSON value and document text limits</p>\n</li>\n<li>\n<p><strong>api:</strong> add session error types for images and documents that an agent went on without</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for reading and replacing the IP allowlist</p>\n</li>\n<li>\n<p><strong>api:</strong> add the baa_confirmation_required error to workspace create and update</p>\n</li>\n<li>\n<p><strong>api:</strong> add the inference_geo_required error code to messages</p>\n</li>\n<li>\n<p><strong>api:</strong> add the linked_billing_required error code</p>\n</li>\n<li>\n<p><strong>api:</strong> add the media_download_failed and media_processing_failed error codes</p>\n</li>\n<li>\n<p><strong>api:</strong> name the compliance review case action refusal</p>\n</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>\n<p><strong>aws:</strong> sign each request with one snapshot of the AWS credentials</p>\n<p><code>AnthropicBedrock</code>, <code>AnthropicBedrockMantle</code> and <code>AnthropicAWS</code> could sign a request with an access key, secret key and session token from different renewals of temporary AWS credentials, which AWS refuses with a 403. With an assumed role whose credentials last 15 minutes (<code>duration_seconds = 900</code>), every request failed this way.</p>\n</li>\n<li>\n<p><strong>google-cloud:</strong> send compliance routes to the organization endpoint</p>\n</li>\n<li>\n<p><strong>parsing:</strong> return an answer that parses to <code>[]</code>, <code>0</code> or <code>False</code> from <code>parsed_output</code> instead of <code>None</code></p>\n</li>\n<li>\n<p><strong>streaming:</strong> end a stream that is silent for 5 minutes</p>\n<p>Without a <code>timeout</code> of your own, a stream that sends nothing for 5 minutes now raises <code>anthropic.APITimeoutError</code>. It used to take 10 minutes. Opening the stream still has 10 minutes, and <code>DefaultAioHttpClient</code> is unchanged.</p>\n</li>\n<li>\n<p><strong>threads:</strong> keep threading when <code>thread_not_found</code> follows a change to the request</p>\n</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> remove retired Claude Mythos Preview model</li>\n<li><strong>docs:</strong> add deprecation messages to deprecated fields</li>\n<li><strong>docs:</strong> clarify what the Analytics file count includes</li>\n<li><strong>docs:</strong> clarify when a plugin's skill name is already taken</li>\n<li><strong>docs:</strong> drop workspace removal advice from telemetry destinations</li>\n<li><strong>docs:</strong> say that Managed Agents keeps queued messages after an error</li>\n<li><strong>docs:</strong> use valid dates in Analytics API examples</li>\n<li><strong>internal:</strong> fix lint with anyio 4.14</li>\n<li><strong>internal:</strong> record the retry attempt on each request</li>\n<li><strong>internal:</strong> wait for the tool to start in session runner and environment worker tests</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>api:</strong> list the supported order_by values for the analytics endpoints</li>\n<li><strong>api:</strong> name the action that a compliance review case records</li>\n<li><strong>api:</strong> say what to check when storage_not_ready lasts</li>\n<li><strong>computer-use:</strong> have the sample confirm ask before a click, scroll or drag presses a key</li>\n<li>name the current permission for detaching External Storage</li>\n</ul>\n[Cluster context: 1 sources, engagement 0, common terms: analytics, queued, routes, minutes., supported.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Anthropic Python SDK Releases"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "analytics",
+          "queued",
+          "routes",
+          "minutes.",
+          "supported",
+          "anthropic.apitimeouterror",
+          "opening",
+          "drop"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: analytics, queued, routes, minutes.. Lead: Anthropic Python SDK v2.19.0",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-10T00:47:13.202883Z",
+    "defer_count": 1,
+    "original_score": 90,
+    "original_reason": "Official SDK update with async tools and Managed Agents custom policies. Ships today."
+  },
+  {
+    "id": "16708f0d324a",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-10T00:47:08.929036Z",
+    "score": 85,
+    "reason": "Ships today with tangible features for custom HTTP gateways and remote MCP auth fixes.",
+    "proposed_post": "Claude Code v2.1.341 released with customHeadersHelper for adding dynamic HTTP request headers and fixes remote MCP sign-in persistence. Update your CLI to prevent lost session answers and dropped image inputs during agent runs.",
+    "source_angle": "Official Claude Code CLI release with gateway and MCP fixes",
+    "source_item": {
+      "title": "Claude Code v2.1.341",
+      "source": "Claude Code Releases",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 55,
+      "summary": "<h2>What's changed</h2>\n<ul>\n<li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li>\n<li>Fixed sessions starting in auto mode when <code>\"defaultMode\": \"default\"</code> is at the top level of your managed or user settings; they now start in manual mode</li>\n<li>Fixed plugins and skills from your claude.ai account not syncing when <code>DISABLE_TELEMETRY</code> or <code>DO_NOT_TRACK</code> is set, or when your editor's telemetry is off in VS Code</li>\n<li>Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost</li>\n<li>Fixed images sometimes being dropped from the conversation</li>\n<li>Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"</li>\n<li>Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted</li>\n<li>Fixed background sessions sometimes repeating their first prompt or a tool call after a restart</li>\n<li>Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open <code>claude agents</code></li>\n<li>Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer</li>\n<li>Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE</li>\n<li>Fixed resumed sessions sometimes missing earlier messages in <code>claude -p</code>, and refusing edits to files that hadn't changed</li>\n<li>Fixed <code>claude -p</code> printing a blank line, instead of the error, when a built-in command such as <code>/compact</code> fails</li>\n<li>Fixed <code>/model</code> and <code>/fast</code> sometimes saying that fast mode is on when it isn't</li>\n<li>Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and <code>claude -p</code></li>\n<li>Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app</li>\n<li>Fixed Claude's <code>pkill</code> commands on macOS sometimes ending other sessions in the desktop app</li>\n<li>Fixed <code>claude doctor</code>, <code>claude update</code>, <code>/status</code> and plugin installs hanging for up to 10 minutes when npm or git doesn't respond</li>\n<li>Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a <code>FileChanged</code> hook watches</li>\n<li>Fixed finished subagents not getting your messages after you move a session to the background</li>\n<li>Fixed the agents view forgetting your <code>/model</code>, <code>/effort</code> and <code>/fast</code> choices for new sessions after an update</li>\n<li>Fixed failed Xcode, Swift and Android Gradle test runs not being marked as failed when their output was piped through another command</li>\n<li>Fixed Claude Code sometimes undoing another program's edit to <code>settings.json</code>, and deleting mistyped permission rules before it could warn you about them</li>\n<li>Fixed MDM and <code>managed-settings.json</code> rules, except <code>cleanupPeriodDays</code>, being ignored when server settings hold nothing valid; they can now stop startup (<code>sandbox.failIfUnavailable</code>)</li>\n<li>Fixed settings in a macOS managed preferences profile being ignored when they're under a <code>Settings</code> key; a <code>cleanupPeriodDays</code> there now deletes older conversations</li>\n<li>Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set <code>CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS</code> to its host in the environment</li>\n<li>Fixed Bedrock requests failing in the desktop app on networks that need a proxy, when your AWS profile assumes a role</li>\n<li>Fixed <code>claude --teleport</code> not accepting session links, and <code>/teleport</code> asking you to sign in again when it didn't need to</li>\n<li>Fixed <code>/code-review</code> not following a repository's REVIEW.md in cloud sessions</li>\n<li>Fixed cloud sessions sometimes leaving a message unanswered, ignoring Stop, or bringing back a message that a rewind had removed</li>\n<li>Fixed Claude in Chrome switching to another session's browser, and saying that no browser is connected when the connection had stopped answering</li>\n<li>Fixed the terminal being left unusable when <code>claude attach</code> is killed, and the keyboard staying stuck after another program exits; pressing Enter now brings it back</li>\n<li>Fixed words like \"down\" or \"escape\" acting as keys in menus and questions when you type quickly or dictate</li>\n<li>Fixed fullscreen mode sometimes not copying the text you selected, and not following new output after you scroll to the bottom</li>\n<li>Fixed missing items in very long lists, tables inside lists showing as plain text, and Hindi, Bengali and similar text being cut at the right edge of the window</li>\n<li>Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks</li>\n<li>Remote Control: Fixed session titles changing after a reconnect, and new names not reaching VS Code or the Claude apps</li>\n<li>Remote Control: Fixed phones and the web not telling you when a safeguard switched the conversation to another model</li>\n<li>Windows: Fixed commands that Claude runs continuing after you quit the app, and background commands after you rewind</li>\n<li>Windows: Fixed folders that you trusted in VS Code being asked about again in a terminal, and the other way round</li>\n<li>Improved compaction speed: <code>/compact</code>, auto-compact and <code>/rewind</code> now write the summary directly, without a draft first</li>\n<li>Improved how quickly plugins load when you have many, especially on Windows</li>\n<li>Improved the agents view: while it's open, agents that have finished usually stay ready for up to 4 hours instead of one</li>\n<li>Improved plan approval: if you start typing while \"Yes\" is selected, your words now go to Claude as feedback</li>\n<li>Improved Linux and WSL: Claude Code now says why when the sandbox can't start</li>\n<li>Improved cloud sessions: Claude can now tell when your network settings blocked a site, so it's less likely to try other sites</li>\n<li>Improved managed settings: turning auto mode off for your organization now also applies to running sessions, soon after they next enter auto mode</li>\n<li>Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with <code>sandbox.filesystem.allowRead</code>, or all with <code>sandbox.credentials.preset</code> set to <code>\"none\"</code></li>\n<li>Changed for Claude Desktop admins: hiding saved logins is paused in Desktop, except with telemetry off, or on third-party providers where Claude Code's own settings turn on the sandbox</li>\n<li>Changed for Claude Desktop admins: to keep access, set <code>sandbox.credentials.preset</code> to <code>\"none\"</code> in managed settings; without <code>parentSettingsBehavior: \"merge\"</code>, any setting there turns the sandbox off</li>\n<li>Changed demo mode (<code>IS_DEMO</code>) and background sessions to ask for folder trust; to skip it, set <code>projects[\"&lt;path&gt;\"].hasTrustDialogAccepted</code> to <code>true</code> in <code>~/.claude.json</code> (use <code>/</code> in Windows paths)</li>\n<li>Changed Claude to ask before it uses a worktree of another repository, such as a submodule, that you haven't trusted</li>\n<li>Changed <code>claude -p</code> to stop before continuing another account's or API key's session (rolling out). <code>--allow-account-switch</code> or <code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</code> lets it continue</li>\n<li>Changed auto mode to tell Claude to stop only the programs it started, unless you ask it to stop another</li>\n<li>Changed claude.ai connectors that your organization limits: tools without a setting of their own now ask before every use</li>\n<li>Changed how MCP sign-in picks its local port: if your provider accepts only one port, set it with <code>--callback-port</code></li>\n<li>Changed the \"You should know\" plugin to show notes less often</li>\n<li>Changed key hints in dialogs to lower case, such as <code>enter to confirm</code>; update any scripts that look for the old text</li>\n<li>Gateway: Changed the gateway to start with a warning, instead of not starting, when a <code>desktop</code> setting is one that Claude Desktop has removed</li>\n<li>Windows: Changed Bash to refuse most commands whose backslashes a <code>PreToolUse</code> hook doubled. Remove such a hook: since 2.1.340 it isn't needed, and it can make <code>rm</code> delete the wrong files</li>\n<li>Windows: Changed Bash commands to ask before they write, move or delete shortcuts (<code>.lnk</code>) and system files</li>\n<li>Self-hosted runner: Added <code>--health-host 127.0.0.1</code>, a <code>/readyz</code> page on the orchestrator, and metrics for refused model requests and for how sessions are released</li>\n<li>Self-hosted runner: Added startup warnings for hooks that can't run and host config that can't be read</li>\n<li>Self-hosted runner: Fixed sessions failing to start when Anthropic's API asked the runner to wait, when their tool lists were very long, and after some failed or leftover git fetches</li>\n<li>Self-hosted runner: Fixed all sessions ending when the runner ran out of open files, and sessions left running after the runner had an internal error</li>\n<li>Self-hosted runner: Fixed sessions' worktrees being deleted when the server or a proxy refused the session, and sessions picking up another conversation</li>\n<li>Self-hosted runner: Fixed the runner not exiting while a program that a post-session hook started still runs, and ignoring time limits and shutdowns when a hook prints without end</li>\n<li>Self-hosted runner: Changed the git commands that start a session; a <code>git</code> wrapper must allow new ones, such as <code>symbolic-ref</code>, <code>for-each-ref</code>, <code>version</code> and fetches into <code>refs/worktree/</code></li>\n<li>Self-hosted runner: Changed how sessions with very long tool lists start: a wrapper script must pass on <code>--session-args-file</code>, <code>--sdk-url</code> and <code>CLAUDE_CONFIG_DIR</code>, and start this version or newer</li>\n<li>[VSCode] Fixed text in the message box being lost when a session reopens after a window reload, or when the Claude tab moves to another window</li>\n<li>[VSCode] Fixed chats and session history going missing when the open folder is the top of a Windows network share</li>\n<li>[VSCode] Fixed chats not starting on Amazon Bedrock when the AWS sign-in takes longer than a minute; its link and code now show while you wait</li>\n<li>[VSCode] Fixed pasted text over 50,000 characters being refused: up to about 150 KB is now attached</li>\n<li>[VSCode] Fixed \"Something went wrong\" errors when another extension or a page translator changes the chat's text</li>\n<li>[VSCode] Fixed new sessions starting at Extra high effort after you moved the effort slider up to Max</li>\n<li>[VSCode] Fixed <code>@terminal</code> mentions sending another terminal's output, or none</li>\n<li>[VSCode] Fixed links that open Claude Code cutting off or garbling their prompt</li>\n<li>[VSCode] Fixed Claude in the terminal not knowing which file is open until you click in it</li>\n<li>[VSCode] Fixed Claude continuing to run after you archive an idle chat from Session history</li>\n<li>[VSCode] Improved the speed of long chats, and of session history with many sessions</li>\n<li>[VSCode] Changed permission prompts and questions to leave the keyboard in the message box, so you can keep typing when one appears</li>\n<li>[VSCode] Changed chats to start only in folders that you trust, including your home folder</li>\n<li>[Claude Code on the web] Added automatic resuming of subagents after a cloud session restarts; you can still answer their permission prompts</li>\n<li>[Claude Code on the web] Fixed recurring scheduled tasks sometimes being skipped when their session couldn't start, and showing as finished while subagents were still working</li>\n<li>[Claude Code on the web] Fixed the working indicator and Stop button disappearing after you set a goal with <code>/goal</code></li>\n<li>[Claude Code on the web] Improved the error when a session can't start in a self-hosted environment: it can now say that the repository couldn't be prepared or the branch or tag couldn't be found</li>\n<li>[Remote Control] Added \"Compare against\" to a session's Changes pane at claude.ai/code, to compare its pushed commits with another GitHub branch</li>\n<li>[Remote Control] Improved choosing where a new session starts at claude.ai/code: you now pick a computer first, then one of its folders</li>\n<li>[Claude Tag] Added a read-only level for github.com repositories in admin settings, so Claude can read a repository from Slack but can't push or comment</li>\n<li>[Code Review] Fixed placeholder names in angle brackets, such as an ID in a URL path, sometimes missing from review comments on GitHub</li>\n</ul>\n[Cluster context: 1 sources, engagement 0, common terms: time, .lnk, hooks, they, set.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Claude Code Releases"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "time",
+          ".lnk",
+          "hooks",
+          "they",
+          "set",
+          "slack",
+          "run",
+          "port"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: time, .lnk, hooks, they. Lead: Claude Code v2.1.341",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-10T00:47:13.347934Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Ships today with tangible features for custom HTTP gateways and remote MCP auth fixes."
+  },
+  {
+    "id": "3deb5c866571",
+    "status": "approved",
+    "created_at": "2026-12-10T00:47:05.889785Z",
+    "score": 85,
+    "reason": "Open-source agent memory framework with high GitHub traction (1.5k+ stars). Passes Ships Test.",
+    "proposed_post": "Hindsightai dropped Hindsight on GitHub, providing a self-hosted agent memory layer that learns from interactions. Drop this into your stack if your LLM agents are struggling with persistent, adaptive state across long-running sessions.",
+    "source_angle": "Open-source GitHub release for agent memory",
+    "source_item": {
+      "title": "hindsightai/hindsight — Hindsight: Agent Memory That Learns",
+      "source": "GitHub Trending",
+      "link": "https://github.com/hindsightai/hindsight",
+      "source_tier": 2,
+      "engagement_score": 1573.0,
+      "local_newsworthiness_score": 25,
+      "summary": "Trending on GitHub today: +1573 stars. Hindsight: Agent Memory That Learns\n[Cluster context: 1 sources, engagement 1573, common terms: hindsightai/hindsight, stars., trending, github, learns.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 1573,
+        "common_terms": [
+          "hindsightai/hindsight",
+          "stars.",
+          "trending",
+          "github",
+          "learns",
+          "+1573",
+          "hindsight",
+          "memory"
+        ],
+        "cluster_summary": "1 sources, engagement 1573. Common terms: hindsightai/hindsight, stars., trending, github. Lead: hindsightai/hindsight — Hindsight: Agent Memory That Learns",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, hast du 'hindsightai/hindsight' auf dem Schirm? Das löst endlich das ewige Context-Window-Problem bei Agents, indem es relevante Erinnerungen aktiv lernt und filtert, statt einfach alles in den Prompt zu werfen. Wenn heute jemand an produktreifen Agenten baut, spart das direkt Token-Kosten und verhindert, dass die Modelle nach zehn Turns den Faden verlieren.",
+    "chloe_note": "Kurzes Update: *hindsightai/hindsight — Hindsight: Agent Memory That Learns* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um Open-source agent memory framework with high GitHub traction (1.5k+ stars). Passes Ships Test.Cluster context: 1 sources, engagement 1573. Common terms: hindsightai/hindsight, stars., trending, github. Ich habe es mit 85 Punkten bewertet. Hier der Link: https://github.com/hindsightai/hindsight"
   }
 ]
