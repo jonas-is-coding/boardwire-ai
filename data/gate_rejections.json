@@ -1,57 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-15T18:10:35.108973Z",
-    "stage": "review",
-    "title": "Krea 3 – An image model built for editing at scale",
-    "link": "https://www.krea.ai/krea-3",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-16T14:45:42.987289Z",
-    "stage": "review",
-    "title": "Ollama v0.40.5",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.5",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'Ollama v0.40.5'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-16T14:45:43.072726Z",
-    "stage": "review",
-    "title": "LangChain v1.6.11",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.11",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.6.11'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-16T14:45:43.159299Z",
-    "stage": "review",
-    "title": "vLLM v0.32.0rc1",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0rc1",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.32.0rc1'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-16T17:56:07.891148Z",
-    "stage": "review",
-    "title": "Ollama v0.40.5-rc0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.5-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.5-rc0'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-16T17:56:08.406155Z",
     "stage": "review",
     "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
@@ -1990,6 +1938,55 @@
     "stage": "review",
     "title": "LangChain v1.6.0",
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T07:03:06.113747Z",
+    "stage": "review",
+    "title": "Ollama v0.40.22",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+    "reasons": [
+      "Version-only release without concrete capability: 'Ollama v0.40.22'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T07:03:06.218237Z",
+    "stage": "review",
+    "title": "forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "link": "https://github.com/forcedotcom/sf-skills",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T07:03:06.322025Z",
+    "stage": "review",
+    "title": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "link": "https://github.com/MiniMax-AI/minimax-code",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T07:03:06.425905Z",
+    "stage": "review",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T07:03:06.528949Z",
+    "stage": "review",
+    "title": "Zerostack Client SDK – the Unix-like library for building agents",
+    "link": "https://crates.io/crates/zerostack-client-sdk",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

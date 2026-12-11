@@ -6,6 +6,11 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-11T07:03:06.528949Z` [review] **Zerostack Client SDK – the Unix-like library for building agents** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T07:03:06.425905Z` [review] **Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T07:03:06.322025Z` [review] **MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T07:03:06.218237Z` [review] **forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T07:03:06.113747Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
 - `2026-12-11T03:16:10.588866Z` [review] **LangChain v1.6.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T03:16:10.474543Z` [review] **Anthropic Python SDK v2.20.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T03:16:10.361210Z` [review] **Gemini Transcribe 1** — Post is empty; Post lacks a clear claim or insight
@@ -26,8 +31,3 @@ No pending review items.
 - `2026-12-08T03:27:22.597869Z` [review] **Claude Code v2.1.339** — Version-only release without concrete capability: 'Claude Code v2.1.339'
 - `2026-12-07T23:45:41.126843Z` [review] **jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-07T23:45:41.020923Z` [review] **BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T23:45:40.915768Z` [review] **vLLM v0.35.0rc2** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T23:45:40.809816Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
-- `2026-12-07T00:36:19.466334Z` [review] **jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T00:36:19.366061Z` [review] **Mistral Vibe: The coding agent for chonky codebases** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T00:36:19.266646Z` [review] **RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one** — Post is empty; Post lacks a clear claim or insight
