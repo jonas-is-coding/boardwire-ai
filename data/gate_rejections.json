@@ -1,36 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-15T14:53:58.610533Z",
-    "stage": "review",
-    "title": "LFM2.5-24B-A2B: Built for fast on-device agents",
-    "link": "https://www.liquid.ai/blog/lfm2-5-24b-a2b",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-15T14:53:58.773719Z",
-    "stage": "review",
-    "title": "Hugging Face Blog v1.5",
-    "link": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'Hugging Face Blog v1.5'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-15T14:53:58.939101Z",
-    "stage": "review",
-    "title": "lightseekorg/tokenspeed — TokenSpeed is a speed-of-light LLM inference engine.",
-    "link": "https://github.com/lightseekorg/tokenspeed",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-15T18:10:35.108973Z",
     "stage": "review",
     "title": "Krea 3 – An image model built for editing at scale",
@@ -1991,6 +1960,36 @@
     "stage": "review",
     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T03:16:10.361210Z",
+    "stage": "review",
+    "title": "Gemini Transcribe 1",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T03:16:10.474543Z",
+    "stage": "review",
+    "title": "Anthropic Python SDK v2.20.0",
+    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-11T03:16:10.588866Z",
+    "stage": "review",
+    "title": "LangChain v1.6.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

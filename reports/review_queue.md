@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-11T03:16:10.588866Z` [review] **LangChain v1.6.0** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T03:16:10.474543Z` [review] **Anthropic Python SDK v2.20.0** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-11T03:16:10.361210Z` [review] **Gemini Transcribe 1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-10T04:59:07.543429Z` [review] **Perplexity builds and secures AI search with Codex and Daybreak** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-10T04:59:07.443035Z` [review] **Agents That Wake Up: How CUGA Listens, Acts and Reports Back** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-10T04:59:07.343117Z` [review] **dbshare.town publishes SQLite databases via AT Protocol and Bluesky** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-07T00:36:19.466334Z` [review] **jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-07T00:36:19.366061Z` [review] **Mistral Vibe: The coding agent for chonky codebases** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-07T00:36:19.266646Z` [review] **RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T00:36:19.167839Z` [review] **Mid-conversation system instructions in the Gemini API** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-04T21:56:32.367814Z` [review] **How far behind are open-weight models?** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-04T21:56:32.288469Z` [review] **Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.** — Post is empty; Post lacks a clear claim or insight

@@ -19258,12 +19258,12 @@
   },
   {
     "id": "d7964be0409f",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-10T00:47:07.309757Z",
+    "status": "approved",
+    "created_at": "2026-12-11T03:16:09.990083Z",
     "score": 90,
-    "reason": "Official SDK update with async tools and Managed Agents custom policies. Ships today.",
-    "proposed_post": "Anthropic Python SDK v2.19.0 ships async tools, Managed Agents custom tool policies, and new Admin API connectors. Upgrade now to implement non-blocking tool execution and granular permission policies in your agent loops.",
-    "source_angle": "Anthropic Python SDK release",
+    "reason": "Official SDK update adding async tools and custom policies. Ships today.",
+    "proposed_post": "Anthropic Python SDK v2.19.0 is out with native async tools and Managed Agents custom policies. Upgrade now to implement fine-grained execution rules and non-blocking tool calls in your production loops.",
+    "source_angle": "Anthropic SDK release",
     "source_item": {
       "title": "Anthropic Python SDK v2.19.0",
       "source": "Anthropic Python SDK Releases",
@@ -19295,19 +19295,17 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-10T04:59:06.907081Z",
-    "defer_count": 2,
-    "original_score": 90,
-    "original_reason": "Official SDK update with async tools and Managed Agents custom policies. Ships today."
+    "breaking": false,
+    "reactivated_at": "2026-12-11T03:16:09.990083Z"
   },
   {
     "id": "16708f0d324a",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-10T00:47:08.929036Z",
-    "score": 85,
-    "reason": "Ships today with tangible features for custom HTTP gateways and remote MCP auth fixes.",
-    "proposed_post": "Claude Code v2.1.341 released with customHeadersHelper for adding dynamic HTTP request headers and fixes remote MCP sign-in persistence. Update your CLI to prevent lost session answers and dropped image inputs during agent runs.",
-    "source_angle": "Official Claude Code CLI release with gateway and MCP fixes",
+    "status": "approved",
+    "created_at": "2026-12-11T03:16:10.116904Z",
+    "score": 90,
+    "reason": "Ships today with direct fixes for custom HTTP gateways and remote MCP auth.",
+    "proposed_post": "Claude Code v2.1.341 ships today with fixes for custom HTTP gateways and remote MCP auth. Update your CLI to resolve remote tool authentication failures and streamline gateway routing in production.",
+    "source_angle": "Official release addressing MCP and gateway infrastructure.",
     "source_item": {
       "title": "Claude Code v2.1.341",
       "source": "Claude Code Releases",
@@ -19339,10 +19337,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-10T04:59:07.024193Z",
-    "defer_count": 2,
-    "original_score": 85,
-    "original_reason": "Ships today with tangible features for custom HTTP gateways and remote MCP auth fixes."
+    "breaking": false,
+    "reactivated_at": "2026-12-11T03:16:10.116904Z"
   },
   {
     "id": "3deb5c866571",
@@ -19424,8 +19420,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-10T04:59:07.143397Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-11T03:16:10.247492Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Hugging Face released recall-eval for agent memory testing with open code."
   }
