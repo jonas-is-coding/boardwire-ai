@@ -19044,7 +19044,7 @@
   },
   {
     "id": "595cca999f23",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-08T03:27:22.814741Z",
     "score": 85,
     "reason": "Official Tier 1 SDK release adding concrete beta features for user profiling and attestations.",
@@ -19082,11 +19082,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-08T03:27:22.814741Z"
+    "reactivated_at": "2026-12-08T03:27:22.814741Z",
+    "expired_at": "2026-12-11T03:11:23.714599Z"
   },
   {
     "id": "b06d076fedfb",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-08T03:27:04.752204Z",
     "score": 90,
     "reason": "Open-weight speech model released with strong community traction. Passes Ships Test.",
@@ -19125,11 +19126,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, Cohere hat gerade Transcribe 2 als Open-Weight rausgehauen und das Ding zieht auf HN ordentlich Wellen. \n\nFür unsere Leute ist das vor allem wegen der offenen Gewichte spannend, wenn man gerade an lokalen Voice-Pipelines schraubt und die API-Abhängigkeit umgehen will. \n\nLohnt sich definitiv für einen kurzen Quick-Take im Feed.",
-    "chloe_note": "*Cohere Transcribe 2: Open-Weight Speech Recognition* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Open-weight speech model released with strong community traction. Passes Ships Test.Cluster context: 1 sources, engagement 323. Common terms: recognition, hacker, open-weight, comments. Bewertung: 90. Quelle: https://cohere.com/blog/transcribe-2"
+    "chloe_note": "*Cohere Transcribe 2: Open-Weight Speech Recognition* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Open-weight speech model released with strong community traction. Passes Ships Test.Cluster context: 1 sources, engagement 323. Common terms: recognition, hacker, open-weight, comments. Bewertung: 90. Quelle: https://cohere.com/blog/transcribe-2",
+    "expired_at": "2026-12-11T03:11:23.714599Z"
   },
   {
     "id": "179d7b08aea0",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-09T00:36:55.011501Z",
     "score": 85,
     "reason": "Ships a concrete CLI extension for instant repository security configuration with zero friction.",
@@ -19167,7 +19169,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-09T00:36:55.011501Z"
+    "reactivated_at": "2026-12-09T00:36:55.011501Z",
+    "expired_at": "2026-12-11T03:11:23.714599Z"
   },
   {
     "id": "c1421c62912f",
@@ -19211,7 +19214,7 @@
   },
   {
     "id": "ca69eeb59060",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-09T00:36:51.920855Z",
     "score": 85,
     "reason": "Ships today: Claude Code v2.1.340 adds enterprise admin lock controls, Vertex Google sign-in, and gateway audit logs.",
@@ -19250,7 +19253,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, Anthropic hat gerade Claude Code v2.1.340 rausgehauen und das Admin-Zeug ist diesmal tatsächlich für Teams relevant. Die haben 'lockedEffortLevel' in die Managed Settings eingebaut, womit du als Admin das Effort-Level für die ganze Organisation fixieren kannst, plus Google Login für Vertex-User. Wenn du also verhindern willst, dass Leute im Team versehentlich mit zu niedrigen Tokens arbeiten oder Auth-Hürden haben, zieh dir das Changelog rein.",
-    "chloe_note": "Das Release liefert mit den 'lockedEffortLevel'-Einstellungen und den Audit-Logs konkrete Hebel für Teams. Damit besteht es den Ships Test, da Admins die CLI-Nutzung direkt steuern und deployen können. Ich setze es für den Feed frei."
+    "chloe_note": "Das Release liefert mit den 'lockedEffortLevel'-Einstellungen und den Audit-Logs konkrete Hebel für Teams. Damit besteht es den Ships Test, da Admins die CLI-Nutzung direkt steuern und deployen können. Ich setze es für den Feed frei.",
+    "expired_at": "2026-12-11T03:11:23.714599Z"
   },
   {
     "id": "d7964be0409f",
