@@ -6,6 +6,11 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-12T03:13:13.922268Z` [review] **LangChain v1.8.9** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T03:13:13.807128Z` [review] **OpenFace – A permanent archive for open-source AI models** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T03:13:13.691077Z` [review] **KKKKhazix/khazix-skills — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T03:13:13.576594Z` [review] **Claude Code v2.1.346** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T03:13:13.057571Z` [review] **Claude Code v2.1.345** — Version-only release without concrete capability: 'Claude Code v2.1.345'
 - `2026-12-11T07:03:06.528949Z` [review] **Zerostack Client SDK – the Unix-like library for building agents** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T07:03:06.425905Z` [review] **Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T07:03:06.322025Z` [review] **MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints** — Post is empty; Post lacks a clear claim or insight
@@ -26,8 +31,3 @@ No pending review items.
 - `2026-12-08T21:54:08.211552Z` [review] **Ash: a leading Physical AI model built for the edge** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-08T21:54:07.716470Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
 - `2026-12-08T03:27:33.733593Z` [review] **Joint statement from OpenAI and Anthropic on recent advances in cryptography** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-08T03:27:33.546744Z` [review] **vLLM v0.35.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.35.0'
-- `2026-12-08T03:27:33.358243Z` [review] **Copilot Fusion: #1 among coding agents, at one-third the cost** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-08T03:27:22.597869Z` [review] **Claude Code v2.1.339** — Version-only release without concrete capability: 'Claude Code v2.1.339'
-- `2026-12-07T23:45:41.126843Z` [review] **jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-07T23:45:41.020923Z` [review] **BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team** — Post is empty; Post lacks a clear claim or insight

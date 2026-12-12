@@ -19387,12 +19387,12 @@
   },
   {
     "id": "e1a6670ec21d",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-10T04:59:01.346775Z",
+    "status": "approved",
+    "created_at": "2026-12-12T03:13:12.932012Z",
     "score": 85,
-    "reason": "Hugging Face released recall-eval for agent memory testing with open code.",
-    "proposed_post": "Hugging Face released recall-eval, an open evaluation framework for testing agent memory systems. Use it to benchmark your agent's retrieval accuracy against standardized memory workloads before shipping to production.",
-    "source_angle": "Hugging Face open evaluation release",
+    "reason": "Hugging Face released recall-eval with open code for agent memory testing.",
+    "proposed_post": "Hugging Face released recall-eval, an open-source tool for testing agent memory retrieval. Use it to benchmark your agent's long-term recall accuracy before shipping to production.",
+    "source_angle": "Hugging Face release",
     "source_item": {
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "source": "Hugging Face Blog",
@@ -19422,14 +19422,12 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-11T07:03:05.876632Z",
-    "defer_count": 3,
-    "original_score": 85,
-    "original_reason": "Hugging Face released recall-eval for agent memory testing with open code."
+    "breaking": false,
+    "reactivated_at": "2026-12-12T03:13:12.932012Z"
   },
   {
     "id": "653691f630de",
-    "status": "deferred_due_to_cap",
+    "status": "rejected",
     "created_at": "2026-12-11T07:02:59.163060Z",
     "score": 85,
     "reason": "Ships workflow resume, enterprise auth, and UI improvements for Claude Code.",
@@ -19469,6 +19467,50 @@
     "deferred_at": "2026-12-11T07:03:05.995677Z",
     "defer_count": 1,
     "original_score": 85,
-    "original_reason": "Ships workflow resume, enterprise auth, and UI improvements for Claude Code."
+    "original_reason": "Ships workflow resume, enterprise auth, and UI improvements for Claude Code.",
+    "rejected_at": "2026-12-12T03:13:13.058898Z"
+  },
+  {
+    "id": "35097a42b800",
+    "status": "approved",
+    "created_at": "2026-12-12T03:13:08.505615Z",
+    "score": 82,
+    "reason": "Open-source Python agent framework with offline capability passes the Ships Test.",
+    "proposed_post": "PraisonAI released an open-source Python framework for running multi-agent AI systems fully offline. Use this to deploy private agent workflows on local hardware without data leaving your local environment.",
+    "source_angle": "Local-first agent framework",
+    "source_item": {
+      "title": "MervinPraison/PraisonAI — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/MervinPraison/PraisonAI",
+      "source_tier": 2,
+      "engagement_score": 24.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +24 stars. Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\n[Cluster context: 1 sources, engagement 24, common terms: anyone, who, regulated, computer., stars..]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 24,
+        "common_terms": [
+          "anyone",
+          "who",
+          "regulated",
+          "computer.",
+          "stars.",
+          "teams",
+          "github",
+          "+24"
+        ],
+        "cluster_summary": "1 sources, engagement 24. Common terms: anyone, who, regulated, computer.. Lead: MervinPraison/PraisonAI — Private AI agents for highly regulated teams, and for anyone who wants AI on their own compute",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, hast du PraisonAI auf dem Schirm? Ein Python-Framework für Agents, das komplett offline läuft und für regulierte Teams gedacht ist. Wer lokale Modelle verkettet und die Daten nicht nach außen geben darf, kann das Ding heute noch in den Stack werfen.",
+    "chloe_note": "Hey, *MervinPraison/PraisonAI — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.* habe ich gerade fuer den Publish-Queue freigegeben. Das passt fuer Builder besonders wegen Open-source Python agent framework with offline capability passes the Ships Test.Cluster context: 1 sources, engagement 24. Common terms: anyone, who, regulated, computer. Score aktuell: 82. Link: https://github.com/MervinPraison/PraisonAI"
   }
 ]
