@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-12T07:00:26.113795Z` [review] **Show HN: Cekura – Benchmarking emotional intelligence in voice AI** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T07:00:25.988549Z` [review] **zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T07:00:25.864640Z` [review] **LangChain v1.8.1** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-12T07:00:25.738320Z` [review] **weave-os/router — Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.922268Z` [review] **LangChain v1.8.9** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.807128Z` [review] **OpenFace – A permanent archive for open-source AI models** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.691077Z` [review] **KKKKhazix/khazix-skills — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-10T00:47:13.596926Z` [review] **Theta – A foundation model trained on neural network weights directly** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-10T00:47:13.472185Z` [review] **PurpleDoubleD/locally-uncensored — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no t** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-09T00:36:56.271055Z` [review] **Show HN: Minimail – A Gmail client for multiple accounts and AI agents** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-08T21:54:08.359516Z` [review] **On Donald Knuth’s lecture “Claude and The Art of Computer Programming”** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-08T21:54:08.211552Z` [review] **Ash: a leading Physical AI model built for the edge** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-08T21:54:07.716470Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
-- `2026-12-08T03:27:33.733593Z` [review] **Joint statement from OpenAI and Anthropic on recent advances in cryptography** — Post is empty; Post lacks a clear claim or insight

@@ -1,46 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-18T21:01:11.388519Z",
-    "stage": "review",
-    "title": "DeepSeek search and fetch – $0.75 per 1000 successful requests",
-    "link": "https://api-docs.deepseek.com/guides/search/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-18T21:01:11.537628Z",
-    "stage": "review",
-    "title": "LangChain v1.6.12",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.12",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.6.12'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-19T16:56:43.610147Z",
-    "stage": "review",
-    "title": "vLLM v0.32.0",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "reasons": [
-      "Version-only release without concrete capability: 'vLLM v0.32.0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-19T16:56:46.389076Z",
-    "stage": "review",
-    "title": "vLLM v0.32.1rc0",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.32.1rc0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.32.1rc0'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-19T16:56:46.460107Z",
     "stage": "review",
     "title": "Claude Code v2.1.303",
@@ -1987,6 +1946,46 @@
     "stage": "review",
     "title": "LangChain v1.8.9",
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-12T07:00:25.738320Z",
+    "stage": "review",
+    "title": "weave-os/router — Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "link": "https://github.com/weave-os/router",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-12T07:00:25.864640Z",
+    "stage": "review",
+    "title": "LangChain v1.8.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-12T07:00:25.988549Z",
+    "stage": "review",
+    "title": "zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "link": "https://github.com/zed-industries/gpui",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-12T07:00:26.113795Z",
+    "stage": "review",
+    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+    "link": "https://news.ycombinator.com/item?id=50840628",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
