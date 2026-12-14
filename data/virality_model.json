@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "trained_at": "2026-12-13T18:37:50.073925Z",
+  "trained_at": "2026-12-14T20:11:44.703861Z",
   "n_samples": 189,
   "feature_dim": 389,
   "embed_model": "BAAI/bge-small-en-v1.5",
