@@ -1,36 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-19T16:56:46.460107Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.303",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.303",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'Claude Code v2.1.303'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-19T19:46:20.624748Z",
-    "stage": "review",
-    "title": "vLLM v0.32.0rc3",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0rc3",
-    "reasons": [
-      "Boring release phrasing without concrete builder capability",
-      "Version-only release without concrete capability: 'vLLM v0.32.0rc3'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-19T19:46:21.720270Z",
-    "stage": "review",
-    "title": "DeepSeek V4.1 Flash 1017 (Max)",
-    "link": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-19T19:46:21.888061Z",
     "stage": "review",
     "title": "Show HN: Qwen3-4B with the AI writing tics trained out",
@@ -1986,6 +1955,36 @@
     "stage": "review",
     "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
     "link": "https://news.ycombinator.com/item?id=50840628",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-14T08:14:52.933337Z",
+    "stage": "review",
+    "title": "LangChain v1.9.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-14T08:14:53.107359Z",
+    "stage": "review",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-14T08:14:53.281783Z",
+    "stage": "review",
+    "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

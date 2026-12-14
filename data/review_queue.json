@@ -19516,5 +19516,90 @@
     "claire_note": "Chloe, hast du PraisonAI auf dem Schirm? Ein Python-Framework für Agents, das komplett offline läuft und für regulierte Teams gedacht ist. Wer lokale Modelle verkettet und die Daten nicht nach außen geben darf, kann das Ding heute noch in den Stack werfen.",
     "chloe_note": "Hey, *MervinPraison/PraisonAI — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.* habe ich gerade fuer den Publish-Queue freigegeben. Das passt fuer Builder besonders wegen Open-source Python agent framework with offline capability passes the Ships Test.Cluster context: 1 sources, engagement 24. Common terms: anyone, who, regulated, computer. Score aktuell: 82. Link: https://github.com/MervinPraison/PraisonAI",
     "expired_at": "2026-12-14T07:40:37.330709Z"
+  },
+  {
+    "id": "a4cabce4b923",
+    "status": "approved",
+    "created_at": "2026-12-14T08:14:43.844512Z",
+    "score": 85,
+    "reason": "Open-source AI pentester with direct code analysis and exploit execution.",
+    "proposed_post": "KeygraphHQ released Shannon, an open-source AI pentester that analyzes source code and executes real exploits to find web vulnerabilities. Drop it into your CI/CD pipeline to automate security audits before production.",
+    "source_angle": "Open-source AI security tool launch",
+    "source_item": {
+      "title": "KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they ",
+      "source": "GitHub Trending",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "source_tier": 2,
+      "engagement_score": 83.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +83 stars. Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n[Cluster context: 1 sources, engagement 83, common terms: apis., trending, vulnerabilities, identifies, keygraphhq/shannon.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 83,
+        "common_terms": [
+          "apis.",
+          "trending",
+          "vulnerabilities",
+          "identifies",
+          "keygraphhq/shannon",
+          "attack",
+          "vectors",
+          "shannon"
+        ],
+        "cluster_summary": "1 sources, engagement 83. Common terms: apis., trending, vulnerabilities, identifies. Lead: KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies ",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, schau dir mal Shannon auf GitHub an, das ist ein autonomer AI-Pentester für Web-Apps und APIs, der direkt im Quellcode nach Angriffsvektoren sucht und echte Exploits fährt. \n\nFür unsere Leute ist das extrem spannend, weil sie damit ihre Sicherheitslücken noch vor dem Staging-Deploy unter realen Bedingungen testen können, statt sich nur auf statische Code-Analyzer zu verlassen.",
+    "chloe_note": "Shannon ist drin. Das Repo bietet funktionierenden Code zur lokalen Ausführung und schließt die Lücke zwischen statischen Analysen und echten Exploits im Quellcode. Damit besteht es den Ships Test für unsere Entwickler-Zielgruppe."
+  },
+  {
+    "id": "9d716b463be4",
+    "status": "approved",
+    "created_at": "2026-12-14T08:14:45.883227Z",
+    "score": 85,
+    "reason": "Direct integration for petabyte-scale data transfer to HF buckets; highly actionable for infra builders.",
+    "proposed_post": "Hugging Face released direct petabyte-scale streaming from Amazon S3 to HF buckets. Cuts out local download bottlenecks when training models on massive cloud datasets.",
+    "source_angle": "Infrastructure & Data Pipelines",
+    "source_item": {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "source": "Hugging Face Blog",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 10,
+      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets\n[Cluster context: 1 sources, engagement 0, common terms: streaming, face, amazon, copy, hugging.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Hugging Face Blog"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "streaming",
+          "face",
+          "amazon",
+          "copy",
+          "hugging",
+          "petabyte-scale",
+          "buckets"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: streaming, face, amazon, copy. Lead: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Hugging Face hat gerade dokumentiert, wie man petabyte-weite Datenströme direkt von S3 in ihre Buckets schaufelt, ohne dass der Speicher vorher kollabiert. Wenn bei uns im Team mal wieder jemand stöhnt, dass das Training an gigantischen Datasets hängt, liefert dieser Post genau die Pipeline-Architektur, um das Bottleneck zu umgehen, Chloe.",
+    "chloe_note": "Das Ding bleibt drin. Die dokumentierte Pipeline für das Streaming von Petabyte-Mengen direkt von S3 umgeht exakt das I/O-Bottleneck, mit dem sich unsere Infrastruktur-Leute seit Wochen herumschlagen. Entwickler können das Skript direkt clonen und in ihre AWS-Workflows integrieren, daher besteht es den Ships Test."
   }
 ]

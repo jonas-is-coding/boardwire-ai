@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-14T08:14:53.281783Z` [review] **Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-14T08:14:53.107359Z` [review] **AI is writing the equivalent of the public internet every 15 days** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-14T08:14:52.933337Z` [review] **LangChain v1.9.1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T07:00:26.113795Z` [review] **Show HN: Cekura – Benchmarking emotional intelligence in voice AI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T07:00:25.988549Z` [review] **zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T07:00:25.864640Z` [review] **LangChain v1.8.1** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-10T04:59:07.343117Z` [review] **dbshare.town publishes SQLite databases via AT Protocol and Bluesky** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-10T04:59:07.243365Z` [review] **LangChain v1.9.3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.3'
 - `2026-12-10T00:47:13.725958Z` [review] **langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / Q** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-10T00:47:13.596926Z` [review] **Theta – A foundation model trained on neural network weights directly** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-10T00:47:13.472185Z` [review] **PurpleDoubleD/locally-uncensored — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no t** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-09T00:36:56.271055Z` [review] **Show HN: Minimail – A Gmail client for multiple accounts and AI agents** — Post is empty; Post lacks a clear claim or insight
