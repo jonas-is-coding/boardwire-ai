@@ -686,5 +686,13 @@
     "followers": 42,
     "follows": 188,
     "posts": 80
+  },
+  {
+    "observed_at": "2026-12-15T23:56:05.882659Z",
+    "did": "did:plc:e4wr5lkpn63w5hy6iisnauqu",
+    "handle": "boardwire.bsky.social",
+    "followers": 41,
+    "follows": 191,
+    "posts": 80
   }
 ]
