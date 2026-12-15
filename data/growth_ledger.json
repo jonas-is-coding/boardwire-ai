@@ -2294,6 +2294,44 @@
         "follows @stellaathena.bsky.social"
       ],
       "followed_at": "2026-12-09T22:46:42.983330Z"
+    },
+    "did:plc:avvnvgdxe2t56g6yz2mzx4n6": {
+      "handle": "umairmi.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4ol2x2zmx2w",
+      "channel": "seed_followers",
+      "score": 3.0,
+      "mode": "discover",
+      "via": [
+        "follows @hamel.bsky.social",
+        "follows @rasbt.bsky.social",
+        "follows @kylelo.bsky.social",
+        "follows @stellaathena.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-12-15T04:04:38.683512Z"
+    },
+    "did:plc:42sq5dr744l6bf6od4htik2q": {
+      "handle": "amaurieugeniojr.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4ol3viksm2v",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@simonwillison.net follows"
+      ],
+      "followed_at": "2026-12-15T04:05:10.575418Z"
+    },
+    "did:plc:xoaynnii4lp62rc6cpdckkha": {
+      "handle": "aimoneyhub.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4ol54gpsf2n",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @emollick.bsky.social",
+        "follows @ai2.bsky.social"
+      ],
+      "followed_at": "2026-12-15T04:05:51.415679Z"
     }
   },
   "runs": [
@@ -3128,6 +3166,23 @@
       ],
       "started_at": "2026-12-09T22:45:57.539566Z",
       "finished_at": "2026-12-09T22:46:42.985981Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 3,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "umairmi.bsky.social",
+        "amaurieugeniojr.bsky.social",
+        "aimoneyhub.bsky.social"
+      ],
+      "started_at": "2026-12-15T04:04:38.334524Z",
+      "finished_at": "2026-12-15T04:05:51.418864Z"
     }
   ],
   "pinned_thread": {
