@@ -1,34 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-19T19:46:21.888061Z",
-    "stage": "review",
-    "title": "Show HN: Qwen3-4B with the AI writing tics trained out",
-    "link": "https://100toolkit.com/blog/deslop-model/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-19T19:46:22.056079Z",
-    "stage": "review",
-    "title": "How to continue a GitHub Copilot app session in VS Code",
-    "link": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-20T14:58:01.474838Z",
-    "stage": "review",
-    "title": "Servers v2.0.0",
-    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Servers v2.0.0'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-20T14:58:03.169064Z",
     "stage": "review",
     "title": "Claude Code v2.1.304",
@@ -1985,6 +1956,36 @@
     "stage": "review",
     "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
     "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T07:32:31.158785Z",
+    "stage": "review",
+    "title": "LangChain v1.7.0",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T07:32:31.317787Z",
+    "stage": "review",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "link": "https://news.ycombinator.com/item?id=50891739",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T07:32:31.474194Z",
+    "stage": "review",
+    "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

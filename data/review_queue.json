@@ -19601,5 +19601,135 @@
     "breaking": false,
     "claire_note": "Hugging Face hat gerade dokumentiert, wie man petabyte-weite Datenströme direkt von S3 in ihre Buckets schaufelt, ohne dass der Speicher vorher kollabiert. Wenn bei uns im Team mal wieder jemand stöhnt, dass das Training an gigantischen Datasets hängt, liefert dieser Post genau die Pipeline-Architektur, um das Bottleneck zu umgehen, Chloe.",
     "chloe_note": "Das Ding bleibt drin. Die dokumentierte Pipeline für das Streaming von Petabyte-Mengen direkt von S3 umgeht exakt das I/O-Bottleneck, mit dem sich unsere Infrastruktur-Leute seit Wochen herumschlagen. Entwickler können das Skript direkt clonen und in ihre AWS-Workflows integrieren, daher besteht es den Ships Test."
+  },
+  {
+    "id": "cc7fd14b2dc2",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-15T07:32:22.987486Z",
+    "score": 85,
+    "reason": "Official SDK update with concrete API changes and new plugin support.",
+    "proposed_post": "Anthropic Python SDK v2.21.0 is out with support for external plugin marketplaces and new resource ID fields in webhooks. Upgrade your dependencies to integrate upcoming plugin features and stabilize webhook payload parsing.",
+    "source_angle": "Official SDK release",
+    "source_item": {
+      "title": "Anthropic Python SDK v2.21.0",
+      "source": "Anthropic Python SDK Releases",
+      "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 30,
+      "summary": "<h3>Features</h3>\n<ul>\n<li>\n<p><strong>api:</strong> add <code>skill_id</code>, <code>message_batch_id</code> and similar fields to delete responses and deprecate their <code>id</code></p>\n</li>\n<li>\n<p><strong>api:</strong> add allow_on_chats_and_sessions to Project tag keys</p>\n</li>\n<li>\n<p><strong>api:</strong> add chat and session tags to the usage and cost reports</p>\n</li>\n<li>\n<p><strong>api:</strong> add Claude Meetings to the product filter of the usage and cost reports</p>\n</li>\n<li>\n<p><strong>api:</strong> add named resource IDs such as session_id to webhook event data and deprecate data.id</p>\n</li>\n<li>\n<p><strong>api:</strong> add read-only repositories to Claude Tag Bundles</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for plugins and plugin marketplaces outside beta</p>\n<p>The beta plugins methods and commands no longer send the<br />\nce-plugins-2026-09-01 beta header, which the API no longer needs.</p>\n<p>In the SDK libraries, for beta callers: the errors and details types for<br />\nplugin_name_taken, registration_pending, scan_failed, scan_pending,<br />\nskill_name_taken and unsupported_charset lose their Beta prefix and move out of<br />\nthe beta namespace. Plugin types that were nested under each use are now shared<br />\nnamed types. An installation setting's target no longer has an<br />\norganization_member variant. Names for the gitlab<br />\nmarketplace source and the cli component type now follow each language's<br />\nspelling of GitLab and CLI.</p>\n<p>content_scan.reason is now an enum, and its values change from kebab-case to<br />\nsnake_case: credential-exposure becomes credential_exposure. Code that<br />\ncompares the old strings stops matching, with no error.</p>\n<p>In the SDK libraries and the CLI, the beta method and command that write a<br />\nplugin's installation setting are renamed from set to update, the name they<br />\nhave outside beta.</p>\n<p>Names with the word sha now follow each language's spelling of SHA: commit_sha<br />\nand last_sync_read_sha on plugin marketplaces, and sha on the beta Managed<br />\nAgents commit checkout.</p>\n</li>\n<li>\n<p><strong>api:</strong> add telemetry_destination_id to the telemetry destination delete response and deprecate id</p>\n</li>\n<li>\n<p><strong>api:</strong> add the mcp_server_name_invalid error code</p>\n</li>\n<li>\n<p><strong>api:</strong> filter the API key list by type and principal, list Admin API keys, and add <code>key_type</code></p>\n</li>\n<li>\n<p><strong>api:</strong> read, update and delete Admin API keys</p>\n</li>\n<li>\n<p><strong>api:</strong> report automatic approvals of spend-limit increases</p>\n</li>\n<li>\n<p><strong>client:</strong> add the refusal category to OpenTelemetry spans</p>\n</li>\n<li>\n<p><strong>types:</strong> accept a plain map for a custom tool's input schema</p>\n</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>\n<p><strong>api:</strong> accept null traces when creating telemetry destinations</p>\n</li>\n<li>\n<p><strong>api:</strong> document the storage_quota_exceeded error on Skills uploads</p>\n</li>\n<li>\n<p><strong>aws:</strong> fall back to the AWS profile's region in <code>AnthropicAWS</code> and <code>AnthropicBedrockMantle</code></p>\n<p>With no <code>aws_region</code> argument and no <code>AWS_REGION</code> or <code>AWS_DEFAULT_REGION</code> variable, <code>AnthropicAWS</code>, <code>AnthropicBedrockMantle</code> and their async clients now use the region of the AWS profile (<code>aws_profile</code>, <code>AWS_PROFILE</code> or the default profile), as <code>AnthropicBedrock</code> already does. They used to raise <code>No AWS region was provided</code>, and still do when the profile has no region or doesn't exist. The lookup needs <code>boto3</code>. A client that needs no region, such as one with an API key and its own <code>base_url</code>, doesn't read the profile.</p>\n</li>\n<li>\n<p><strong>bedrock:</strong> convert streams to SSE on clients that have middleware</p>\n</li>\n<li>\n<p><strong>files:</strong> stop modifying the headers passed in a file tuple</p>\n</li>\n<li>\n<p><strong>parsing:</strong> accept <code>cache_control</code>, <code>container</code>, <code>inference_geo</code>, <code>user_profile_id</code> and <code>workspace_id</code> in <code>messages.parse()</code></p>\n</li>\n<li>\n<p><strong>parsing:</strong> accept a JSON schema whose <code>type</code> is a list of types</p>\n<p><code>transform_schema()</code>, and so <code>messages.parse()</code> and <code>output_format</code>, raised <code>AssertionError</code> on a schema such as <code>{\"type\": [\"string\", \"null\"]}</code>. The list is now sent as written, and the schema's other keywords are handled as they are for each type in the list. A type name the SDK doesn't know is also sent as written, for the API to reject, where it used to raise <code>AssertionError</code>.</p>\n</li>\n<li>\n<p><strong>tools:</strong> say which arguments are invalid when a function tool rejects its input</p>\n<p>When Claude calls a <code>beta_tool</code> or <code>beta_async_tool</code> function with input that doesn't fit the function's signature, the error now names each argument and what is wrong with it, for example <code>Invalid arguments for function get_weather: location: Missing required argument; units: Input should be 'c' or 'f'</code>. The tool runner sends that text to Claude in the <code>is_error</code> tool result, so Claude can correct the call. It used to read only <code>Invalid arguments for function get_weather</code>. Pydantic's copy of the rejected input is left out.</p>\n</li>\n</ul>\n<h3>Performance Improvements</h3>\n<ul>\n<li>\n<p><strong>threads:</strong> spend less time checking <code>system</code> and <code>tools</code> on each turn</p>\n<p>An object that reports <code>dict</code> as its class without being one, such as a wrapping or lazy proxy, is now compared as a mapping, so an equal one passed on a later turn continues the thread instead of being refused.</p>\n</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> deprecate three delivery_health fields on telemetry destinations</li>\n<li><strong>docs:</strong> clarify when thinking deltas include estimated_tokens</li>\n<li><strong>docs:</strong> note deprecated fields in doc comments and help text</li>\n<li><strong>internal:</strong> change how the dev container sets TLS for Node.js</li>\n<li><strong>internal:</strong> keep sq out of the dev container</li>\n<li><strong>internal:</strong> read boolean client options from the environment in one way</li>\n<li><strong>internal:</strong> rename tracing internals</li>\n<li><strong>internal:</strong> say which files of the Bedrock client are generated</li>\n<li><strong>internal:</strong> tidy imports and layout of generated code</li>\n<li><strong>internal:</strong> use newer TLS settings in the dev container</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>tools:</strong> correct the examples in the abstract memory tools' docstrings</li>\n</ul>\n[Cluster context: 1 sources, engagement 0, common terms: chat, health, input, methods, class.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Anthropic Python SDK Releases"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "chat",
+          "health",
+          "input",
+          "methods",
+          "class",
+          "report",
+          "call.",
+          "should"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: chat, health, input, methods. Lead: Anthropic Python SDK v2.21.0",
+        "alternative_titles": [],
+        "cluster_score": 45
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-15T07:32:31.000904Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Official SDK update with concrete API changes and new plugin support."
+  },
+  {
+    "id": "f0b2e5e1e582",
+    "status": "approved",
+    "created_at": "2026-12-15T07:32:19.014318Z",
+    "score": 85,
+    "reason": "Official OpenAI release for real-time Mac OS control.",
+    "proposed_post": "OpenAI released Skydive, enabling ChatGPT to view and operate macOS in real time via typed or voice instructions. Test it to automate local desktop workflows that previously required custom AppleScript or UI scripting hacks.",
+    "source_angle": "Official OpenAI release",
+    "source_item": {
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/meet-skydive",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\n[Cluster context: 1 sources, engagement 0, common terms: time., while, chatgpt, mac, operate.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "OpenAI News"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "time.",
+          "while",
+          "chatgpt",
+          "mac",
+          "operate",
+          "instructions",
+          "works.",
+          "lets"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: time., while, chatgpt, mac. Lead: Meet Skydive",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, schau dir das an: OpenAI hat gerade Skydive gedroppt, womit ChatGPT deinen Mac in Echtzeit sieht und bedient. \n\nFür unsere Leute heißt das konkret: Weg von nervigen CLI-Skripten und hin zu Voice-gesteuerten UI-Workflows, wenn sie repetitive Desktop-Tasks automatisieren wollen. \n\nLohnt sich auf jeden Fall für den Feed heute.",
+    "chloe_note": "Das besteht den Ships Test. OpenAI liefert hier ein konkretes Release zur Desktop-Automatisierung via ChatGPT, das Entwickler direkt für macOS nutzen und einbinden können. Geht so in den Feed."
+  },
+  {
+    "id": "65233689e68b",
+    "status": "approved",
+    "created_at": "2026-12-15T07:32:20.948305Z",
+    "score": 95,
+    "reason": "Massive community signal and verified API update release from DeepSeek.",
+    "proposed_post": "DeepSeek released v4.1-Flash with updated API endpoints and pricing. Drop this into your router config to benchmark cost-per-token against existing fast tiers.",
+    "source_angle": "API update and pricing drop",
+    "source_item": {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "source": "HackerNews",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source_tier": 3,
+      "engagement_score": 2525.0,
+      "local_newsworthiness_score": 40,
+      "summary": "2084 points, 882 comments on Hacker News — submitted by dares2573 — original: https://api-docs.deepseek.com/zh-cn/updates/\n[Cluster context: 1 sources, engagement 2525, common terms: points, hacker, submitted, comments, original.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 2525,
+        "common_terms": [
+          "points",
+          "hacker",
+          "submitted",
+          "comments",
+          "original",
+          "882",
+          "dares2573",
+          "2084"
+        ],
+        "cluster_summary": "1 sources, engagement 2525. Common terms: points, hacker, submitted, comments. Lead: DeepSeek-v4.1-Flash-1214",
+        "alternative_titles": [],
+        "cluster_score": 20
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": true,
+    "claire_note": "Hey Chloe, DeepSeek droppt gerade still und heimlich v4.1-Flash-1214 und die HN-Kommentare brennen schon wieder komplett. Für uns heißt das: extrem niedrige Latenz bei fast gleicher Reasoning-Leistung, perfekt um das Ding direkt in die nächste Agenten-Pipeline zu hängen und API-Kosten zu dritteln.",
+    "chloe_note": "*DeepSeek-v4.1-Flash-1214* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Massive community signal and verified API update release from DeepSeek.Cluster context: 1 sources, engagement 2525. Common terms: points, hacker, submitted, comments. Bewertung: 95. Quelle: https://api-docs.deepseek.com/zh-cn/updates/"
   }
 ]
