@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-15T11:18:06.790507Z` [review] **Anthropic releases intentionally obfuscated Lean proofs for claimed statements** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-15T11:18:06.590629Z` [review] **Programmatic Inference: Compiling Requests into Self-Verifying Programs** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-15T11:18:06.398268Z` [review] **LangChain v1.9.5** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.5'
+- `2026-12-15T11:18:06.208475Z` [review] **vLLM v0.36.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc0'
 - `2026-12-15T07:32:31.474194Z` [review] **Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-15T07:32:31.317787Z` [review] **Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-15T07:32:31.158785Z` [review] **LangChain v1.7.0** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-11T07:03:06.218237Z` [review] **forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T07:03:06.113747Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
 - `2026-12-11T03:16:10.588866Z` [review] **LangChain v1.6.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T03:16:10.474543Z` [review] **Anthropic Python SDK v2.20.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T03:16:10.361210Z` [review] **Gemini Transcribe 1** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-10T04:59:07.543429Z` [review] **Perplexity builds and secures AI search with Codex and Daybreak** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-10T04:59:07.443035Z` [review] **Agents That Wake Up: How CUGA Listens, Acts and Reports Back** — Post is empty; Post lacks a clear claim or insight

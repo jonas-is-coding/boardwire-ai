@@ -1,44 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-20T14:58:03.169064Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.304",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-20T14:58:03.239431Z",
-    "stage": "review",
-    "title": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "link": "https://github.com/vllm-project/vllm",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-20T14:58:03.308249Z",
-    "stage": "review",
-    "title": "sickn33/agentic-awesome-skills — AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,600+ agentic skills",
-    "link": "https://github.com/sickn33/agentic-awesome-skills",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-20T18:26:30.161911Z",
-    "stage": "review",
-    "title": "Ollama v0.40.4-rc2",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc2",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.4-rc2'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-20T18:26:30.232496Z",
     "stage": "review",
     "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
@@ -1986,6 +1947,48 @@
     "stage": "review",
     "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
     "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T11:18:06.208475Z",
+    "stage": "review",
+    "title": "vLLM v0.36.0rc0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'vLLM v0.36.0rc0'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T11:18:06.398268Z",
+    "stage": "review",
+    "title": "LangChain v1.9.5",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.9.5'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T11:18:06.590629Z",
+    "stage": "review",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-15T11:18:06.790507Z",
+    "stage": "review",
+    "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
