@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-20T18:26:30.232496Z",
-    "stage": "review",
-    "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
-    "link": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-20T18:26:30.306280Z",
-    "stage": "review",
-    "title": "Launch HN: Laminar (YC S24) – RL-trained model that finds errors in agent traces",
-    "link": "https://news.ycombinator.com/item?id=50154029",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-20T18:26:30.378294Z",
     "stage": "review",
     "title": "Meta shakes up the frontiers, open and closed",
@@ -1989,6 +1969,27 @@
     "stage": "review",
     "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
     "link": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T04:43:44.884971Z",
+    "stage": "review",
+    "title": "LangChain v1.8.10",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.8.10'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T04:43:45.038757Z",
+    "stage": "review",
+    "title": "Browser in the Agent API",
+    "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-16T04:43:45.038757Z` [review] **Browser in the Agent API** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T04:43:44.884971Z` [review] **LangChain v1.8.10** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.10'
 - `2026-12-15T11:18:06.790507Z` [review] **Anthropic releases intentionally obfuscated Lean proofs for claimed statements** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-15T11:18:06.590629Z` [review] **Programmatic Inference: Compiling Requests into Self-Verifying Programs** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-15T11:18:06.398268Z` [review] **LangChain v1.9.5** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.5'
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-11T07:03:06.425905Z` [review] **Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T07:03:06.322025Z` [review] **MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-11T07:03:06.218237Z` [review] **forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T07:03:06.113747Z` [review] **Ollama v0.40.22** — Version-only release without concrete capability: 'Ollama v0.40.22'
-- `2026-12-11T03:16:10.588866Z` [review] **LangChain v1.6.0** — Post is empty; Post lacks a clear claim or insight
