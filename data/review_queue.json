@@ -19855,14 +19855,14 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-16T19:53:16.934951Z",
-    "defer_count": 2,
+    "deferred_at": "2026-12-16T22:08:37.402279Z",
+    "defer_count": 3,
     "original_score": 90,
     "original_reason": "Direct release with concrete CLI updates, hook attachments, and automated config recovery."
   },
   {
     "id": "737d156d0c49",
-    "status": "deferred_due_to_cap",
+    "status": "rejected",
     "created_at": "2026-12-16T06:56:35.322009Z",
     "score": 85,
     "reason": "NVIDIA and Kumo-Labs released weights and model card for tabular language prediction.",
@@ -19902,7 +19902,8 @@
     "deferred_at": "2026-12-16T06:56:46.754992Z",
     "defer_count": 1,
     "original_score": 85,
-    "original_reason": "NVIDIA and Kumo-Labs released weights and model card for tabular language prediction."
+    "original_reason": "NVIDIA and Kumo-Labs released weights and model card for tabular language prediction.",
+    "rejected_at": "2026-12-16T22:08:37.544349Z"
   },
   {
     "id": "71147d3fa398",

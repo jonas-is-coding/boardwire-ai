@@ -1,55 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-22T15:06:01.036636Z",
-    "stage": "review",
-    "title": "Claude Duet",
-    "link": "https://claude.com/product/claude-duet",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-22T18:27:58.455391Z",
-    "stage": "review",
-    "title": "LangChain v1.7.0",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.0",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.7.0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-22T18:27:58.650995Z",
-    "stage": "review",
-    "title": "Launch HN: Alter (YC S25) – Access control for multi-user agents",
-    "link": "https://alterauth.com/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-22T18:27:58.740223Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.308",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.308",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'Claude Code v2.1.308'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-23T14:56:24.982329Z",
-    "stage": "review",
-    "title": "Build more responsive apps with the Decisions API",
-    "link": "https://openai.com/index/decisions-api",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-23T14:56:25.154083Z",
     "stage": "review",
     "title": "LangChain v1.6.13",
@@ -1990,6 +1940,55 @@
     "stage": "review",
     "title": "Go Contributions in the LLM Era",
     "link": "https://go.dev/blog/llm-era",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T22:08:37.514832Z",
+    "stage": "review",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "reasons": [
+      "Duplicate or near-duplicate post detected"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T22:08:37.645587Z",
+    "stage": "review",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T22:08:37.748282Z",
+    "stage": "review",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T22:08:37.851277Z",
+    "stage": "review",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T22:08:37.953715Z",
+    "stage": "review",
+    "title": "Gemini Decision 2",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

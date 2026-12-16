@@ -6,6 +6,11 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-16T22:08:37.953715Z` [review] **Gemini Decision 2** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T22:08:37.851277Z` [review] **Ollive AI keeps agents in check with the Decisions API and Codex** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T22:08:37.748282Z` [review] **AI use is accelerating. So is the gap between companies.** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T22:08:37.645587Z` [review] **AI attack tools are making margin calls on tech debt** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T22:08:37.514832Z` [review] **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** — Duplicate or near-duplicate post detected
 - `2026-12-16T19:53:17.901125Z` [review] **Go Contributions in the LLM Era** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T19:53:17.715866Z` [review] **10 years after "stop training radiologists", AI fails 81-93% of full CT reports** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T19:53:17.527843Z` [review] **Gemini Titanium** — Post is empty; Post lacks a clear claim or insight
@@ -26,8 +31,3 @@ No pending review items.
 - `2026-12-14T08:14:53.107359Z` [review] **AI is writing the equivalent of the public internet every 15 days** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-14T08:14:52.933337Z` [review] **LangChain v1.9.1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T07:00:26.113795Z` [review] **Show HN: Cekura – Benchmarking emotional intelligence in voice AI** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T07:00:25.988549Z` [review] **zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T07:00:25.864640Z` [review] **LangChain v1.8.1** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T07:00:25.738320Z` [review] **weave-os/router — Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T03:13:13.922268Z` [review] **LangChain v1.8.9** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T03:13:13.807128Z` [review] **OpenFace – A permanent archive for open-source AI models** — Post is empty; Post lacks a clear claim or insight
