@@ -1,45 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-21T15:05:32.965777Z",
-    "stage": "review",
-    "title": "OpenAI models are coming to Google Cloud",
-    "link": "https://openai.com/index/openai-models-google-cloud",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-21T18:32:26.972434Z",
-    "stage": "review",
-    "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-    "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-22T15:06:00.862748Z",
-    "stage": "review",
-    "title": "Anthropic Python SDK v2.1.0",
-    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.1.0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-22T15:06:00.949576Z",
-    "stage": "review",
-    "title": "LangChain v1.4.7",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.7",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-22T15:06:01.036636Z",
     "stage": "review",
     "title": "Claude Duet",
@@ -1990,6 +1950,46 @@
     "stage": "review",
     "title": "LangChain v1.2.1",
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T19:53:17.339150Z",
+    "stage": "review",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T19:53:17.527843Z",
+    "stage": "review",
+    "title": "Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T19:53:17.715866Z",
+    "stage": "review",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T19:53:17.901125Z",
+    "stage": "review",
+    "title": "Go Contributions in the LLM Era",
+    "link": "https://go.dev/blog/llm-era",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

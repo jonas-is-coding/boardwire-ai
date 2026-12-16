@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-16T19:53:17.901125Z` [review] **Go Contributions in the LLM Era** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T19:53:17.715866Z` [review] **10 years after "stop training radiologists", AI fails 81-93% of full CT reports** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T19:53:17.527843Z` [review] **Gemini Titanium** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T19:53:17.339150Z` [review] **New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T06:56:47.154356Z` [review] **LangChain v1.2.1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T06:56:46.965269Z` [review] **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T06:56:46.842599Z` [review] **We call upon Congress to protect open source and open-weight A.I.** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-12T07:00:25.738320Z` [review] **weave-os/router — Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.922268Z` [review] **LangChain v1.8.9** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.807128Z` [review] **OpenFace – A permanent archive for open-source AI models** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T03:13:13.691077Z` [review] **KKKKhazix/khazix-skills — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T03:13:13.576594Z` [review] **Claude Code v2.1.346** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T03:13:13.057571Z` [review] **Claude Code v2.1.345** — Version-only release without concrete capability: 'Claude Code v2.1.345'
-- `2026-12-11T07:03:06.528949Z` [review] **Zerostack Client SDK – the Unix-like library for building agents** — Post is empty; Post lacks a clear claim or insight

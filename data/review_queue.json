@@ -19855,8 +19855,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-16T06:56:46.657126Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-16T19:53:16.934951Z",
+    "defer_count": 2,
     "original_score": 90,
     "original_reason": "Direct release with concrete CLI updates, hook attachments, and automated config recovery."
   },
@@ -19903,5 +19903,71 @@
     "defer_count": 1,
     "original_score": 85,
     "original_reason": "NVIDIA and Kumo-Labs released weights and model card for tabular language prediction."
+  },
+  {
+    "id": "71147d3fa398",
+    "status": "deferred_generation_unavailable",
+    "created_at": "2026-12-16T19:53:03.875727Z",
+    "score": 65,
+    "reason": "deferred: generation provider unavailable",
+    "proposed_post": "",
+    "source_angle": "Rule-based",
+    "source_item": {
+      "title": "Anthropic Python SDK v2.22.0",
+      "source": "Anthropic Python SDK Releases",
+      "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 65
+    },
+    "deferred_at": "2026-12-16T19:53:03.875684Z",
+    "defer_count": 1,
+    "original_score": 65,
+    "original_reason": "deferred: generation provider unavailable",
+    "card_path": null
+  },
+  {
+    "id": "b8127a0ab31e",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-16T19:53:04.664309Z",
+    "score": 85,
+    "reason": "Open-source .NET IDE shipped with built-in MCP server for coding agents.",
+    "proposed_post": "Passenger is a new open-source C#/.NET IDE with a built-in MCP server for coding agents, Roslyn-powered editing, and Hot Reload. Drop it into your workflow if you need native agent tooling outside VS Code.",
+    "source_angle": "Open-source IDE with native MCP server support",
+    "source_item": {
+      "title": "Zaneris/passenger — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML to",
+      "source": "GitHub Trending",
+      "link": "https://github.com/Zaneris/passenger",
+      "source_tier": 2,
+      "engagement_score": 521.0,
+      "local_newsworthiness_score": 105,
+      "summary": "Trending on GitHub today: +521 stars. An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.\n[Cluster context: 1 sources, engagement 521, common terms: xaml, built, profiler, mcp, editor.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 521,
+        "common_terms": [
+          "xaml",
+          "built",
+          "profiler",
+          "mcp",
+          "editor",
+          "cpu",
+          "trending",
+          "own"
+        ],
+        "cluster_summary": "1 sources, engagement 521. Common terms: xaml, built, profiler, mcp. Lead: Zaneris/passenger — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powe",
+        "alternative_titles": [],
+        "cluster_score": 55
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-16T19:53:17.148433Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Open-source .NET IDE shipped with built-in MCP server for coding agents."
   }
 ]
