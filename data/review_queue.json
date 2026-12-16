@@ -19519,7 +19519,7 @@
   },
   {
     "id": "a4cabce4b923",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-14T08:14:43.844512Z",
     "score": 85,
     "reason": "Open-source AI pentester with direct code analysis and exploit execution.",
@@ -19558,11 +19558,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, schau dir mal Shannon auf GitHub an, das ist ein autonomer AI-Pentester für Web-Apps und APIs, der direkt im Quellcode nach Angriffsvektoren sucht und echte Exploits fährt. \n\nFür unsere Leute ist das extrem spannend, weil sie damit ihre Sicherheitslücken noch vor dem Staging-Deploy unter realen Bedingungen testen können, statt sich nur auf statische Code-Analyzer zu verlassen.",
-    "chloe_note": "Shannon ist drin. Das Repo bietet funktionierenden Code zur lokalen Ausführung und schließt die Lücke zwischen statischen Analysen und echten Exploits im Quellcode. Damit besteht es den Ships Test für unsere Entwickler-Zielgruppe."
+    "chloe_note": "Shannon ist drin. Das Repo bietet funktionierenden Code zur lokalen Ausführung und schließt die Lücke zwischen statischen Analysen und echten Exploits im Quellcode. Damit besteht es den Ships Test für unsere Entwickler-Zielgruppe.",
+    "expired_at": "2026-12-16T19:50:59.993372Z"
   },
   {
     "id": "9d716b463be4",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-14T08:14:45.883227Z",
     "score": 85,
     "reason": "Direct integration for petabyte-scale data transfer to HF buckets; highly actionable for infra builders.",
@@ -19600,7 +19601,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Hugging Face hat gerade dokumentiert, wie man petabyte-weite Datenströme direkt von S3 in ihre Buckets schaufelt, ohne dass der Speicher vorher kollabiert. Wenn bei uns im Team mal wieder jemand stöhnt, dass das Training an gigantischen Datasets hängt, liefert dieser Post genau die Pipeline-Architektur, um das Bottleneck zu umgehen, Chloe.",
-    "chloe_note": "Das Ding bleibt drin. Die dokumentierte Pipeline für das Streaming von Petabyte-Mengen direkt von S3 umgeht exakt das I/O-Bottleneck, mit dem sich unsere Infrastruktur-Leute seit Wochen herumschlagen. Entwickler können das Skript direkt clonen und in ihre AWS-Workflows integrieren, daher besteht es den Ships Test."
+    "chloe_note": "Das Ding bleibt drin. Die dokumentierte Pipeline für das Streaming von Petabyte-Mengen direkt von S3 umgeht exakt das I/O-Bottleneck, mit dem sich unsere Infrastruktur-Leute seit Wochen herumschlagen. Entwickler können das Skript direkt clonen und in ihre AWS-Workflows integrieren, daher besteht es den Ships Test.",
+    "expired_at": "2026-12-16T19:50:59.993372Z"
   },
   {
     "id": "cc7fd14b2dc2",
