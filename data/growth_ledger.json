@@ -2332,6 +2332,19 @@
         "follows @ai2.bsky.social"
       ],
       "followed_at": "2026-12-15T04:05:51.415679Z"
+    },
+    "did:plc:z4a3miyrydb7bqgfg4p5plug": {
+      "handle": "pingfyd.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4slj7ib2m26",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @emollick.bsky.social",
+        "follows @ai2.bsky.social"
+      ],
+      "followed_at": "2026-12-16T18:23:16.223785Z"
     }
   },
   "runs": [
@@ -3183,6 +3196,21 @@
       ],
       "started_at": "2026-12-15T04:04:38.334524Z",
       "finished_at": "2026-12-15T04:05:51.418864Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 1,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "pingfyd.bsky.social"
+      ],
+      "started_at": "2026-12-16T18:23:15.836914Z",
+      "finished_at": "2026-12-16T18:23:16.226086Z"
     }
   ],
   "pinned_thread": {
