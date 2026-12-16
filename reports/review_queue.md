@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-16T06:56:47.154356Z` [review] **LangChain v1.2.1** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T06:56:46.965269Z` [review] **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-16T06:56:46.842599Z` [review] **We call upon Congress to protect open source and open-weight A.I.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T04:43:45.038757Z` [review] **Browser in the Agent API** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T04:43:44.884971Z` [review] **LangChain v1.8.10** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.10'
 - `2026-12-15T11:18:06.790507Z` [review] **Anthropic releases intentionally obfuscated Lean proofs for claimed statements** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-12T03:13:13.576594Z` [review] **Claude Code v2.1.346** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-12T03:13:13.057571Z` [review] **Claude Code v2.1.345** — Version-only release without concrete capability: 'Claude Code v2.1.345'
 - `2026-12-11T07:03:06.528949Z` [review] **Zerostack Client SDK – the Unix-like library for building agents** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T07:03:06.425905Z` [review] **Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T07:03:06.322025Z` [review] **MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-11T07:03:06.218237Z` [review] **forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.** — Post is empty; Post lacks a clear claim or insight

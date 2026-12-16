@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-20T18:26:30.378294Z",
-    "stage": "review",
-    "title": "Meta shakes up the frontiers, open and closed",
-    "link": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-21T15:05:32.818503Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.306",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.306",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-21T15:05:32.890707Z",
-    "stage": "review",
-    "title": "Launch HN: Respan (YC W24) – Open-source Rust AI gateway built around plugins",
-    "link": "https://news.ycombinator.com/item?id=50167583",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-21T15:05:32.965777Z",
     "stage": "review",
     "title": "OpenAI models are coming to Google Cloud",
@@ -1990,6 +1960,36 @@
     "stage": "review",
     "title": "Browser in the Agent API",
     "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T06:56:46.842599Z",
+    "stage": "review",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "link": "https://openintelligence.foundation/protect-open-models/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T06:56:46.965269Z",
+    "stage": "review",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "link": "https://jo3-l.dev/posts/chonky-sdk/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-16T06:56:47.154356Z",
+    "stage": "review",
+    "title": "LangChain v1.2.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
