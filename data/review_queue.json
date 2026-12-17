@@ -19606,7 +19606,7 @@
   },
   {
     "id": "cc7fd14b2dc2",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-15T11:18:05.590529Z",
     "score": 85,
     "reason": "Official Tier 1 SDK release with accessible API changes and new capabilities.",
@@ -19644,11 +19644,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-15T11:18:05.590529Z"
+    "reactivated_at": "2026-12-15T11:18:05.590529Z",
+    "expired_at": "2026-12-17T16:23:48.338089Z"
   },
   {
     "id": "f0b2e5e1e582",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-15T07:32:19.014318Z",
     "score": 85,
     "reason": "Official OpenAI release for real-time Mac OS control.",
@@ -19687,11 +19688,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, schau dir das an: OpenAI hat gerade Skydive gedroppt, womit ChatGPT deinen Mac in Echtzeit sieht und bedient. \n\nFür unsere Leute heißt das konkret: Weg von nervigen CLI-Skripten und hin zu Voice-gesteuerten UI-Workflows, wenn sie repetitive Desktop-Tasks automatisieren wollen. \n\nLohnt sich auf jeden Fall für den Feed heute.",
-    "chloe_note": "Das besteht den Ships Test. OpenAI liefert hier ein konkretes Release zur Desktop-Automatisierung via ChatGPT, das Entwickler direkt für macOS nutzen und einbinden können. Geht so in den Feed."
+    "chloe_note": "Das besteht den Ships Test. OpenAI liefert hier ein konkretes Release zur Desktop-Automatisierung via ChatGPT, das Entwickler direkt für macOS nutzen und einbinden können. Geht so in den Feed.",
+    "expired_at": "2026-12-17T16:23:48.338089Z"
   },
   {
     "id": "65233689e68b",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-15T07:32:20.948305Z",
     "score": 95,
     "reason": "Massive community signal and verified API update release from DeepSeek.",
@@ -19730,7 +19732,8 @@
     "is_llm_mode": true,
     "breaking": true,
     "claire_note": "Hey Chloe, DeepSeek droppt gerade still und heimlich v4.1-Flash-1214 und die HN-Kommentare brennen schon wieder komplett. Für uns heißt das: extrem niedrige Latenz bei fast gleicher Reasoning-Leistung, perfekt um das Ding direkt in die nächste Agenten-Pipeline zu hängen und API-Kosten zu dritteln.",
-    "chloe_note": "*DeepSeek-v4.1-Flash-1214* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Massive community signal and verified API update release from DeepSeek.Cluster context: 1 sources, engagement 2525. Common terms: points, hacker, submitted, comments. Bewertung: 95. Quelle: https://api-docs.deepseek.com/zh-cn/updates/"
+    "chloe_note": "*DeepSeek-v4.1-Flash-1214* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Massive community signal and verified API update release from DeepSeek.Cluster context: 1 sources, engagement 2525. Common terms: points, hacker, submitted, comments. Bewertung: 95. Quelle: https://api-docs.deepseek.com/zh-cn/updates/",
+    "expired_at": "2026-12-17T16:23:48.338089Z"
   },
   {
     "id": "0c4512846328",
