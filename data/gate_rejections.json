@@ -1,15 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-23T14:56:25.325830Z",
-    "stage": "review",
-    "title": "Renhuai123/ziwei-doushu — 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
-    "link": "https://github.com/Renhuai123/ziwei-doushu",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-23T18:14:01.697195Z",
     "stage": "review",
     "title": "Claude Code v2.1.309",
@@ -1992,6 +1982,16 @@
       "Post is empty",
       "Post lacks a clear claim or insight",
       "Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-17T18:55:03.185563Z",
+    "stage": "review",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "link": "https://github.com/saadkamal/opensky",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
     ]
   }
 ]
