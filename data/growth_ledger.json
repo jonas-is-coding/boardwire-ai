@@ -2345,6 +2345,20 @@
         "follows @ai2.bsky.social"
       ],
       "followed_at": "2026-12-16T18:23:16.223785Z"
+    },
+    "did:plc:j67afez7dk7tdasmzsakic6v": {
+      "handle": "young-nurie.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4upfazs6h2b",
+      "channel": "seed_followers",
+      "score": 2.5,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @emollick.bsky.social",
+        "follows @danielvanstrien.bsky.social"
+      ],
+      "followed_at": "2026-12-17T14:37:58.081816Z"
     }
   },
   "runs": [
@@ -3211,6 +3225,21 @@
       ],
       "started_at": "2026-12-16T18:23:15.836914Z",
       "finished_at": "2026-12-16T18:23:16.226086Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 1,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "young-nurie.bsky.social"
+      ],
+      "started_at": "2026-12-17T14:37:57.778950Z",
+      "finished_at": "2026-12-17T14:37:58.085046Z"
     }
   ],
   "pinned_thread": {
