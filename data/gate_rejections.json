@@ -1,16 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-23T14:56:25.154083Z",
-    "stage": "review",
-    "title": "LangChain v1.6.13",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.13",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.6.13'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-23T14:56:25.325830Z",
     "stage": "review",
     "title": "Renhuai123/ziwei-doushu — 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
@@ -1992,6 +1981,17 @@
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-17T16:27:58.181332Z",
+    "stage": "review",
+    "title": "proto-v0.7.0: vllm-proto 0.7.0",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'"
     ]
   }
 ]

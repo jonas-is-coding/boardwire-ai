@@ -6,6 +6,7 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-17T16:27:58.181332Z` [review] **proto-v0.7.0: vllm-proto 0.7.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'
 - `2026-12-16T22:08:37.953715Z` [review] **Gemini Decision 2** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T22:08:37.851277Z` [review] **Ollive AI keeps agents in check with the Decisions API and Codex** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T22:08:37.748282Z` [review] **AI use is accelerating. So is the gap between companies.** — Post is empty; Post lacks a clear claim or insight
@@ -30,4 +31,3 @@ No pending review items.
 - `2026-12-14T08:14:53.281783Z` [review] **Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-14T08:14:53.107359Z` [review] **AI is writing the equivalent of the public internet every 15 days** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-14T08:14:52.933337Z` [review] **LangChain v1.9.1** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-12T07:00:26.113795Z` [review] **Show HN: Cekura – Benchmarking emotional intelligence in voice AI** — Post is empty; Post lacks a clear claim or insight

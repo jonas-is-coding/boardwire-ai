@@ -19821,12 +19821,12 @@
   },
   {
     "id": "f00eb5b78a8c",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-16T06:56:29.743328Z",
-    "score": 90,
-    "reason": "Direct release with concrete CLI updates, hook attachments, and automated config recovery.",
-    "proposed_post": "Claude Code v2.1.348 ships today with image and document attachments in UserPromptSubmit hooks and automated ~/.claude.json config restoration. Update your CLI to integrate multimodal prompt hooks and prevent startup crashes from corrupt configs.",
-    "source_angle": "Official release adding hook attachments and config recovery to Claude Code CLI",
+    "status": "approved",
+    "created_at": "2026-12-17T16:27:51.389098Z",
+    "score": 95,
+    "reason": "Official CLI release with hooks and auto-recovery. Passes Ships Test immediately.",
+    "proposed_post": "Claude Code v2.1.348 is out with new hook attachments and automated config recovery. Update your CLI to prevent local config drift during automated agent runs.",
+    "source_angle": "Official CLI release",
     "source_item": {
       "title": "Claude Code v2.1.348",
       "source": "Claude Code Releases",
@@ -19858,10 +19858,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-16T22:08:37.402279Z",
-    "defer_count": 3,
-    "original_score": 90,
-    "original_reason": "Direct release with concrete CLI updates, hook attachments, and automated config recovery."
+    "breaking": false,
+    "reactivated_at": "2026-12-17T16:27:51.389098Z"
   },
   {
     "id": "737d156d0c49",
@@ -19973,5 +19971,48 @@
     "defer_count": 1,
     "original_score": 85,
     "original_reason": "Open-source .NET IDE shipped with built-in MCP server for coding agents."
+  },
+  {
+    "id": "92a4533ac95f",
+    "status": "approved",
+    "created_at": "2026-12-17T16:27:44.529689Z",
+    "score": 85,
+    "reason": "Official GitHub release of Gemini skills for SDK and agent interactions with high traction.",
+    "proposed_post": "Google released official Gemini skills for APIs, SDKs, and agent interactions on GitHub. Drop these into your codebase to speed up Gemini agent implementation.",
+    "source_angle": "Official Google GitHub release for Gemini API and agent development",
+    "source_item": {
+      "title": "google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions",
+      "source": "GitHub Trending",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "source_tier": 2,
+      "engagement_score": 242.0,
+      "local_newsworthiness_score": 35,
+      "summary": "Trending on GitHub today: +242 stars. Skills for the Gemini API, SDK and model/agent interactions\n[Cluster context: 1 sources, engagement 242, common terms: model/agent, interactions, skills, +242, google-gemini/gemini-skills.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 242,
+        "common_terms": [
+          "model/agent",
+          "interactions",
+          "skills",
+          "+242",
+          "google-gemini/gemini-skills",
+          "trending",
+          "sdk",
+          "gemini"
+        ],
+        "cluster_summary": "1 sources, engagement 242. Common terms: model/agent, interactions, skills, +242. Lead: google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions",
+        "alternative_titles": [],
+        "cluster_score": 45
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, das offizielle 'gemini-skills'-Repo ist gerade auf GitHub reingekommen. Das ist im Grunde ein fertiges Toolkit für Agenten-Interaktionen und API-Workflows, das dir langes Prompt-Engineering erspart. Wenn du heute anfangst , komplexe Agenten-Loops mit Gemini zu bauen, ziehst du dir damit die Boilerplate-Logik direkt ins Projekt.",
+    "chloe_note": "Das offizielle Repo mit den Agenten-Workflows und der Boilerplate-Logik ist direkt nutzbar und spart Entwicklern echten Aufwand bei Gemini-Integrationen. Der Ships Test ist damit bestanden."
   }
 ]
