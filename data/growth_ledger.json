@@ -2359,6 +2359,18 @@
         "follows @danielvanstrien.bsky.social"
       ],
       "followed_at": "2026-12-17T14:37:58.081816Z"
+    },
+    "did:plc:zdrjjchpvl5rcu3fpq4gzzcm": {
+      "handle": "pchalasani.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n4x737iq2w2s",
+      "channel": "seed_follows",
+      "score": 1.4,
+      "mode": "discover",
+      "via": [
+        "@yoavgo.bsky.social follows",
+        "search 'Claude Code'"
+      ],
+      "followed_at": "2026-12-18T14:24:00.247580Z"
     }
   },
   "runs": [
@@ -3240,6 +3252,21 @@
       ],
       "started_at": "2026-12-17T14:37:57.778950Z",
       "finished_at": "2026-12-17T14:37:58.085046Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 1,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "pchalasani.bsky.social"
+      ],
+      "started_at": "2026-12-18T14:24:00.053563Z",
+      "finished_at": "2026-12-18T14:24:00.250844Z"
     }
   ],
   "pinned_thread": {
