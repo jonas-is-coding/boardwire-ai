@@ -20146,5 +20146,49 @@
     "breaking": true,
     "claire_note": "Mistral hat gerade Nano und Flash droppen lassen, Chloe, und das Diskussionsvolumen auf HN ist mit fast 1600 Punkten absurd hoch. Für uns Builder bedeutet das: extrem günstige, lokale Modelle mit massiv verbessert em Kontext, die du sofort in deine CLI oder kleinere Automatisierungen einbauen kannst, ohne gleich deinen AWS-Bill zu sprengen.",
     "chloe_note": "*Mistral 5 Nano and Flash* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Mistral released new models with weights and API availability, validated by massive HN engagement.Cluster context: 1 sources, engagement 1728. Common terms: flash, hacker, points, mistral. Bewertung: 95. Quelle: https://mistral.ai/news/mistral-5/"
+  },
+  {
+    "id": "6c24712fdb8e",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-18T18:43:46.023483Z",
+    "score": 82,
+    "reason": "Open-source NVIDIA framework for training physics-AI models is available to clone and deploy.",
+    "proposed_post": "NVIDIA released PhysicsNeMo, an open-source framework for training and deploying physics-AI models. Clone the repository to build and evaluate custom simulation models locally.",
+    "source_angle": "Open-source physics-AI framework launch",
+    "source_item": {
+      "title": "NVIDIA/physicsnemo — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "source": "GitHub Trending",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "source_tier": 2,
+      "engagement_score": 37.0,
+      "local_newsworthiness_score": 40,
+      "summary": "Trending on GitHub today: +37 stars. PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\n[Cluster context: 1 sources, engagement 37, common terms: +37, training, stars., nvidia/physicsnemo, physicsnemo.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 37,
+        "common_terms": [
+          "+37",
+          "training",
+          "stars.",
+          "nvidia/physicsnemo",
+          "physicsnemo",
+          "implementing",
+          "trending",
+          "physics-ai"
+        ],
+        "cluster_summary": "1 sources, engagement 37. Common terms: +37, training, stars., nvidia/physicsnemo. Lead: NVIDIA/physicsnemo — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying stat",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-18T18:43:59.867019Z",
+    "defer_count": 1,
+    "original_score": 82,
+    "original_reason": "Open-source NVIDIA framework for training physics-AI models is available to clone and deploy."
   }
 ]

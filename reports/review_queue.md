@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-18T18:44:00.645075Z` [review] **vLLM v0.36.0rc1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc1'
+- `2026-12-18T18:44:00.452410Z` [review] **How Deutsche Telekom turns conversation into connection** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-18T18:44:00.259148Z` [review] **Preserving human understanding in the age of superintelligence** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-18T18:44:00.062530Z` [review] **fastrepl/anarlog — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:44.080197Z` [review] **Lies, Damned Lies, and AI Benchmarks** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:43.939315Z` [review] **Claude Conjectures** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:43.796805Z` [review] **unitycatalog/unitycatalog — Open, Multi-modal Catalog for Data & AI** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-16T04:43:45.038757Z` [review] **Browser in the Agent API** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T04:43:44.884971Z` [review] **LangChain v1.8.10** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.10'
 - `2026-12-15T11:18:06.790507Z` [review] **Anthropic releases intentionally obfuscated Lean proofs for claimed statements** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-15T11:18:06.590629Z` [review] **Programmatic Inference: Compiling Requests into Self-Verifying Programs** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-15T11:18:06.398268Z` [review] **LangChain v1.9.5** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.5'
-- `2026-12-15T11:18:06.208475Z` [review] **vLLM v0.36.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc0'
-- `2026-12-15T07:32:31.474194Z` [review] **Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty** — Post is empty; Post lacks a clear claim or insight
