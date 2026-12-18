@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-18T16:10:44.080197Z` [review] **Lies, Damned Lies, and AI Benchmarks** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-18T16:10:43.939315Z` [review] **Claude Conjectures** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-18T16:10:43.796805Z` [review] **unitycatalog/unitycatalog — Open, Multi-modal Catalog for Data & AI** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-18T16:10:43.661078Z` [review] **Leonxlnx/cinetic — Cinematic launch films and motion design from code, directed by your coding agent.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-17T18:55:03.185563Z` [review] **Opensky – Open-source alternative to OpenAI Skydive** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-17T16:27:58.181332Z` [review] **proto-v0.7.0: vllm-proto 0.7.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'
 - `2026-12-16T22:08:37.953715Z` [review] **Gemini Decision 2** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-15T11:18:06.398268Z` [review] **LangChain v1.9.5** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.5'
 - `2026-12-15T11:18:06.208475Z` [review] **vLLM v0.36.0rc0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc0'
 - `2026-12-15T07:32:31.474194Z` [review] **Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-15T07:32:31.317787Z` [review] **Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-15T07:32:31.158785Z` [review] **LangChain v1.7.0** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-14T08:14:53.281783Z` [review] **Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-14T08:14:53.107359Z` [review] **AI is writing the equivalent of the public internet every 15 days** — Post is empty; Post lacks a clear claim or insight

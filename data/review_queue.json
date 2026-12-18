@@ -19924,20 +19924,20 @@
       "engagement_score": 0.0,
       "local_newsworthiness_score": 65
     },
-    "deferred_at": "2026-12-16T19:53:03.875684Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-18T16:10:24.144992Z",
+    "defer_count": 2,
     "original_score": 65,
     "original_reason": "deferred: generation provider unavailable",
     "card_path": null
   },
   {
     "id": "b8127a0ab31e",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-16T19:53:04.664309Z",
+    "status": "approved",
+    "created_at": "2026-12-18T16:10:43.076583Z",
     "score": 85,
-    "reason": "Open-source .NET IDE shipped with built-in MCP server for coding agents.",
-    "proposed_post": "Passenger is a new open-source C#/.NET IDE with a built-in MCP server for coding agents, Roslyn-powered editing, and Hot Reload. Drop it into your workflow if you need native agent tooling outside VS Code.",
-    "source_angle": "Open-source IDE with native MCP server support",
+    "reason": "Open-source .NET IDE shipped with a built-in MCP server for coding agents. Passes Ships Test.",
+    "proposed_post": "Zaneris released Passenger: an open-source .NET IDE featuring a built-in MCP server for coding agents, Roslyn-powered editing, and Hot Reload. Test it to integrate local C# workflows directly with your agent loop.",
+    "source_angle": "Open-source .NET IDE with built-in MCP server for coding agents",
     "source_item": {
       "title": "Zaneris/passenger — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML to",
       "source": "GitHub Trending",
@@ -19969,10 +19969,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-16T19:53:17.148433Z",
-    "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Open-source .NET IDE shipped with built-in MCP server for coding agents."
+    "breaking": false,
+    "reactivated_at": "2026-12-18T16:10:43.076583Z"
   },
   {
     "id": "92a4533ac95f",
@@ -20019,12 +20017,12 @@
   },
   {
     "id": "01f1d4d15f59",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-17T18:54:37.329642Z",
+    "status": "approved",
+    "created_at": "2026-12-18T16:10:42.919684Z",
     "score": 95,
-    "reason": "Ships today: Claude Code v2.1.352 adds stacked PR code reviews and granular MCP tool parameter rules.",
-    "proposed_post": "Claude Code v2.1.352 ships /code-review --stack to review multi-branch changes in one run and granular deny/ask rules for MCP tool parameters. Update your CLI to secure MCP permissions and streamline stacked PR reviews.",
-    "source_angle": "Official release adding stack review and granular MCP parameter security.",
+    "reason": "Ships today with direct builder utility: stacked PR reviews and granular MCP parameter rules.",
+    "proposed_post": "Claude Code v2.1.352 ships today with native stacked PR code reviews and granular MCP tool parameter rules. Update your CLI to lock down tool permissions and streamline multi-commit review loops.",
+    "source_angle": "CLI release with concrete developer workflow updates",
     "source_item": {
       "title": "Claude Code v2.1.352",
       "source": "Claude Code Releases",
@@ -20060,10 +20058,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-17T18:54:58.851601Z",
-    "defer_count": 1,
-    "original_score": 95,
-    "original_reason": "Ships today: Claude Code v2.1.352 adds stacked PR code reviews and granular MCP tool parameter rules."
+    "breaking": false,
+    "reactivated_at": "2026-12-18T16:10:42.919684Z"
   },
   {
     "id": "2cd03eb4c96d",
@@ -20107,5 +20103,48 @@
     "breaking": true,
     "claire_note": "Chloe, OpenCode hat gerade Electron rausgeschmissen und ist komplett auf native Rust gewechselt. Das Ding zieht jetzt gerade mal 40 MB RAM und fühlt sich laut den Kommentaren absolut instant an. Wenn du gerade an schweren Desktop-Tools schraubst, zeigt das Changelog ziemlich gut, wie man den JS-Bloat endlich loswird.",
     "chloe_note": "Das Changelog zu v2.6.0 zeigt den konkreten Code-Umbau und die Binaries stehen direkt zum Download bereit. Damit besteht es den Ships Test und landet im Feed."
+  },
+  {
+    "id": "021deab138a2",
+    "status": "approved",
+    "created_at": "2026-12-18T16:10:25.076087Z",
+    "score": 95,
+    "reason": "Mistral released new models with weights and API availability, validated by massive HN engagement.",
+    "proposed_post": "Mistral released Mistral 5 Nano and Flash with open weights and API access. Drop them into your local stack or API calls today to test latency and cost improvements against previous generations.",
+    "source_angle": "Open-weights model release",
+    "source_item": {
+      "title": "Mistral 5 Nano and Flash",
+      "source": "HackerNews",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source_tier": 3,
+      "engagement_score": 1728.0,
+      "local_newsworthiness_score": 20,
+      "summary": "1544 points, 368 comments on Hacker News — submitted by terramex — original: https://mistral.ai/news/mistral-5/\n[Cluster context: 1 sources, engagement 1728, common terms: flash, hacker, points, mistral, 1544.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 1728,
+        "common_terms": [
+          "flash",
+          "hacker",
+          "points",
+          "mistral",
+          "1544",
+          "nano",
+          "terramex",
+          "submitted"
+        ],
+        "cluster_summary": "1 sources, engagement 1728. Common terms: flash, hacker, points, mistral. Lead: Mistral 5 Nano and Flash",
+        "alternative_titles": [],
+        "cluster_score": 20
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": true,
+    "claire_note": "Mistral hat gerade Nano und Flash droppen lassen, Chloe, und das Diskussionsvolumen auf HN ist mit fast 1600 Punkten absurd hoch. Für uns Builder bedeutet das: extrem günstige, lokale Modelle mit massiv verbessert em Kontext, die du sofort in deine CLI oder kleinere Automatisierungen einbauen kannst, ohne gleich deinen AWS-Bill zu sprengen.",
+    "chloe_note": "*Mistral 5 Nano and Flash* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Mistral released new models with weights and API availability, validated by massive HN engagement.Cluster context: 1 sources, engagement 1728. Common terms: flash, hacker, points, mistral. Bewertung: 95. Quelle: https://mistral.ai/news/mistral-5/"
   }
 ]
