@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-20T21:55:16.892045Z` [review] **Anthropic Python SDK v2.23.0** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-20T21:55:16.787380Z` [review] **openhackai/OpenHack — The #1 Open Source Pentest Harness** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-20T21:55:16.682645Z` [review] **Google releases an open-source tool that reduces coding agent token usage** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-20T21:55:16.579096Z` [review] **HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over ** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T18:44:00.645075Z` [review] **vLLM v0.36.0rc1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc1'
 - `2026-12-18T18:44:00.452410Z` [review] **How Deutsche Telekom turns conversation into connection** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T18:44:00.259148Z` [review] **Preserving human understanding in the age of superintelligence** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-16T19:53:17.339150Z` [review] **New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T06:56:47.154356Z` [review] **LangChain v1.2.1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T06:56:46.965269Z` [review] **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T06:56:46.842599Z` [review] **We call upon Congress to protect open source and open-weight A.I.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T04:43:45.038757Z` [review] **Browser in the Agent API** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T04:43:44.884971Z` [review] **LangChain v1.8.10** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.10'
-- `2026-12-15T11:18:06.790507Z` [review] **Anthropic releases intentionally obfuscated Lean proofs for claimed statements** — Post is empty; Post lacks a clear claim or insight

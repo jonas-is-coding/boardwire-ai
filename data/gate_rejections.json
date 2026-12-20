@@ -1,44 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-26T16:44:51.399207Z",
-    "stage": "review",
-    "title": "alchaincyf/huashu-design — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, C",
-    "link": "https://github.com/alchaincyf/huashu-design",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-26T16:44:51.569618Z",
-    "stage": "review",
-    "title": "gitroomhq/postiz-app — 📨 The ultimate agentic social media scheduling tool 🤖",
-    "link": "https://github.com/gitroomhq/postiz-app",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-26T16:44:51.739468Z",
-    "stage": "review",
-    "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
-    "link": "https://openai.com/index/cloudflare-cyber",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-26T19:50:40.797317Z",
-    "stage": "review",
-    "title": "Ollama v0.40.11-rc0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.11-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.11-rc0'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-26T19:50:40.878150Z",
     "stage": "review",
     "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
@@ -1992,6 +1953,46 @@
       "Post is empty",
       "Post lacks a clear claim or insight",
       "Version-only release without concrete capability: 'vLLM v0.36.0rc1'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-20T21:55:16.579096Z",
+    "stage": "review",
+    "title": "HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over ",
+    "link": "https://github.com/HiveForensics-AI/knolo-core",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-20T21:55:16.682645Z",
+    "stage": "review",
+    "title": "Google releases an open-source tool that reduces coding agent token usage",
+    "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-20T21:55:16.787380Z",
+    "stage": "review",
+    "title": "openhackai/OpenHack — The #1 Open Source Pentest Harness",
+    "link": "https://github.com/openhackai/OpenHack",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-20T21:55:16.892045Z",
+    "stage": "review",
+    "title": "Anthropic Python SDK v2.23.0",
+    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
     ]
   }
 ]
