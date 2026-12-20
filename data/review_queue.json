@@ -19823,7 +19823,7 @@
   },
   {
     "id": "f00eb5b78a8c",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-17T16:27:51.389098Z",
     "score": 95,
     "reason": "Official CLI release with hooks and auto-recovery. Passes Ships Test immediately.",
@@ -19861,7 +19861,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-17T16:27:51.389098Z"
+    "reactivated_at": "2026-12-17T16:27:51.389098Z",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "737d156d0c49",
@@ -19932,7 +19933,7 @@
   },
   {
     "id": "b8127a0ab31e",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-18T16:10:43.076583Z",
     "score": 85,
     "reason": "Open-source .NET IDE shipped with a built-in MCP server for coding agents. Passes Ships Test.",
@@ -19970,11 +19971,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-18T16:10:43.076583Z"
+    "reactivated_at": "2026-12-18T16:10:43.076583Z",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "92a4533ac95f",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-17T16:27:44.529689Z",
     "score": 85,
     "reason": "Official GitHub release of Gemini skills for SDK and agent interactions with high traction.",
@@ -20013,11 +20015,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, das offizielle 'gemini-skills'-Repo ist gerade auf GitHub reingekommen. Das ist im Grunde ein fertiges Toolkit für Agenten-Interaktionen und API-Workflows, das dir langes Prompt-Engineering erspart. Wenn du heute anfangst , komplexe Agenten-Loops mit Gemini zu bauen, ziehst du dir damit die Boilerplate-Logik direkt ins Projekt.",
-    "chloe_note": "Das offizielle Repo mit den Agenten-Workflows und der Boilerplate-Logik ist direkt nutzbar und spart Entwicklern echten Aufwand bei Gemini-Integrationen. Der Ships Test ist damit bestanden."
+    "chloe_note": "Das offizielle Repo mit den Agenten-Workflows und der Boilerplate-Logik ist direkt nutzbar und spart Entwicklern echten Aufwand bei Gemini-Integrationen. Der Ships Test ist damit bestanden.",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "01f1d4d15f59",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-18T16:10:42.919684Z",
     "score": 95,
     "reason": "Ships today with direct builder utility: stacked PR reviews and granular MCP parameter rules.",
@@ -20059,11 +20062,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-18T16:10:42.919684Z"
+    "reactivated_at": "2026-12-18T16:10:42.919684Z",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "2cd03eb4c96d",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-17T18:54:47.782773Z",
     "score": 95,
     "reason": "Passed Ships Test: v2.6.0 native Rust release with massive performance gains and low RAM footprint.",
@@ -20102,11 +20106,12 @@
     "is_llm_mode": true,
     "breaking": true,
     "claire_note": "Chloe, OpenCode hat gerade Electron rausgeschmissen und ist komplett auf native Rust gewechselt. Das Ding zieht jetzt gerade mal 40 MB RAM und fühlt sich laut den Kommentaren absolut instant an. Wenn du gerade an schweren Desktop-Tools schraubst, zeigt das Changelog ziemlich gut, wie man den JS-Bloat endlich loswird.",
-    "chloe_note": "Das Changelog zu v2.6.0 zeigt den konkreten Code-Umbau und die Binaries stehen direkt zum Download bereit. Damit besteht es den Ships Test und landet im Feed."
+    "chloe_note": "Das Changelog zu v2.6.0 zeigt den konkreten Code-Umbau und die Binaries stehen direkt zum Download bereit. Damit besteht es den Ships Test und landet im Feed.",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "021deab138a2",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-18T16:10:25.076087Z",
     "score": 95,
     "reason": "Mistral released new models with weights and API availability, validated by massive HN engagement.",
@@ -20145,7 +20150,8 @@
     "is_llm_mode": true,
     "breaking": true,
     "claire_note": "Mistral hat gerade Nano und Flash droppen lassen, Chloe, und das Diskussionsvolumen auf HN ist mit fast 1600 Punkten absurd hoch. Für uns Builder bedeutet das: extrem günstige, lokale Modelle mit massiv verbessert em Kontext, die du sofort in deine CLI oder kleinere Automatisierungen einbauen kannst, ohne gleich deinen AWS-Bill zu sprengen.",
-    "chloe_note": "*Mistral 5 Nano and Flash* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Mistral released new models with weights and API availability, validated by massive HN engagement.Cluster context: 1 sources, engagement 1728. Common terms: flash, hacker, points, mistral. Bewertung: 95. Quelle: https://mistral.ai/news/mistral-5/"
+    "chloe_note": "*Mistral 5 Nano and Flash* ist approved fuer den Publish-Queue. Fuer Builder ist das stark, vor allem durch Mistral released new models with weights and API availability, validated by massive HN engagement.Cluster context: 1 sources, engagement 1728. Common terms: flash, hacker, points, mistral. Bewertung: 95. Quelle: https://mistral.ai/news/mistral-5/",
+    "expired_at": "2026-12-20T21:26:30.722768Z"
   },
   {
     "id": "6c24712fdb8e",
