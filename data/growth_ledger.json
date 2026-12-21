@@ -2371,6 +2371,48 @@
         "search 'Claude Code'"
       ],
       "followed_at": "2026-12-18T14:24:00.247580Z"
+    },
+    "did:plc:5kdseha6fcxy27a46ptn6xdi": {
+      "handle": "lerbil.com",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n56zvlhjhb2p",
+      "channel": "seed_followers",
+      "score": 3.0,
+      "mode": "discover",
+      "via": [
+        "follows @hamel.bsky.social",
+        "follows @yoavgo.bsky.social",
+        "follows @kylelo.bsky.social",
+        "follows @stellaathena.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-12-21T17:12:40.682968Z"
+    },
+    "did:plc:s7kfnedshobtwucsz6m3hfcl": {
+      "handle": "ecotist.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n56zwvsg7z2b",
+      "channel": "seed_followers",
+      "score": 2.5,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @emollick.bsky.social",
+        "follows @stellaathena.bsky.social",
+        "follows @dorialexander.bsky.social"
+      ],
+      "followed_at": "2026-12-21T17:13:25.084121Z"
+    },
+    "did:plc:mxt2cddh76wwrbqycvolkykg": {
+      "handle": "coachtony.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n56zy2jfv22m",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-12-21T17:14:03.578950Z"
     }
   },
   "runs": [
@@ -3267,6 +3309,23 @@
       ],
       "started_at": "2026-12-18T14:24:00.053563Z",
       "finished_at": "2026-12-18T14:24:00.250844Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 3,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "lerbil.com",
+        "ecotist.bsky.social",
+        "coachtony.bsky.social"
+      ],
+      "started_at": "2026-12-21T17:12:40.378170Z",
+      "finished_at": "2026-12-21T17:14:03.581663Z"
     }
   ],
   "pinned_thread": {
