@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-26T19:50:40.878150Z",
-    "stage": "review",
-    "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-    "link": "https://minimaxir.com/2026/10/cheap-llms/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-26T19:50:40.957715Z",
-    "stage": "review",
-    "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-    "link": "https://lynchlab.net/llm-skin-cancer",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-26T19:50:41.037084Z",
-    "stage": "review",
-    "title": "IBM CEO says open weight models are now good and cheap on-prem",
-    "link": "https://www.theregister.com/systems/2026/10/22/ibm-ceo-says-open-weight-models-are-now-irresistibly-good-and-cheap-on-prem/5304640",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-26T19:50:41.116974Z",
     "stage": "review",
     "title": "Using thousands of AI agents to uncover new leads in biological data",
@@ -1990,6 +1960,36 @@
     "stage": "review",
     "title": "Anthropic Python SDK v2.23.0",
     "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T19:46:53.807915Z",
+    "stage": "review",
+    "title": "MengTo/Skills — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "link": "https://github.com/MengTo/Skills",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T19:46:53.929893Z",
+    "stage": "review",
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T19:46:54.045868Z",
+    "stage": "review",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

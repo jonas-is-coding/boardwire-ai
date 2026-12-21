@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-21T19:46:54.045868Z` [review] **I got a live feed of everyone's Gemini chat titles** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-21T19:46:53.929893Z` [review] **Don't pay Claude API rates** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-21T19:46:53.807915Z` [review] **MengTo/Skills — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.892045Z` [review] **Anthropic Python SDK v2.23.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.787380Z` [review] **openhackai/OpenHack — The #1 Open Source Pentest Harness** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.682645Z` [review] **Google releases an open-source tool that reduces coding agent token usage** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-16T19:53:17.901125Z` [review] **Go Contributions in the LLM Era** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T19:53:17.715866Z` [review] **10 years after "stop training radiologists", AI fails 81-93% of full CT reports** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T19:53:17.527843Z` [review] **Gemini Titanium** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T19:53:17.339150Z` [review] **New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T06:56:47.154356Z` [review] **LangChain v1.2.1** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T06:56:46.965269Z` [review] **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB** — Post is empty; Post lacks a clear claim or insight
