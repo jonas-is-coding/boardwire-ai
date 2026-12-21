@@ -1,33 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-26T19:50:41.116974Z",
-    "stage": "review",
-    "title": "Using thousands of AI agents to uncover new leads in biological data",
-    "link": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T15:51:26.243326Z",
-    "stage": "review",
-    "title": "GPT-6.1 Terra",
-    "link": "https://openai.com/index/introducing-gpt-6-1-terra/",
-    "reasons": [
-      "Version-only release without concrete capability: 'GPT-6.1 Terra'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T15:51:27.160438Z",
-    "stage": "review",
-    "title": "Ollama v0.40.12-rc1",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.12-rc1",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.12-rc1'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-27T15:51:27.341703Z",
     "stage": "review",
     "title": "LangChain v1.7.3",
@@ -1990,6 +1962,36 @@
     "stage": "review",
     "title": "I got a live feed of everyone's Gemini chat titles",
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T21:59:52.236800Z",
+    "stage": "review",
+    "title": "LangChain v0.3.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T21:59:52.354847Z",
+    "stage": "review",
+    "title": "HuskerMinion/techo5 — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake wo",
+    "link": "https://github.com/HuskerMinion/techo5",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-21T21:59:52.472084Z",
+    "stage": "review",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

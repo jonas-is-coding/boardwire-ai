@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-21T21:59:52.472084Z` [review] **How a small wealth firm puts ChatGPT, Codex, and dots to work** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-21T21:59:52.354847Z` [review] **HuskerMinion/techo5 — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake wo** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-21T21:59:52.236800Z` [review] **LangChain v0.3.1** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T19:46:54.045868Z` [review] **I got a live feed of everyone's Gemini chat titles** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T19:46:53.929893Z` [review] **Don't pay Claude API rates** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T19:46:53.807915Z` [review] **MengTo/Skills — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-16T22:08:37.748282Z` [review] **AI use is accelerating. So is the gap between companies.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T22:08:37.645587Z` [review] **AI attack tools are making margin calls on tech debt** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T22:08:37.514832Z` [review] **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** — Duplicate or near-duplicate post detected
-- `2026-12-16T19:53:17.901125Z` [review] **Go Contributions in the LLM Era** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T19:53:17.715866Z` [review] **10 years after "stop training radiologists", AI fails 81-93% of full CT reports** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T19:53:17.527843Z` [review] **Gemini Titanium** — Post is empty; Post lacks a clear claim or insight
