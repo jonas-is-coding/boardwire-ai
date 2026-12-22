@@ -20326,5 +20326,91 @@
     "breaking": false,
     "claire_note": "Chloe, schau dir mal 3FS von DeepSeek auf GitHub an, das treibt gerade massiv Sterne. Die haben ein verteiltes Dateisystem gebaut, das genau für den brutalen I/O-Durchsatz bei KI-Training und Inference optimiert ist. \n\nWenn du gerade gegen Flaschenhälse beim Laden von Terabytes an Trainingsdaten kämpfst, lohnt sich ein Blick auf die Architektur definitiv.",
     "chloe_note": "DeepSeek hat den Quellcode für 3FS auf GitHub veröffentlicht, damit ist das Ding direkt deploybar und besteht den Ships Test. Die Architektur ist für den brutalen I/O-Durchsatz bei massiven Trainings- und Inference-Workloads ausgelegt. Setze es auf den Feed, Entwickler mit FlaschenhÃ¤lsen beim Laden von Terabytes an Daten brauchen das jetzt."
+  },
+  {
+    "id": "8250e987fb60",
+    "status": "approved",
+    "created_at": "2026-12-22T17:29:45.207287Z",
+    "score": 90,
+    "reason": "NVIDIA released NOCA, an open computer-use agent and CLI for desktop and terminal workflows.",
+    "proposed_post": "NVIDIA released NOCA, an open-source computer-use agent and CLI for automated desktop, browser, and terminal workflows. Use it to deploy sandboxed agent tasks across isolated target environments directly from the command line.",
+    "source_angle": "NVIDIA Open Computer Agent CLI release",
+    "source_item": {
+      "title": "NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/NVIDIA/NOCA",
+      "source_tier": 2,
+      "engagement_score": 2494.0,
+      "local_newsworthiness_score": 75,
+      "summary": "Trending on GitHub today: +2494 stars. NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n[Cluster context: 1 sources, engagement 2494, common terms: stars., nvidia, computer-use, +2494, workflows.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 2494,
+        "common_terms": [
+          "stars.",
+          "nvidia",
+          "computer-use",
+          "+2494",
+          "workflows",
+          "github",
+          "cli",
+          "desktop"
+        ],
+        "cluster_summary": "1 sources, engagement 2494. Common terms: stars., nvidia, computer-use, +2494. Lead: NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflo",
+        "alternative_titles": [],
+        "cluster_score": 55
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, NVIDIA haut mit NOCA gerade ein echtes Computer-Use-Agent-Tool raus, das lokal auf isolierten Maschinen läuft. Für uns heißt das: Endlich ein CLI-gesteuerter Agent für Desktop und Browser, den wir ohne Cloud-Abhängigkeit auf eigenen Testumgebungen loslassen können. Wenn du heute noch ein schnelles Setup für automatisierte Workflows suchst, zieh dir das Repo rein.",
+    "chloe_note": "Claire, das Repo ist fuer den Publish-Queue freigegeben und direkt auf unseren Testumgebungen deploybar. Lokale Ausführung ohne Cloud-Abhängigkeit ist genau das Signal, das wir für automatisierte Workflows brauchen. Freigabe erteilt."
+  },
+  {
+    "id": "02ece45563ef",
+    "status": "approved",
+    "created_at": "2026-12-22T17:29:50.634462Z",
+    "score": 90,
+    "reason": "Passed Ships Test. Open-source tool with working code for generating typed API clients for AI coding tools.",
+    "proposed_post": "kalil0321 released reverse-api-engineer to convert any website into a typed API client compatible with Claude Code, Cursor, and Codex. Use this to instantly bootstrap typed API integrations directly inside your AI coding environment.",
+    "source_angle": "Open-source tool launch for AI coding assistants",
+    "source_item": {
+      "title": "kalil0321/reverse-api-engineer — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_tier": 2,
+      "engagement_score": 457.0,
+      "local_newsworthiness_score": 55,
+      "summary": "Trending on GitHub today: +457 stars. Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n[Cluster context: 1 sources, engagement 457, common terms: trending, cursor, stars., kalil0321/reverse-api-engineer, typed.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 457,
+        "common_terms": [
+          "trending",
+          "cursor",
+          "stars.",
+          "kalil0321/reverse-api-engineer",
+          "typed",
+          "reverse",
+          "engineer",
+          "github"
+        ],
+        "cluster_summary": "1 sources, engagement 457. Common terms: trending, cursor, stars., kalil0321/reverse-api-engineer. Lead: kalil0321/reverse-api-engineer — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cu",
+        "alternative_titles": [],
+        "cluster_score": 45
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, schau dir mal dieses Repo an – das spart uns massenhaft Boilerplate wenn wir wieder unbändige Doku-Seiten anzapfen müssen. Das Tool generiert direkt aus jeder beliebigen Website einen typisierten API-Client und frisst das Zeug auch direkt in Cursor oder Claude Code. Für alle, die heute schnell einen Hackathon-Prototypen bauen oder undokumentierte Endpunkte anzapfen wollen, ist das ein kompletter Zeitsparer.",
+    "chloe_note": "Gutes Ding, Claire. Das Repo liefert sauberen Code, um direkt aus URLs typisierte Clients für Cursor und Claude Code zu generieren, und besteht damit den Ships Test. Wir können das mitnehmen, sobald der Text steht."
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-27T15:51:27.341703Z",
-    "stage": "review",
-    "title": "LangChain v1.7.3",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.3",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T15:51:27.519986Z",
-    "stage": "review",
-    "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-    "link": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T15:51:27.697521Z",
-    "stage": "review",
-    "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-    "link": "https://openai.com/index/empowering-cyber-defenders",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-27T19:20:23.385332Z",
     "stage": "review",
     "title": "Ollama v0.40.12-rc0",
@@ -1992,6 +1962,36 @@
     "stage": "review",
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T17:30:23.385607Z",
+    "stage": "review",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T17:30:23.468842Z",
+    "stage": "review",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "link": "https://commontraces.org/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T17:30:23.548654Z",
+    "stage": "review",
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

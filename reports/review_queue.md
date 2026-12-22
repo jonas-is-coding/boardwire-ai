@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-22T17:30:23.548654Z` [review] **nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-22T17:30:23.468842Z` [review] **Upload your agent logs to accelerate open-source LLM research** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-22T17:30:23.385607Z` [review] **Claude won't finish an XSS audit on my own website without “Defense Access”** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T21:59:52.472084Z` [review] **How a small wealth firm puts ChatGPT, Codex, and dots to work** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T21:59:52.354847Z` [review] **HuskerMinion/techo5 — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake wo** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T21:59:52.236800Z` [review] **LangChain v0.3.1** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-17T16:27:58.181332Z` [review] **proto-v0.7.0: vllm-proto 0.7.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'
 - `2026-12-16T22:08:37.953715Z` [review] **Gemini Decision 2** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-16T22:08:37.851277Z` [review] **Ollive AI keeps agents in check with the Decisions API and Codex** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T22:08:37.748282Z` [review] **AI use is accelerating. So is the gap between companies.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T22:08:37.645587Z` [review] **AI attack tools are making margin calls on tech debt** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T22:08:37.514832Z` [review] **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** — Duplicate or near-duplicate post detected
