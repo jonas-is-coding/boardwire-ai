@@ -1,34 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-27T19:20:23.385332Z",
-    "stage": "review",
-    "title": "Ollama v0.40.12-rc0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.12-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.12-rc0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T19:20:23.591578Z",
-    "stage": "review",
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "link": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-27T19:20:23.682909Z",
-    "stage": "review",
-    "title": "ChatGPT’s expanding world of work",
-    "link": "https://openai.com/index/chatgpt-expanding-world-of-work",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-28T16:35:21.288353Z",
     "stage": "review",
     "title": "Claude Code v2.1.311",
@@ -1992,6 +1963,35 @@
     "stage": "review",
     "title": "nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T20:18:14.618288Z",
+    "stage": "review",
+    "title": "LangChain v1.9.3",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+    "reasons": [
+      "Version-only release without concrete capability: 'LangChain v1.9.3'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T20:18:14.895385Z",
+    "stage": "review",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-22T20:18:15.024306Z",
+    "stage": "review",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

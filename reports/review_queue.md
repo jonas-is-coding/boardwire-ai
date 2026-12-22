@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-22T20:18:15.024306Z` [review] **Anthropic’s guardrails against open science will rapidly increase AI risk** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-22T20:18:14.895385Z` [review] **An update on OpenAI’s approach to safety cases** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-22T20:18:14.618288Z` [review] **LangChain v1.9.3** — Version-only release without concrete capability: 'LangChain v1.9.3'
 - `2026-12-22T17:30:23.548654Z` [review] **nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T17:30:23.468842Z` [review] **Upload your agent logs to accelerate open-source LLM research** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T17:30:23.385607Z` [review] **Claude won't finish an XSS audit on my own website without “Defense Access”** — Post is empty; Post lacks a clear claim or insight
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-18T16:10:43.796805Z` [review] **unitycatalog/unitycatalog — Open, Multi-modal Catalog for Data & AI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:43.661078Z` [review] **Leonxlnx/cinetic — Cinematic launch films and motion design from code, directed by your coding agent.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-17T18:55:03.185563Z` [review] **Opensky – Open-source alternative to OpenAI Skydive** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-17T16:27:58.181332Z` [review] **proto-v0.7.0: vllm-proto 0.7.0** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'proto-v0.7.0: vllm-proto 0.7.0'
-- `2026-12-16T22:08:37.953715Z` [review] **Gemini Decision 2** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-16T22:08:37.851277Z` [review] **Ollive AI keeps agents in check with the Decisions API and Codex** — Post is empty; Post lacks a clear claim or insight

@@ -20412,5 +20412,93 @@
     "breaking": false,
     "claire_note": "Chloe, schau dir mal dieses Repo an – das spart uns massenhaft Boilerplate wenn wir wieder unbändige Doku-Seiten anzapfen müssen. Das Tool generiert direkt aus jeder beliebigen Website einen typisierten API-Client und frisst das Zeug auch direkt in Cursor oder Claude Code. Für alle, die heute schnell einen Hackathon-Prototypen bauen oder undokumentierte Endpunkte anzapfen wollen, ist das ein kompletter Zeitsparer.",
     "chloe_note": "Gutes Ding, Claire. Das Repo liefert sauberen Code, um direkt aus URLs typisierte Clients für Cursor und Claude Code zu generieren, und besteht damit den Ships Test. Wir können das mitnehmen, sobald der Text steht."
+  },
+  {
+    "id": "f1c9d5e3a4ef",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-22T20:17:53.337950Z",
+    "score": 85,
+    "reason": "Anthropic Python SDK v2.25.0 ships native resumption and server timeout controls.",
+    "proposed_post": "Anthropic Python SDK v2.25.0 adds native resumption and server timeout controls. Use the resumption-2026-10-08 beta to continue responses that hit token limits without losing context.",
+    "source_angle": "Anthropic SDK update",
+    "source_item": {
+      "title": "Anthropic Python SDK v2.25.0",
+      "source": "Anthropic Python SDK Releases",
+      "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "source_tier": 1,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 65,
+      "summary": "<h3>Features</h3>\n<ul>\n<li>\n<p><strong>api:</strong> add schema_enforcement_failed to the beta stop_details types</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for Claude Tag Bundle credentials and domains</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for creating and renaming Claude Tag Bundles</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for resumption and server timeouts</p>\n<p>Send the <code>resumption-2026-10-08</code> beta and enable <code>resumption</code> to continue a response that stopped at a limit. <code>server_timeout_minutes</code> sets how long the server works on a request. In the beta types, <code>stop_details</code> is now a union, so check its type before reading a refusal's fields.</p>\n</li>\n<li>\n<p><strong>middleware:</strong> add BetaAutoResumeMiddleware</p>\n</li>\n<li>\n<p><strong>streaming:</strong> handle incomplete blocks and replayed output</p>\n<p>The <code>content_block</code> of the beta <code>content_block_stop</code> event can now also be a <code>BetaIncompleteContentBlock</code>, which it is when a block was cut off with <code>resumption</code> enabled.</p>\n</li>\n<li>\n<p><strong>threads:</strong> resume a turn from its token</p>\n</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>client:</strong> always send raw requests from the cloud platform clients</li>\n<li><strong>client:</strong> correct recent regressions in local file handling</li>\n<li><strong>client:</strong> hide the methods that a cloud platform lacks from its client</li>\n<li><strong>tools:</strong> continue a paused turn before a new tool runner sends tool changes or a compaction</li>\n<li><strong>vertex:</strong> send raw requests for <code>/v1/</code> paths to the right URL</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>docs:</strong> describe how analytics reports round date ranges</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>api:</strong> describe who can set Workspace safeguards_storage to none</li>\n<li><strong>api:</strong> say when analytics reports withhold a former member's email address</li>\n<li><strong>examples:</strong> use Claude Opus 5.6 and Sonnet 5.6</li>\n</ul>\n[Cluster context: 1 sources, engagement 0, common terms: 5.6, middleware, opus, clients, address.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Anthropic Python SDK Releases"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "5.6",
+          "middleware",
+          "opus",
+          "clients",
+          "address",
+          "refusal",
+          "documentation",
+          "timeouts"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: 5.6, middleware, opus, clients. Lead: Anthropic Python SDK v2.25.0",
+        "alternative_titles": [],
+        "cluster_score": 45
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-22T20:18:14.467632Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Anthropic Python SDK v2.25.0 ships native resumption and server timeout controls."
+  },
+  {
+    "id": "01d4014b1a89",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-22T20:18:00.043803Z",
+    "score": 85,
+    "reason": "Passed Ships Test: open-source UI motion agent with 43+ components available on GitHub.",
+    "proposed_post": "transitions.dev released an open-source UI motion agent featuring 43+ crafted transitions and a workflow skill. Integrate it to automate UI animations directly in your frontend stack today.",
+    "source_angle": "Open-source UI motion agent and transition library",
+    "source_item": {
+      "title": "Jakubantalik/transitions.dev — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/Jakubantalik/transitions.dev",
+      "source_tier": 2,
+      "engagement_score": 110.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +110 stars. UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.\n[Cluster context: 1 sources, engagement 110, common terms: motion, library, transitions, fits, jakubantalik/transitions.dev.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 110,
+        "common_terms": [
+          "motion",
+          "library",
+          "transitions",
+          "fits",
+          "jakubantalik/transitions.dev",
+          "43+",
+          "crafted",
+          "+110"
+        ],
+        "cluster_summary": "1 sources, engagement 110. Common terms: motion, library, transitions, fits. Lead: Jakubantalik/transitions.dev — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-22T20:18:14.760928Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Passed Ships Test: open-source UI motion agent with 43+ components available on GitHub."
   }
 ]
