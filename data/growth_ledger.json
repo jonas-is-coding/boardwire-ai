@@ -2413,6 +2413,18 @@
         "follows @emollick.bsky.social"
       ],
       "followed_at": "2026-12-21T17:14:03.578950Z"
+    },
+    "did:plc:f3dmfu5kmasdobildcfxwz5w": {
+      "handle": "twirlingaround.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5bdyeyav426",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @emollick.bsky.social",
+        "@yoavgo.bsky.social follows"
+      ],
+      "followed_at": "2026-12-22T15:18:31.455733Z"
     }
   },
   "runs": [
@@ -3326,6 +3338,21 @@
       ],
       "started_at": "2026-12-21T17:12:40.378170Z",
       "finished_at": "2026-12-21T17:14:03.581663Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 1,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "twirlingaround.bsky.social"
+      ],
+      "started_at": "2026-12-22T15:18:31.150141Z",
+      "finished_at": "2026-12-22T15:18:31.459007Z"
     }
   ],
   "pinned_thread": {
