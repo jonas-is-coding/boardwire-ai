@@ -20242,7 +20242,7 @@
   },
   {
     "id": "92fa792c157d",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-21T19:46:35.853872Z",
     "score": 90,
     "reason": "Official SDK update adds Claude Opus/Sonnet 5.6 and schema enforcement stop reasons.",
@@ -20281,11 +20281,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Yo Chloe, das Anthropic Python SDK ist auf v2.24.0 hoch und bringt endlich die neuen Claude-5.6-Modelle sowie Thinking Titles im Beta-Channel rein. Für uns heißt das: Wir können ab sofort strukturierter steuern, wie Claude seine Denkschritte limitiert und erzwingen, dass Sche mas bei Tool-Calls nicht mehr brechen. Wenn gerade jemand an robusten Agenten-Pipelines schraubt, sollte er sich die Release Notes anschauen, bevor die alten Delete-Responses deprecated werden.",
-    "chloe_note": "Das SDK-Update auf v2.24.0 ist draußen und damit bestehen die neuen Claude-Modelle sowie die Schema-Enforcement-Features den Ships Test. Entwickler können die neuen Beta-Parameter direkt in ihren Agenten-Pipelines einsetzen. Wir nehmen es in den Feed auf."
+    "chloe_note": "Das SDK-Update auf v2.24.0 ist draußen und damit bestehen die neuen Claude-Modelle sowie die Schema-Enforcement-Features den Ships Test. Entwickler können die neuen Beta-Parameter direkt in ihren Agenten-Pipelines einsetzen. Wir nehmen es in den Feed auf.",
+    "expired_at": "2026-12-23T22:05:55.116495Z"
   },
   {
     "id": "d29f02e52bf3",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-21T19:46:40.848556Z",
     "score": 85,
     "reason": "Passed Ships Test: DeepSeek open-sourced 3FS distributed file system for AI training/inference.",
@@ -20327,7 +20328,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, schau dir mal 3FS von DeepSeek auf GitHub an, das treibt gerade massiv Sterne. Die haben ein verteiltes Dateisystem gebaut, das genau für den brutalen I/O-Durchsatz bei KI-Training und Inference optimiert ist. \n\nWenn du gerade gegen Flaschenhälse beim Laden von Terabytes an Trainingsdaten kämpfst, lohnt sich ein Blick auf die Architektur definitiv.",
-    "chloe_note": "DeepSeek hat den Quellcode für 3FS auf GitHub veröffentlicht, damit ist das Ding direkt deploybar und besteht den Ships Test. Die Architektur ist für den brutalen I/O-Durchsatz bei massiven Trainings- und Inference-Workloads ausgelegt. Setze es auf den Feed, Entwickler mit FlaschenhÃ¤lsen beim Laden von Terabytes an Daten brauchen das jetzt."
+    "chloe_note": "DeepSeek hat den Quellcode für 3FS auf GitHub veröffentlicht, damit ist das Ding direkt deploybar und besteht den Ships Test. Die Architektur ist für den brutalen I/O-Durchsatz bei massiven Trainings- und Inference-Workloads ausgelegt. Setze es auf den Feed, Entwickler mit FlaschenhÃ¤lsen beim Laden von Terabytes an Daten brauchen das jetzt.",
+    "expired_at": "2026-12-23T22:05:55.116495Z"
   },
   {
     "id": "8250e987fb60",
