@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-28T16:35:22.716698Z",
-    "stage": "review",
-    "title": "expo/skills — A collection of AI agent skills for working with Expo projects and Expo Application Services",
-    "link": "https://github.com/expo/skills",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T16:35:22.938620Z",
-    "stage": "review",
-    "title": "Survival LLM: AI assistant and emergency library that runs on your own computer",
-    "link": "https://www.brangus.io/survival-llm",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-28T19:26:28.503992Z",
     "stage": "review",
     "title": "Ollama v0.40.13-rc0",
@@ -1995,6 +1975,26 @@
     "stage": "review",
     "title": "Opening an OpenAI Office in Canada",
     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-23T19:52:34.033270Z",
+    "stage": "review",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "link": "https://news.ycombinator.com/item?id=51016411",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-23T19:52:34.170326Z",
+    "stage": "review",
+    "title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

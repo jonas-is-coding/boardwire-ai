@@ -19925,8 +19925,8 @@
       "engagement_score": 0.0,
       "local_newsworthiness_score": 65
     },
-    "deferred_at": "2026-12-18T16:10:24.144992Z",
-    "defer_count": 2,
+    "deferred_at": "2026-12-23T19:52:28.189828Z",
+    "defer_count": 3,
     "original_score": 65,
     "original_reason": "deferred: generation provider unavailable",
     "card_path": null

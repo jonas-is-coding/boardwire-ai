@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-23T19:52:34.170326Z` [review] **Bringing real-time security oversight to AI agents** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-23T19:52:34.033270Z` [review] **Cloudflare's Responsible AI page stops saying they don't train LLMs on your data** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.933265Z` [review] **Opening an OpenAI Office in Canada** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.735611Z` [review] **Staying in the loop: Measuring human oversight of agent-mediated AI research** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.537686Z` [review] **LangChain v1.8.3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.3'
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-18T18:44:00.452410Z` [review] **How Deutsche Telekom turns conversation into connection** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T18:44:00.259148Z` [review] **Preserving human understanding in the age of superintelligence** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T18:44:00.062530Z` [review] **fastrepl/anarlog — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T16:10:44.080197Z` [review] **Lies, Damned Lies, and AI Benchmarks** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T16:10:43.939315Z` [review] **Claude Conjectures** — Post is empty; Post lacks a clear claim or insight
