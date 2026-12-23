@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-23T17:11:14.933265Z` [review] **Opening an OpenAI Office in Canada** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-23T17:11:14.735611Z` [review] **Staying in the loop: Measuring human oversight of agent-mediated AI research** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-23T17:11:14.537686Z` [review] **LangChain v1.8.3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.3'
 - `2026-12-22T20:18:15.024306Z` [review] **Anthropic’s guardrails against open science will rapidly increase AI risk** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T20:18:14.895385Z` [review] **An update on OpenAI’s approach to safety cases** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T20:18:14.618288Z` [review] **LangChain v1.9.3** — Version-only release without concrete capability: 'LangChain v1.9.3'
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-18T18:44:00.062530Z` [review] **fastrepl/anarlog — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:44.080197Z` [review] **Lies, Damned Lies, and AI Benchmarks** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-18T16:10:43.939315Z` [review] **Claude Conjectures** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T16:10:43.796805Z` [review] **unitycatalog/unitycatalog — Open, Multi-modal Catalog for Data & AI** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T16:10:43.661078Z` [review] **Leonxlnx/cinetic — Cinematic launch films and motion design from code, directed by your coding agent.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-17T18:55:03.185563Z` [review] **Opensky – Open-source alternative to OpenAI Skydive** — Post is empty; Post lacks a clear claim or insight

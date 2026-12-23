@@ -1,33 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-28T16:35:21.288353Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.311",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.311",
-    "reasons": [
-      "Version-only release without concrete capability: 'Claude Code v2.1.311'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T16:35:22.266539Z",
-    "stage": "review",
-    "title": "LangChain v1.7.1",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.1",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.7.1'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T16:35:22.487719Z",
-    "stage": "review",
-    "title": "elayadesign/ai-design-skills",
-    "link": "https://github.com/elayadesign/ai-design-skills",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-28T16:35:22.716698Z",
     "stage": "review",
     "title": "expo/skills — A collection of AI agent skills for working with Expo projects and Expo Application Services",
@@ -1992,6 +1964,37 @@
     "stage": "review",
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
     "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-23T17:11:14.537686Z",
+    "stage": "review",
+    "title": "LangChain v1.8.3",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.8.3'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-23T17:11:14.735611Z",
+    "stage": "review",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-23T17:11:14.933265Z",
+    "stage": "review",
+    "title": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

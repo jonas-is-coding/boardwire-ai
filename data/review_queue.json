@@ -20417,12 +20417,12 @@
   },
   {
     "id": "f1c9d5e3a4ef",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-22T20:17:53.337950Z",
+    "status": "approved",
+    "created_at": "2026-12-23T17:11:14.122412Z",
     "score": 85,
-    "reason": "Anthropic Python SDK v2.25.0 ships native resumption and server timeout controls.",
-    "proposed_post": "Anthropic Python SDK v2.25.0 adds native resumption and server timeout controls. Use the resumption-2026-10-08 beta to continue responses that hit token limits without losing context.",
-    "source_angle": "Anthropic SDK update",
+    "reason": "Official SDK update with native resumption and timeout controls.",
+    "proposed_post": "Anthropic Python SDK v2.25.0 ships native stream resumption and server timeout controls. Update your dependencies to handle dropped connections without losing context during long-running tool calls.",
+    "source_angle": "Anthropic Python SDK release",
     "source_item": {
       "title": "Anthropic Python SDK v2.25.0",
       "source": "Anthropic Python SDK Releases",
@@ -20454,19 +20454,17 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-22T20:18:14.467632Z",
-    "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Anthropic Python SDK v2.25.0 ships native resumption and server timeout controls."
+    "breaking": false,
+    "reactivated_at": "2026-12-23T17:11:14.122412Z"
   },
   {
     "id": "01d4014b1a89",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-22T20:18:00.043803Z",
+    "status": "approved",
+    "created_at": "2026-12-23T17:11:14.338858Z",
     "score": 85,
-    "reason": "Passed Ships Test: open-source UI motion agent with 43+ components available on GitHub.",
-    "proposed_post": "transitions.dev released an open-source UI motion agent featuring 43+ crafted transitions and a workflow skill. Integrate it to automate UI animations directly in your frontend stack today.",
-    "source_angle": "Open-source UI motion agent and transition library",
+    "reason": "Open-source UI motion agent with 43+ crafted components ships immediately on GitHub.",
+    "proposed_post": "transitions.dev launched an open-source UI motion agent with 43+ crafted transitions and workflow skills on GitHub. Drop pre-built, production-ready motion components directly into your frontend code today.",
+    "source_angle": "Open-source UI animation library and agent",
     "source_item": {
       "title": "Jakubantalik/transitions.dev — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "source": "GitHub Trending",
@@ -20498,9 +20496,7 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-22T20:18:14.760928Z",
-    "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Passed Ships Test: open-source UI motion agent with 43+ components available on GitHub."
+    "breaking": false,
+    "reactivated_at": "2026-12-23T17:11:14.338858Z"
   }
 ]
