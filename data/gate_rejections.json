@@ -1,26 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-28T19:26:29.238469Z",
-    "stage": "review",
-    "title": "Gemini 4 Carbon",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-29T16:52:51.156124Z",
-    "stage": "review",
-    "title": "Ollama v0.40.13",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.13",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'Ollama v0.40.13'"
-    ]
-  },
-  {
     "rejected_at": "2026-10-29T16:52:51.247342Z",
     "stage": "review",
     "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
@@ -1998,6 +1977,26 @@
     "stage": "review",
     "title": "google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "link": "https://github.com/google-gemini/demolab",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T19:53:05.455367Z",
+    "stage": "review",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "link": "https://devin.ai/blog/neon-vs-opus",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T19:53:05.540523Z",
+    "stage": "review",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

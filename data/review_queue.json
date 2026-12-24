@@ -20559,8 +20559,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-24T17:11:23.256769Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-24T19:53:05.371137Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Open-source Rust-based secure Python sandbox released for running AI-generated code safely."
   },

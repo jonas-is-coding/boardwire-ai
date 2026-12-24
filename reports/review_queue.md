@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-24T19:53:05.540523Z` [review] **Jensen Huang says Nvidia will now be a frontier AI model company** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-24T19:53:05.455367Z` [review] **Neon vs. Opus: we measured what benchmarks can't tell you** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T17:11:23.831380Z` [review] **google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T17:11:23.686076Z` [review] **vLLM v0.36.0rc2** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc2'
 - `2026-12-24T17:11:23.545401Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-21T19:46:53.807915Z` [review] **MengTo/Skills — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.892045Z` [review] **Anthropic Python SDK v2.23.0** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.787380Z` [review] **openhackai/OpenHack — The #1 Open Source Pentest Harness** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-20T21:55:16.682645Z` [review] **Google releases an open-source tool that reduces coding agent token usage** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-20T21:55:16.579096Z` [review] **HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over ** — Post is empty; Post lacks a clear claim or insight
