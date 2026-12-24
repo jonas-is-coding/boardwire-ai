@@ -1,44 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-28T19:26:28.503992Z",
-    "stage": "review",
-    "title": "Ollama v0.40.13-rc0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.13-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.13-rc0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T19:26:28.708479Z",
-    "stage": "review",
-    "title": "vLLM v0.33.0rc1",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc1",
-    "reasons": [
-      "Version-only release without concrete capability: 'vLLM v0.33.0rc1'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T19:26:28.887038Z",
-    "stage": "review",
-    "title": "LangChain v1.7.7",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.7",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'LangChain v1.7.7'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-28T19:26:29.062977Z",
-    "stage": "review",
-    "title": "The Agent SDK",
-    "link": "https://cursor.com/blog/agent-sdk",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-28T19:26:29.238469Z",
     "stage": "review",
     "title": "Gemini 4 Carbon",
@@ -1995,6 +1956,48 @@
     "stage": "review",
     "title": "Bringing real-time security oversight to AI agents",
     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T17:11:23.400711Z",
+    "stage": "review",
+    "title": "Claude Code v2.1.358",
+    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'Claude Code v2.1.358'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T17:11:23.545401Z",
+    "stage": "review",
+    "title": "Ollama v0.40.26",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T17:11:23.686076Z",
+    "stage": "review",
+    "title": "vLLM v0.36.0rc2",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'vLLM v0.36.0rc2'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-24T17:11:23.831380Z",
+    "stage": "review",
+    "title": "google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "link": "https://github.com/google-gemini/demolab",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

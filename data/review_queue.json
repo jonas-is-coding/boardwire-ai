@@ -20519,5 +20519,135 @@
     "is_llm_mode": true,
     "breaking": false,
     "reactivated_at": "2026-12-23T17:11:14.338858Z"
+  },
+  {
+    "id": "3c76e8423a6e",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-24T17:11:08.409255Z",
+    "score": 85,
+    "reason": "Open-source Rust-based secure Python sandbox released for running AI-generated code safely.",
+    "proposed_post": "Pydantic released Monty: a secure Rust-written Python sandbox designed specifically for executing AI-generated code. Use it to safely evaluate LLM code generation in production without risking host environments.",
+    "source_angle": "Open-source security tool release",
+    "source_item": {
+      "title": "pydantic/monty — A secure Python sandbox, written in Rust, for code written by AI.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/pydantic/monty",
+      "source_tier": 2,
+      "engagement_score": 124.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +124 stars. A secure Python sandbox, written in Rust, for code written by AI.\n[Cluster context: 1 sources, engagement 124, common terms: written, ai., +124, rust, github.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 124,
+        "common_terms": [
+          "written",
+          "ai.",
+          "+124",
+          "rust",
+          "github",
+          "sandbox",
+          "trending",
+          "stars."
+        ],
+        "cluster_summary": "1 sources, engagement 124. Common terms: written, ai., +124, rust. Lead: pydantic/monty — A secure Python sandbox, written in Rust, for code written by AI.",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-24T17:11:23.256769Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Open-source Rust-based secure Python sandbox released for running AI-generated code safely."
+  },
+  {
+    "id": "37a8906cc332",
+    "status": "approved",
+    "created_at": "2026-12-24T17:10:55.330652Z",
+    "score": 90,
+    "reason": "High-engagement open source release enabling remote control of Claude Code and Codex.",
+    "proposed_post": "t3code launched on GitHub, enabling remote control for Claude Code and Codex from any device. Install it to manage your CLI coding agents on the go without sitting at your primary workstation.",
+    "source_angle": "Open source remote interface for CLI coding agents",
+    "source_item": {
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "source": "GitHub Trending",
+      "link": "https://github.com/pingdotgg/t3code",
+      "source_tier": 2,
+      "engagement_score": 1050.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +1050 stars. The best way to control Claude Code, Codex and more from any computer or phone\n[Cluster context: 1 sources, engagement 1050, common terms: any, stars., control, +1050, way.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 1050,
+        "common_terms": [
+          "any",
+          "stars.",
+          "control",
+          "+1050",
+          "way",
+          "phone",
+          "github",
+          "trending"
+        ],
+        "cluster_summary": "1 sources, engagement 1050. Common terms: any, stars., control, +1050. Lead: pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, hast du t3code auf dem Schirm? Die ballern gerade über 1k Sterne rein, weil damit Claude Code und andere CLIs plötzlich vom Handy oder jedem x-beliebigen Rechner aus laufen. Für uns bedeutet das: Du kannst deinen Agenten jetzt auch von unterwegs triggern, ohne den Laptop aufklappen zu müssen.",
+    "chloe_note": "Kurzes Update: *pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um High-engagement open source release enabling remote control of Claude Code and Codex.Cluster context: 1 sources, engagement 1050. Common terms: any, stars., control, +1050. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/pingdotgg/t3code"
+  },
+  {
+    "id": "701025c47512",
+    "status": "approved",
+    "created_at": "2026-12-24T17:11:02.699052Z",
+    "score": 90,
+    "reason": "Anthropic released sandbox-runtime on GitHub with 429 stars. Concrete OS-level tool for isolating arbitrary processes.",
+    "proposed_post": "Anthropic released sandbox-runtime, an OS-level tool for restricting filesystem and network access without containers. Use it to safely isolate untrusted code execution in your AI agents without heavy container overhead.",
+    "source_angle": "Anthropic open-source OS sandboxing tool",
+    "source_item": {
+      "title": "anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/anthropics/sandbox-runtime",
+      "source_tier": 2,
+      "engagement_score": 429.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +429 stars. A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n[Cluster context: 1 sources, engagement 429, common terms: filesystem, restrictions, anthropics/sandbox-runtime, enforcing, tool.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 429,
+        "common_terms": [
+          "filesystem",
+          "restrictions",
+          "anthropics/sandbox-runtime",
+          "enforcing",
+          "tool",
+          "level",
+          "requiring",
+          "+429"
+        ],
+        "cluster_summary": "1 sources, engagement 429. Common terms: filesystem, restrictions, anthropics/sandbox-runtime, enforcing. Lead: anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrar",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Chloe, Anthropics hat gerade sandbox-runtime auf GitHub gedroppt und das Ding liefert echten Mehrwert für uns. \n\nDamit lassen sich Dateisystem- und Netzwerk-Restriktionen direkt auf OS-Ebene für beliebige Prozesse erzwingen, komplett ohne schweren Container-Overhead. Wenn du heute unsicheren Code oder LLM-generierte Skripte lokal oder im CI/CD laufen lassen musst, hast du damit sofort eine saubere Isolation, ohne erst Docker hochfahren zu müssen.",
+    "chloe_note": "Kurzes Update: *anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um Anthropic released sandbox-runtime on GitHub with 429 stars. Concrete OS-level tool for isolating arbitrary processes.Cluster context: 1 sources, engagement 429. Common terms: filesystem, restrictions, anthropics/sandbox-runtime, enforcing. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/anthropics/sandbox-runtime"
   }
 ]

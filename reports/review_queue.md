@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-24T17:11:23.831380Z` [review] **google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-24T17:11:23.686076Z` [review] **vLLM v0.36.0rc2** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc2'
+- `2026-12-24T17:11:23.545401Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-24T17:11:23.400711Z` [review] **Claude Code v2.1.358** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.358'
 - `2026-12-23T19:52:34.170326Z` [review] **Bringing real-time security oversight to AI agents** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T19:52:34.033270Z` [review] **Cloudflare's Responsible AI page stops saying they don't train LLMs on your data** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.933265Z` [review] **Opening an OpenAI Office in Canada** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-20T21:55:16.787380Z` [review] **openhackai/OpenHack — The #1 Open Source Pentest Harness** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.682645Z` [review] **Google releases an open-source tool that reduces coding agent token usage** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-20T21:55:16.579096Z` [review] **HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over ** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T18:44:00.645075Z` [review] **vLLM v0.36.0rc1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc1'
-- `2026-12-18T18:44:00.452410Z` [review] **How Deutsche Telekom turns conversation into connection** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T18:44:00.259148Z` [review] **Preserving human understanding in the age of superintelligence** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-18T18:44:00.062530Z` [review] **fastrepl/anarlog — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.** — Post is empty; Post lacks a clear claim or insight
