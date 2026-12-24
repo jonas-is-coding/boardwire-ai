@@ -20333,7 +20333,7 @@
   },
   {
     "id": "8250e987fb60",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-22T17:29:45.207287Z",
     "score": 90,
     "reason": "NVIDIA released NOCA, an open computer-use agent and CLI for desktop and terminal workflows.",
@@ -20372,11 +20372,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, NVIDIA haut mit NOCA gerade ein echtes Computer-Use-Agent-Tool raus, das lokal auf isolierten Maschinen läuft. Für uns heißt das: Endlich ein CLI-gesteuerter Agent für Desktop und Browser, den wir ohne Cloud-Abhängigkeit auf eigenen Testumgebungen loslassen können. Wenn du heute noch ein schnelles Setup für automatisierte Workflows suchst, zieh dir das Repo rein.",
-    "chloe_note": "Claire, das Repo ist fuer den Publish-Queue freigegeben und direkt auf unseren Testumgebungen deploybar. Lokale Ausführung ohne Cloud-Abhängigkeit ist genau das Signal, das wir für automatisierte Workflows brauchen. Freigabe erteilt."
+    "chloe_note": "Claire, das Repo ist fuer den Publish-Queue freigegeben und direkt auf unseren Testumgebungen deploybar. Lokale Ausführung ohne Cloud-Abhängigkeit ist genau das Signal, das wir für automatisierte Workflows brauchen. Freigabe erteilt.",
+    "expired_at": "2026-12-24T22:08:56.728514Z"
   },
   {
     "id": "02ece45563ef",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-22T17:29:50.634462Z",
     "score": 90,
     "reason": "Passed Ships Test. Open-source tool with working code for generating typed API clients for AI coding tools.",
@@ -20415,7 +20416,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, schau dir mal dieses Repo an – das spart uns massenhaft Boilerplate wenn wir wieder unbändige Doku-Seiten anzapfen müssen. Das Tool generiert direkt aus jeder beliebigen Website einen typisierten API-Client und frisst das Zeug auch direkt in Cursor oder Claude Code. Für alle, die heute schnell einen Hackathon-Prototypen bauen oder undokumentierte Endpunkte anzapfen wollen, ist das ein kompletter Zeitsparer.",
-    "chloe_note": "Gutes Ding, Claire. Das Repo liefert sauberen Code, um direkt aus URLs typisierte Clients für Cursor und Claude Code zu generieren, und besteht damit den Ships Test. Wir können das mitnehmen, sobald der Text steht."
+    "chloe_note": "Gutes Ding, Claire. Das Repo liefert sauberen Code, um direkt aus URLs typisierte Clients für Cursor und Claude Code zu generieren, und besteht damit den Ships Test. Wir können das mitnehmen, sobald der Text steht.",
+    "expired_at": "2026-12-24T22:08:56.728514Z"
   },
   {
     "id": "f1c9d5e3a4ef",
