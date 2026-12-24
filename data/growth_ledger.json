@@ -2425,6 +2425,54 @@
         "@yoavgo.bsky.social follows"
       ],
       "followed_at": "2026-12-22T15:18:31.455733Z"
+    },
+    "did:plc:bc25wfrrmvgrd77rnmlhhmkz": {
+      "handle": "aiweekly.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5gec7lfd32t",
+      "channel": "seed_followers",
+      "score": 3.0,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @danielvanstrien.bsky.social",
+        "follows @stellaathena.bsky.social",
+        "follows @dorialexander.bsky.social",
+        "follows @ai2.bsky.social"
+      ],
+      "followed_at": "2026-12-24T15:07:20.017117Z"
+    },
+    "did:plc:7rsiexy72plg2yinrulidc2a": {
+      "handle": "braintelligence.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5gect4rme24",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@rasbt.bsky.social follows"
+      ],
+      "followed_at": "2026-12-24T15:07:40.512440Z"
+    },
+    "did:plc:f76pq3i4ingij56xtde5tyzg": {
+      "handle": "burntsushi.net",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5gedvpdzn2v",
+      "channel": "seed_follows",
+      "score": 1.0,
+      "mode": "discover",
+      "via": [
+        "@simonwillison.net follows"
+      ],
+      "followed_at": "2026-12-24T15:08:16.776994Z"
+    },
+    "did:plc:cdqmretnlkmk4hxcc3gfg3i5": {
+      "handle": "brianroemmele.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5geeon2ck27",
+      "channel": "seed_follows",
+      "score": 1.0,
+      "mode": "discover",
+      "via": [
+        "@emollick.bsky.social follows"
+      ],
+      "followed_at": "2026-12-24T15:08:42.906518Z"
     }
   },
   "runs": [
@@ -3353,6 +3401,24 @@
       ],
       "started_at": "2026-12-22T15:18:31.150141Z",
       "finished_at": "2026-12-22T15:18:31.459007Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 4,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "aiweekly.bsky.social",
+        "braintelligence.bsky.social",
+        "burntsushi.net",
+        "brianroemmele.bsky.social"
+      ],
+      "started_at": "2026-12-24T15:07:19.714734Z",
+      "finished_at": "2026-12-24T15:08:42.909811Z"
     }
   ],
   "pinned_thread": {
