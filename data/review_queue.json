@@ -20419,11 +20419,11 @@
   },
   {
     "id": "f1c9d5e3a4ef",
-    "status": "approved",
+    "status": "published_dry_run",
     "created_at": "2026-12-23T17:11:14.122412Z",
     "score": 85,
     "reason": "Official SDK update with native resumption and timeout controls.",
-    "proposed_post": "Anthropic Python SDK v2.25.0 ships native stream resumption and server timeout controls. Update your dependencies to handle dropped connections without losing context during long-running tool calls.",
+    "proposed_post": "Anthropic adds stream resumption and timeout controls to Python SDK.\n\nPython SDK v2.25.0 enables beta resumption flag for uninterrupted tool…\n\nHas anyone tested resumption on long tool calls?\n\n#LLM #ClaudeCode #Anthropic",
     "source_angle": "Anthropic Python SDK release",
     "source_item": {
       "title": "Anthropic Python SDK v2.25.0",
@@ -20454,10 +20454,29 @@
         "cluster_score": 45
       }
     },
-    "card_path": null,
+    "card_path": "generated/cards/f1c9d5e3a4ef.png",
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-23T17:11:14.122412Z"
+    "reactivated_at": "2026-12-23T17:11:14.122412Z",
+    "sarah_package": {
+      "title": "Anthropic adds stream resumption and timeout controls to Python SDK.",
+      "subtitle": "Python SDK v2.25.0 enables beta resumption flag for uninterrupted tool calls.",
+      "description": "Version 2.25.0 adds resumption‑2026‑10‑08 beta, server timeout options, and Claude Tag Bundle management to the Anthropic Python client.",
+      "hashtags": [
+        "#LLM",
+        "#ClaudeCode",
+        "#Anthropic"
+      ],
+      "question": "Has anyone tested resumption on long tool calls?",
+      "card_stat": "v2.25",
+      "card_claim": "Resumption prevents dropped connections during tool calls",
+      "card_context": "Adds beta resumption flag · server timeout settings · Claude Tag Bundle API"
+    },
+    "composer_version": "2",
+    "card_layout": "release",
+    "card_variant": "editorial_release",
+    "article_path": "/home/runner/work/boardwire-ai/boardwire-ai/articles/2026-12-23-anthropic-python-sdk-v2-25-0-f1c9d5e3a4ef.md",
+    "published_at": "2026-12-24T17:08:36.290662Z"
   },
   {
     "id": "01d4014b1a89",

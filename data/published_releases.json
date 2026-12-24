@@ -136,5 +136,11 @@
     "version": "v2.1.266",
     "published_at": "2026-09-10T17:48:41.522864Z",
     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.266"
+  },
+  {
+    "project": "Anthropic Python SDK",
+    "version": "v2.25.0",
+    "published_at": "2026-12-24T17:08:36.290662Z",
+    "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0"
   }
 ]

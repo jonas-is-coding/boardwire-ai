@@ -3679,5 +3679,29 @@
       "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.feed.post/3mw4th4udua2i"
     ],
     "thread_partial": false
+  },
+  {
+    "id": "f1c9d5e3a4ef",
+    "published_at": "2026-12-24T17:08:36.290662Z",
+    "platform": "bluesky",
+    "post": "Anthropic adds stream resumption and timeout controls to Python SDK.\n\nPython SDK v2.25.0 enables beta resumption flag for uninterrupted tool…\n\nHas anyone tested resumption on long tool calls?\n\n#LLM #ClaudeCode #Anthropic",
+    "source_link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+    "source_title": "Anthropic Python SDK v2.25.0",
+    "score": 85,
+    "reason": "Official SDK update with native resumption and timeout controls.",
+    "card_path": "generated/cards/f1c9d5e3a4ef.png",
+    "article_path": "/home/runner/work/boardwire-ai/boardwire-ai/articles/2026-12-23-anthropic-python-sdk-v2-25-0-f1c9d5e3a4ef.md",
+    "external_id": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.feed.post/3n5gl3alqoy2r",
+    "url": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.feed.post/3n5gl3alqoy2r",
+    "format_variant": "question",
+    "hashtags_used": [
+      "#LLM",
+      "#ClaudeCode",
+      "#Anthropic"
+    ],
+    "published_hour_utc": 17,
+    "published_weekday": "Thursday",
+    "composer_version": "2",
+    "card_variant": "editorial_release"
   }
 ]
