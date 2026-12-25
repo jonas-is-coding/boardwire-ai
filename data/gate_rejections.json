@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-29T16:52:51.247342Z",
-    "stage": "review",
-    "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-    "link": "https://huggingface.co/blog/anydecisionmodel",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-29T16:52:51.340162Z",
-    "stage": "review",
-    "title": "Claude Code regularly sends each background agent’s transcript to its model",
-    "link": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-29T19:30:10.857089Z",
-    "stage": "review",
-    "title": "An updated Model Spec for more capable and beneficial AI",
-    "link": "https://openai.com/index/updated-model-spec",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-30T16:41:06.790969Z",
     "stage": "review",
     "title": "Claude Code v2.1.314",
@@ -1997,6 +1967,36 @@
     "stage": "review",
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T17:12:04.584349Z",
+    "stage": "review",
+    "title": "Ollama v0.40.26",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T17:12:04.783206Z",
+    "stage": "review",
+    "title": "mlflow/mlflow — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications ",
+    "link": "https://github.com/mlflow/mlflow",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T17:12:04.982863Z",
+    "stage": "review",
+    "title": "0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
