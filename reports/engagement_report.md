@@ -1,22 +1,22 @@
 # Boardwire Engagement Report
 
-Generated: `2026-12-24T11:03:01.761949Z`
+Generated: `2026-12-25T11:14:11.952996Z`
 
 ## Account
 
-- @boardwire.bsky.social: **46** followers (1d: +0, 7d: +4) · following 198 · posts 80 · snapshots 96 · as of `2026-12-24T11:02:53.864304Z`
+- @boardwire.bsky.social: **45** followers (1d: -1, 7d: +2) · following 202 · posts 81 · snapshots 97 · as of `2026-12-25T11:14:02.232100Z`
 
 ## Summary
 
-- Measured posts: **195** of 199 published
+- Measured posts: **196** of 200 published
 - Median peak engagement: **0.0**
 - Average peak engagement: **0.6**
 - Top: **5** — Graphify-Labs/graphify — AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, o
 
 ## Patterns
 
-- Release-keyword posts: avg **0.6** (n=119) vs others avg **0.7** (n=76)
-- GitHub sources: avg **0.7** (n=150) vs other sources avg **0.4** (n=45)
+- Release-keyword posts: avg **0.6** (n=120) vs others avg **0.7** (n=76)
+- GitHub sources: avg **0.7** (n=151) vs other sources avg **0.4** (n=45)
 
 ## Engagement by published hour (UTC)
 
@@ -35,7 +35,7 @@ Generated: `2026-12-24T11:03:01.761949Z`
 - 14:00 UTC: avg **0.5** (n=18)
 - 15:00 UTC: avg **0.7** (n=18)
 - 16:00 UTC: avg **0.5** (n=14)
-- 17:00 UTC: avg **0.2** (n=14)
+- 17:00 UTC: avg **0.2** (n=15)
 - 18:00 UTC: avg **1.5** (n=19)
 - 19:00 UTC: avg **0.8** (n=8)
 - 20:00 UTC: avg **1.1** (n=17)
@@ -48,7 +48,7 @@ Generated: `2026-12-24T11:03:01.761949Z`
 - Monday: avg **0.8** (n=32)
 - Tuesday: avg **0.7** (n=30)
 - Wednesday: avg **0.5** (n=28)
-- Thursday: avg **0.3** (n=26)
+- Thursday: avg **0.3** (n=27)
 - Friday: avg **0.6** (n=34)
 - Saturday: avg **1.0** (n=23)
 - Sunday: avg **0.8** (n=22)
@@ -56,12 +56,12 @@ Generated: `2026-12-24T11:03:01.761949Z`
 ## Engagement by format variant
 
 - plain: avg **0.6** (n=169)
-- question: avg **0.6** (n=16)
+- question: avg **0.5** (n=17)
 - thread: avg **1.7** (n=10)
 
 ## Engagement by card variant
 
-- editorial_release: avg **0.6** (n=25)
+- editorial_release: avg **0.6** (n=26)
 - editorial_repo: avg **1.0** (n=16)
 - editorial_security: insufficient data (n<5, have 3)
 - editorial_stat: avg **0.7** (n=10)
@@ -77,7 +77,7 @@ Generated: `2026-12-24T11:03:01.761949Z`
 - #AI #MachineLearning: insufficient data (n<5, have 1)
 - #AIAgents #DevTools #OpenSource: insufficient data (n<5, have 1)
 - #AIAgents #InfoSec #LLM: insufficient data (n<5, have 1)
-- #Anthropic #ClaudeCode #LLM: avg **0.5** (n=11)
+- #Anthropic #ClaudeCode #LLM: avg **0.4** (n=12)
 - #Anthropic #ClaudeCode #OpenSource: avg **0.4** (n=12)
 - #DevTools #LLM: insufficient data (n<5, have 1)
 - #HuggingFace #OpenSource #OpenWeights: insufficient data (n<5, have 3)
@@ -91,7 +91,7 @@ Generated: `2026-12-24T11:03:01.761949Z`
 
 ## Version-release posts vs others
 
-- Version releases: avg **0.4** (n=91)
+- Version releases: avg **0.4** (n=92)
 - Others: avg **0.8** (n=104)
   (Version-only releases are now blocked by the quality gate; this group should trend to n=0.)
 
@@ -1071,4 +1071,9 @@ Generated: `2026-12-24T11:03:01.761949Z`
    likes 0 · reposts 0 · replies 0 · quotes 0 · age 351h · score 85
    https://github.com/anthropics/claude-code/releases/tag/v2.1.266
    > Proxy reliability improves with Claude Code 2.1.266 fix. Claude Code 2.1.266 stops forced gateway sign‑in when CLAUDE_CODE_USE_GATEWAY lacks…
+
+196. **0 pts** — Anthropic Python SDK v2.25.0
+   likes 0 · reposts 0 · replies 0 · quotes 0 · age 18h · score 85
+   https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0
+   > Anthropic adds stream resumption and timeout controls to Python SDK. Python SDK v2.25.0 enables beta resumption flag for uninterrupted tool……
 
