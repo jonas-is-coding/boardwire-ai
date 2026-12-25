@@ -1,46 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-30T16:41:06.790969Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.314",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-30T16:41:06.965572Z",
-    "stage": "review",
-    "title": "vLLM v0.33.0rc2",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc2",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.33.0rc2'"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-30T16:41:07.139399Z",
-    "stage": "review",
-    "title": "Launch HN: Simantic (YC F26) – Firmware Simulation for AI Agents",
-    "link": "https://news.ycombinator.com/item?id=50291116",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-30T19:07:33.131214Z",
-    "stage": "review",
-    "title": "Making it easier for websites to express AI training preferences",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-30T19:07:33.291494Z",
     "stage": "review",
     "title": "We ran AI agent swarms in Minecraft and Mindustry",
@@ -2000,6 +1959,47 @@
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T19:41:22.193620Z",
+    "stage": "review",
+    "title": "Ollama v0.40.25",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "reasons": [
+      "Version-only release without concrete capability: 'Ollama v0.40.25'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T19:41:22.392839Z",
+    "stage": "review",
+    "title": "LangChain v1.7.1",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.7.1'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T19:41:22.595964Z",
+    "stage": "review",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-25T19:41:22.792848Z",
+    "stage": "review",
+    "title": "Claude Code v2.1.357",
+    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'Claude Code v2.1.357'"
     ]
   }
 ]

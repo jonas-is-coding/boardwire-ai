@@ -6,6 +6,10 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-25T19:41:22.792848Z` [review] **Claude Code v2.1.357** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.357'
+- `2026-12-25T19:41:22.595964Z` [review] **Adding segmentation and text-free pointing to vLLM for Molmo 3** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-25T19:41:22.392839Z` [review] **LangChain v1.7.1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.7.1'
+- `2026-12-25T19:41:22.193620Z` [review] **Ollama v0.40.25** — Version-only release without concrete capability: 'Ollama v0.40.25'
 - `2026-12-25T17:12:04.982863Z` [review] **0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-25T17:12:04.783206Z` [review] **mlflow/mlflow — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications ** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-25T17:12:04.584349Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
@@ -27,7 +31,3 @@ No pending review items.
 - `2026-12-22T17:30:23.468842Z` [review] **Upload your agent logs to accelerate open-source LLM research** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T17:30:23.385607Z` [review] **Claude won't finish an XSS audit on my own website without “Defense Access”** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-21T21:59:52.472084Z` [review] **How a small wealth firm puts ChatGPT, Codex, and dots to work** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-21T21:59:52.354847Z` [review] **HuskerMinion/techo5 — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake wo** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-21T21:59:52.236800Z` [review] **LangChain v0.3.1** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-21T19:46:54.045868Z` [review] **I got a live feed of everyone's Gemini chat titles** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-21T19:46:53.929893Z` [review] **Don't pay Claude API rates** — Post is empty; Post lacks a clear claim or insight
