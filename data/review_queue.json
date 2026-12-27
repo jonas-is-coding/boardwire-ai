@@ -20656,12 +20656,12 @@
   },
   {
     "id": "0806c30d67e0",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-25T17:11:50.833608Z",
+    "status": "approved",
+    "created_at": "2026-12-27T22:38:35.734549Z",
     "score": 85,
-    "reason": "Massive GitHub trending engagement (2386 stars) for a tool running agents locally on mobile with remote PC control.",
-    "proposed_post": "dsh-go launched to run agents like Claude Code and DeepSeek locally on mobile devices while controlling your desktop. Clone the repo to test remote agent execution from your phone today.",
-    "source_angle": "Open-source mobile agent harness",
+    "reason": "High GitHub engagement (2386 stars) for a released tool running AI agents locally on mobile with remote desktop control.",
+    "proposed_post": "dsh-Go is a newly released open-source tool running AI agents locally on mobile with remote PC control. You can now deploy mobile-native agent loops to remotely trigger and manage your desktop workloads on the go.",
+    "source_angle": "Open-source mobile agent runner and remote control CLI",
     "source_item": {
       "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "source": "GitHub Trending",
@@ -20693,10 +20693,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-25T19:41:21.761705Z",
-    "defer_count": 2,
-    "original_score": 85,
-    "original_reason": "Massive GitHub trending engagement (2386 stars) for a tool running agents locally on mobile with remote PC control."
+    "breaking": false,
+    "reactivated_at": "2026-12-27T22:38:35.734549Z"
   },
   {
     "id": "ff997b648993",
@@ -20744,12 +20742,12 @@
   },
   {
     "id": "0905ea099fc9",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-25T19:41:13.599652Z",
+    "status": "approved",
+    "created_at": "2026-12-27T22:38:35.512897Z",
     "score": 95,
-    "reason": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with same pricing, 2x limits, and immediate API availability.",
-    "proposed_post": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with identical pricing and doubled usage limits. Drop them into your existing API calls to test immediate performance gains on current workloads.",
-    "source_angle": "Primary lab release / tier 2 analysis",
+    "reason": "Anthropic released Claude 5.6 models with same pricing and 2x rate limits. Immediate API availability.",
+    "proposed_post": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with identical pricing and doubled rate limits. Available immediately in the API for production deployment.",
+    "source_angle": "Model release & API update",
     "source_item": {
       "title": "Simon Willison v5.6",
       "source": "Simon Willison",
@@ -20781,9 +20779,95 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-25T19:41:21.979808Z",
+    "breaking": false,
+    "reactivated_at": "2026-12-27T22:38:35.512897Z"
+  },
+  {
+    "id": "b26b3295f3ac",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-27T22:38:27.291757Z",
+    "score": 85,
+    "reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license.",
+    "proposed_post": "sergebulaev released 12 open-source Claude Code skills for LinkedIn post generation and feed analysis. Drop these into your terminal to automate content pipelines without touching the web UI.",
+    "source_angle": "GitHub Trending open-source Claude Code skills",
+    "source_item": {
+      "title": "sergebulaev/linkedin-skills — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publ",
+      "source": "GitHub Trending",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "source_tier": 2,
+      "engagement_score": 679.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +679 stars. Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\n[Cluster context: 1 sources, engagement 679, common terms: linkedin., write, craft, +679, codex.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 679,
+        "common_terms": [
+          "linkedin.",
+          "write",
+          "craft",
+          "+679",
+          "codex",
+          "comments",
+          "all",
+          "crafts."
+        ],
+        "cluster_summary": "1 sources, engagement 679. Common terms: linkedin., write, craft, +679. Lead: sergebulaev/linkedin-skills — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Link",
+        "alternative_titles": [],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-27T22:38:35.953956Z",
     "defer_count": 1,
-    "original_score": 95,
-    "original_reason": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with same pricing, 2x limits, and immediate API availability."
+    "original_score": 85,
+    "original_reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license."
+  },
+  {
+    "id": "a72375be3325",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-27T22:38:30.019767Z",
+    "score": 85,
+    "reason": "Open-source GPU simulation framework with active GitHub traction. Direct builder utility.",
+    "proposed_post": "NVIDIA released Warp, an open-source Python framework for GPU-accelerated simulation and robotics. Use it to build differentiable physics and fast spatial computing pipelines directly inside Python.",
+    "source_angle": "NVIDIA Warp GPU simulation framework release",
+    "source_item": {
+      "title": "NVIDIA/warp — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/NVIDIA/warp",
+      "source_tier": 2,
+      "engagement_score": 208.0,
+      "local_newsworthiness_score": 15,
+      "summary": "Trending on GitHub today: +208 stars. A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n[Cluster context: 1 sources, engagement 208, common terms: github, simulation, robotics, +208, python.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 208,
+        "common_terms": [
+          "github",
+          "simulation",
+          "robotics",
+          "+208",
+          "python",
+          "machine",
+          "learning.",
+          "trending"
+        ],
+        "cluster_summary": "1 sources, engagement 208. Common terms: github, simulation, robotics, +208. Lead: NVIDIA/warp — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-27T22:38:36.173215Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Open-source GPU simulation framework with active GitHub traction. Direct builder utility."
   }
 ]

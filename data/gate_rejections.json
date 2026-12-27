@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-30T19:07:33.291494Z",
-    "stage": "review",
-    "title": "We ran AI agent swarms in Minecraft and Mindustry",
-    "link": "https://labs.ycombinator.com/projects/games/index.html",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-10-30T19:07:33.451213Z",
-    "stage": "review",
-    "title": "A Working Nintendo in ~1GB of Qwen Weights",
-    "link": "https://github.com/dbreunig/nesformer",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-10-30T19:07:33.612231Z",
     "stage": "review",
     "title": "Was I wrong about open models & cyber risks?",
@@ -2000,6 +1980,26 @@
       "Post is empty",
       "Post lacks a clear claim or insight",
       "Version-only release without concrete capability: 'Claude Code v2.1.357'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-27T22:38:36.375220Z",
+    "stage": "review",
+    "title": "yushui2022/Moltskin-Browser — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "link": "https://github.com/yushui2022/Moltskin-Browser",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-27T22:38:36.575441Z",
+    "stage": "review",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
     ]
   }
 ]
