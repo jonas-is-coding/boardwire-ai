@@ -20525,7 +20525,7 @@
   },
   {
     "id": "3c76e8423a6e",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-25T17:12:01.714443Z",
     "score": 85,
     "reason": "Passed Ships Test: open-source Rust-based secure Python sandbox released for executing AI-generated code.",
@@ -20563,11 +20563,12 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-25T17:12:01.714443Z"
+    "reactivated_at": "2026-12-25T17:12:01.714443Z",
+    "expired_at": "2026-12-27T22:05:03.298052Z"
   },
   {
     "id": "37a8906cc332",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-24T17:10:55.330652Z",
     "score": 90,
     "reason": "High-engagement open source release enabling remote control of Claude Code and Codex.",
@@ -20606,11 +20607,12 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, hast du t3code auf dem Schirm? Die ballern gerade über 1k Sterne rein, weil damit Claude Code und andere CLIs plötzlich vom Handy oder jedem x-beliebigen Rechner aus laufen. Für uns bedeutet das: Du kannst deinen Agenten jetzt auch von unterwegs triggern, ohne den Laptop aufklappen zu müssen.",
-    "chloe_note": "Kurzes Update: *pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um High-engagement open source release enabling remote control of Claude Code and Codex.Cluster context: 1 sources, engagement 1050. Common terms: any, stars., control, +1050. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/pingdotgg/t3code"
+    "chloe_note": "Kurzes Update: *pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um High-engagement open source release enabling remote control of Claude Code and Codex.Cluster context: 1 sources, engagement 1050. Common terms: any, stars., control, +1050. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/pingdotgg/t3code",
+    "expired_at": "2026-12-27T22:05:03.298052Z"
   },
   {
     "id": "701025c47512",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-24T17:11:02.699052Z",
     "score": 90,
     "reason": "Anthropic released sandbox-runtime on GitHub with 429 stars. Concrete OS-level tool for isolating arbitrary processes.",
@@ -20649,7 +20651,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, Anthropics hat gerade sandbox-runtime auf GitHub gedroppt und das Ding liefert echten Mehrwert für uns. \n\nDamit lassen sich Dateisystem- und Netzwerk-Restriktionen direkt auf OS-Ebene für beliebige Prozesse erzwingen, komplett ohne schweren Container-Overhead. Wenn du heute unsicheren Code oder LLM-generierte Skripte lokal oder im CI/CD laufen lassen musst, hast du damit sofort eine saubere Isolation, ohne erst Docker hochfahren zu müssen.",
-    "chloe_note": "Kurzes Update: *anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um Anthropic released sandbox-runtime on GitHub with 429 stars. Concrete OS-level tool for isolating arbitrary processes.Cluster context: 1 sources, engagement 429. Common terms: filesystem, restrictions, anthropics/sandbox-runtime, enforcing. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/anthropics/sandbox-runtime"
+    "chloe_note": "Kurzes Update: *anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.* ist von mir fuer den Publish-Queue freigegeben. Hauptgrund ist der klare Builder-Nutzen rund um Anthropic released sandbox-runtime on GitHub with 429 stars. Concrete OS-level tool for isolating arbitrary processes.Cluster context: 1 sources, engagement 429. Common terms: filesystem, restrictions, anthropics/sandbox-runtime, enforcing. Ich habe es mit 90 Punkten bewertet. Hier der Link: https://github.com/anthropics/sandbox-runtime",
+    "expired_at": "2026-12-27T22:05:03.298052Z"
   },
   {
     "id": "0806c30d67e0",
@@ -20697,7 +20700,7 @@
   },
   {
     "id": "ff997b648993",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-25T17:11:45.004231Z",
     "score": 90,
     "reason": "Official vLLM release adds Qwen4 MoE and hardware-optimized quantization recipes.",
@@ -20736,7 +20739,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "Chloe, schau dir v0.36.0 von vLLM an – die haben über 1.000 Commits reingeballert und unter anderem Qwen4 MoE für so ziemlich jede Hardware von NVIDIA bis Intel XPU lauffähig gemacht. Wenn hier gerade jemand an lokalen Multimodal-Setups schraubt, spart das Ding massig Zeit bei der Inference-Optimierung.",
-    "chloe_note": "Das Release liefert über eintausend Commits und bringt Qwen4 MoE direkt auf Nvidia- und Intel-Hardware zum Laufen. Wer gerade an lokalen Multimodal-Setups baut, bekommt hier sofort nutzbare Inferenz-Optimierungen und Quantisierungs-Rezepte. Freigabe erteilt für den Feed."
+    "chloe_note": "Das Release liefert über eintausend Commits und bringt Qwen4 MoE direkt auf Nvidia- und Intel-Hardware zum Laufen. Wer gerade an lokalen Multimodal-Setups baut, bekommt hier sofort nutzbare Inferenz-Optimierungen und Quantisierungs-Rezepte. Freigabe erteilt für den Feed.",
+    "expired_at": "2026-12-27T22:05:03.298052Z"
   },
   {
     "id": "0905ea099fc9",
