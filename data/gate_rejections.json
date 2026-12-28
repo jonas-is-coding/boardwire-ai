@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-01T22:23:02.643498Z",
-    "stage": "review",
-    "title": "patchy631/ai-engineering-hub — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
-    "link": "https://github.com/patchy631/ai-engineering-hub",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-01T22:23:02.820240Z",
-    "stage": "review",
-    "title": "cjpais/Handy — A free, open source, and extensible speech-to-text application that works completely offline.",
-    "link": "https://github.com/cjpais/Handy",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-11-02T20:16:29.091508Z",
     "stage": "review",
     "title": "The AI cost of JavaScript frameworks",
@@ -2000,6 +1980,27 @@
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-28T23:43:20.027264Z",
+    "stage": "review",
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-28T23:43:20.154025Z",
+    "stage": "review",
+    "title": "LangChain v1.9.7",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.9.7'"
     ]
   }
 ]

@@ -20821,8 +20821,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-27T22:38:35.953956Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-28T23:43:19.761431Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license."
   },
@@ -20907,8 +20907,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-28T20:44:38.619227Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-28T23:43:19.904508Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "High GitHub engagement (873 stars); ships open-source WeChat client with CLI and AI agent APIs."
   },

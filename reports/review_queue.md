@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-28T23:43:20.154025Z` [review] **LangChain v1.9.7** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.7'
+- `2026-12-28T23:43:20.027264Z` [review] **A Sonnet for Another Machine** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-28T20:44:38.943148Z` [review] **Intel GPU D270: Software Ready for Evolving AI Models** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-28T20:44:38.834805Z` [review] **Anthropic engineer confirms putting a trojan in Claude Desktop** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-28T20:44:38.726272Z` [review] **lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.** — Post is empty; Post lacks a clear claim or insight
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-23T17:11:14.933265Z` [review] **Opening an OpenAI Office in Canada** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.735611Z` [review] **Staying in the loop: Measuring human oversight of agent-mediated AI research** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-23T17:11:14.537686Z` [review] **LangChain v1.8.3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.3'
-- `2026-12-22T20:18:15.024306Z` [review] **Anthropic’s guardrails against open science will rapidly increase AI risk** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-22T20:18:14.895385Z` [review] **An update on OpenAI’s approach to safety cases** — Post is empty; Post lacks a clear claim or insight
