@@ -2473,6 +2473,43 @@
         "@emollick.bsky.social follows"
       ],
       "followed_at": "2026-12-24T15:08:42.906518Z"
+    },
+    "did:plc:2pmavmkty4t5um63co4orqrq": {
+      "handle": "andyd10.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5qqfvdeye2r",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @danielvanstrien.bsky.social"
+      ],
+      "followed_at": "2026-12-28T18:10:45.744102Z"
+    },
+    "did:plc:zkcksagylmqzc2rasq635dsh": {
+      "handle": "randyhart.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5qqglrg4c27",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @rasbt.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-12-28T18:11:09.269963Z"
+    },
+    "did:plc:gr2ryui2uj4iydszu6qidp55": {
+      "handle": "aiwithshree.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5qqhicbre2z",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @natolambert.bsky.social",
+        "follows @ai2.bsky.social"
+      ],
+      "followed_at": "2026-12-28T18:11:39.194726Z"
     }
   },
   "runs": [
@@ -3419,6 +3456,23 @@
       ],
       "started_at": "2026-12-24T15:07:19.714734Z",
       "finished_at": "2026-12-24T15:08:42.909811Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 3,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "andyd10.bsky.social",
+        "randyhart.bsky.social",
+        "aiwithshree.bsky.social"
+      ],
+      "started_at": "2026-12-28T18:10:45.620541Z",
+      "finished_at": "2026-12-28T18:11:39.197118Z"
     }
   ],
   "pinned_thread": {
