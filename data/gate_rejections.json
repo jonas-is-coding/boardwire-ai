@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-10-30T19:07:33.612231Z",
-    "stage": "review",
-    "title": "Was I wrong about open models & cyber risks?",
-    "link": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-01T22:23:01.329083Z",
-    "stage": "review",
-    "title": "Ollama v0.40.10-rc0",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.10-rc0",
-    "reasons": [
-      "Version-only release without concrete capability: 'Ollama v0.40.10-rc0'"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-01T22:23:02.465452Z",
-    "stage": "review",
-    "title": "vLLM v0.33.0",
-    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight",
-      "Version-only release without concrete capability: 'vLLM v0.33.0'"
-    ]
-  },
-  {
     "rejected_at": "2026-11-01T22:23:02.643498Z",
     "stage": "review",
     "title": "patchy631/ai-engineering-hub — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
@@ -1997,6 +1967,36 @@
     "stage": "review",
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-28T20:44:38.726272Z",
+    "stage": "review",
+    "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "link": "https://github.com/lusor-ai/lusor",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-28T20:44:38.834805Z",
+    "stage": "review",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-28T20:44:38.943148Z",
+    "stage": "review",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

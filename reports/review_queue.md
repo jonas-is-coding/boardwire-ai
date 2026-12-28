@@ -6,6 +6,9 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-28T20:44:38.943148Z` [review] **Intel GPU D270: Software Ready for Evolving AI Models** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-28T20:44:38.834805Z` [review] **Anthropic engineer confirms putting a trojan in Claude Desktop** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-28T20:44:38.726272Z` [review] **lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-27T22:38:36.575441Z` [review] **Frontier AI arrives in laptop-sized open models approximately 11 months later** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-27T22:38:36.375220Z` [review] **yushui2022/Moltskin-Browser — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-25T19:41:22.792848Z` [review] **Claude Code v2.1.357** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.357'
@@ -28,6 +31,3 @@ No pending review items.
 - `2026-12-23T17:11:14.537686Z` [review] **LangChain v1.8.3** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.8.3'
 - `2026-12-22T20:18:15.024306Z` [review] **Anthropic’s guardrails against open science will rapidly increase AI risk** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-22T20:18:14.895385Z` [review] **An update on OpenAI’s approach to safety cases** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-22T20:18:14.618288Z` [review] **LangChain v1.9.3** — Version-only release without concrete capability: 'LangChain v1.9.3'
-- `2026-12-22T17:30:23.548654Z` [review] **nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-22T17:30:23.468842Z` [review] **Upload your agent logs to accelerate open-source LLM research** — Post is empty; Post lacks a clear claim or insight
