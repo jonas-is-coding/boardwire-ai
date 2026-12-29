@@ -6,6 +6,7 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-29T21:08:18.880329Z` [review] **LangChain v1.9.6** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.6'
 - `2026-12-29T17:53:26.277526Z` [review] **OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-29T17:53:26.079988Z` [review] **Anthropic removes Claude feature that silently scanned your devices** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-29T17:53:25.881388Z` [review] **LangChain v1.9.8** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.8'
@@ -30,4 +31,3 @@ No pending review items.
 - `2026-12-24T17:11:23.545401Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T17:11:23.400711Z` [review] **Claude Code v2.1.358** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.358'
 - `2026-12-23T19:52:34.170326Z` [review] **Bringing real-time security oversight to AI agents** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-23T19:52:34.033270Z` [review] **Cloudflare's Responsible AI page stops saying they don't train LLMs on your data** — Post is empty; Post lacks a clear claim or insight

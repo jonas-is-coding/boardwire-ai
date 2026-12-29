@@ -20821,8 +20821,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-28T23:43:19.761431Z",
-    "defer_count": 2,
+    "deferred_at": "2026-12-29T21:08:18.511180Z",
+    "defer_count": 3,
     "original_score": 85,
     "original_reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license."
   },
@@ -20995,5 +20995,142 @@
     "breaking": false,
     "claire_note": "Aus *GitHub Trending* ist ein starker Kandidat reingekommen: *shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.*.\nRelevanz fuer Builder: Open source Rust/Bevy engine for AI-generated React/TS media rendering. Passes Ships Test.\n_Score: 82_",
     "chloe_note": "Das Ding geht durch. Ein lokales Rust/Bevy-Setup fuer KI-generiertes Media-Rendering ueber React und TypeScript liefert Entwicklern echten Code zum Clonen und Deployen statt nur vager Ankündigungen."
+  },
+  {
+    "id": "9754923edc31",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-29T21:07:53.399436Z",
+    "score": 90,
+    "reason": "Passed Ships Test: open-source model weights available with extreme performance metrics.",
+    "proposed_post": "Marlin-4B is out at 2.6 GB, hitting 115 tokens/sec while beating Mistral 24B and Gemma 12B. Drop this into local inference pipelines for faster, cheaper edge deployment.",
+    "source_angle": "High throughput local model weights",
+    "source_item": {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "HackerNews",
+      "link": "https://github.com/simeronAI/marlin",
+      "source_tier": 3,
+      "engagement_score": 400.5,
+      "local_newsworthiness_score": 40,
+      "summary": "353 points, 95 comments on Hacker News — submitted by CostasSarantino — original: https://github.com/simeronAI/marlin\n[Cluster context: 1 sources, engagement 400, common terms: gemma, points, original, mistral, comments.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 400,
+        "common_terms": [
+          "gemma",
+          "points",
+          "original",
+          "mistral",
+          "comments",
+          "24b",
+          "115t/s",
+          "submitted"
+        ],
+        "cluster_summary": "1 sources, engagement 400. Common terms: gemma, points, original, mistral. Lead: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "alternative_titles": [],
+        "cluster_score": 10
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-29T21:08:18.604639Z",
+    "defer_count": 1,
+    "original_score": 90,
+    "original_reason": "Passed Ships Test: open-source model weights available with extreme performance metrics."
+  },
+  {
+    "id": "64b6ebcead7c",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-29T21:08:03.878605Z",
+    "score": 85,
+    "reason": "Open source check tool with high HN engagement (1312 score) for verifying Claude Desktop's hidden device check.",
+    "proposed_post": "A new open-source script checks if Claude Desktop ran a hidden device check on your machine. Audit your local environment to see if background telemetry or diagnostic hooks executed without explicit prompt context.",
+    "source_angle": "Security & privacy audit tool for local AI desktop apps",
+    "source_item": {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "source": "HackerNews",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source_tier": 3,
+      "engagement_score": 1312.5,
+      "local_newsworthiness_score": 50,
+      "summary": "1122 points, 381 comments on Hacker News — submitted by prototo3 — original: https://github.com/LayoutXML/Umber-Finch-check\n[Cluster context: 1 sources, engagement 1312, common terms: computer, points, original, ran, hidden.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 1312,
+        "common_terms": [
+          "computer",
+          "points",
+          "original",
+          "ran",
+          "hidden",
+          "1122",
+          "check",
+          "prototo3"
+        ],
+        "cluster_summary": "1 sources, engagement 1312. Common terms: computer, points, original, ran. Lead: Check if Claude Desktop's hidden device check ran on your computer",
+        "alternative_titles": [],
+        "cluster_score": 20
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-29T21:08:18.702789Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Open source check tool with high HN engagement (1312 score) for verifying Claude Desktop's hidden device check."
+  },
+  {
+    "id": "84cd2cc091c6",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-29T21:08:09.451169Z",
+    "score": 85,
+    "reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models.",
+    "proposed_post": "Ollama added local support for Ai2's MolmoWeb2 open browser agent family (2B to 27B sizes). Run `ollama pull molmoweb2:9b` to test vision-based web task automation locally.",
+    "source_angle": "Ollama release adding browser agent support",
+    "source_item": {
+      "title": "Ollama v0.40.24",
+      "source": "Ollama Releases",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 60,
+      "summary": "<h2>MolmoWeb2</h2>\n<p>Ai2's <a href=\"https://ollama.com/library/molmoweb2\" rel=\"nofollow\">molmoweb2</a> is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\"><pre class=\"notranslate\"><code>ollama pull molmoweb2:9b\n</code></pre></div>\n<p>Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.</p>\n<h2>What's Changed</h2>\n<ul>\n<li>Clef 2 now runs on Windows and Linux by <a href=\"https://github.com/dhiltgen\">@dhiltgen</a> in <a href=\"https://github.com/ollama/ollama/pull/20602\">#20602</a></li>\n<li><code>ollama launch pi</code> now sets up Pi through the Ollama plugin by <a href=\"https://github.com/hoyyeva\">@hoyyeva</a> in <a href=\"https://github.com/ollama/ollama/pull/19798\">#19798</a></li>\n<li>More reliable tool calling through the OpenAI-compatible API by <a href=\"https://github.com/Sampsonyu\">@Sampsonyu</a> in <a href=\"https://github.com/ollama/ollama/pull/20564\">#20564</a> and <a href=\"https://github.com/milennalim\">@milennalim</a> in <a href=\"https://github.com/ollama/ollama/pull/20587\">#20587</a></li>\n<li>Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by <a href=\"https://github.com/jaingaurav\">@jaingaurav</a> in <a href=\"https://github.com/ollama/ollama/pull/20597\">#20597</a></li>\n<li>Fixed a crash when loading Qwen4 with a draft model on Apple silicon by <a href=\"https://github.com/jaingaurav\">@jaingaurav</a> in <a href=\"https://github.com/ollama/ollama/pull/20592\">#20592</a></li>\n<li>Better memory tracking on macOS by <a href=\"https://github.com/Lanqiao-Luca\">@Lanqiao-Luca</a> in <a href=\"https://github.com/ollama/ollama/pull/19897\">#19897</a></li>\n<li>Updated dependencies by <a href=\"https://github.com/pdevine\">@pdevine</a> in <a href=\"https://github.com/ollama/ollama/pull/20635\">#20635</a></li>\n</ul>\n<h2>New Contributors</h2>\n<ul>\n<li><a class=\"user-mention notranslate\" href=\"https://github.com/Sampsonyu\">@Sampsonyu</a> made their first contribution in <a class=\"issue-link js-issue-link\" href=\"https://github.com/ollama/ollama/pull/20564\">#20564</a></li>\n<li><a class=\"user-mention notranslate\" href=\"https://github.com/Lanqiao-Luca\">@Lanqiao-Luca</a> made their first contribution in <a class=\"issue-link js-issue-link\" href=\"https://github.com/ollama/ollama/pull/19897\">#19897</a></li>\n<li><a class=\"user-mention notranslate\" href=\"https://github.com/jayd609\">@jayd609</a> made their first contribution in <a class=\"issue-link js-issue-link\" href=\"https://github.com/ollama/ollama/pull/20606\">#20606</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0\"><tt>v0.40.23...v0.40.24-rc0</tt></a></p>\n[Cluster context: 1 sources, engagement 0, common terms: ollama, href, js-issue-link, issue-link, class.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Ollama Releases"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "ollama",
+          "href",
+          "js-issue-link",
+          "issue-link",
+          "class",
+          "/ul",
+          "overflow-auto",
+          "/h2"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: ollama, href, js-issue-link, issue-link. Lead: Ollama v0.40.24",
+        "alternative_titles": [
+          "Ollama v0.40.24-rc2",
+          "Ollama v0.40.24-rc1",
+          "Ollama v0.40.24-rc0",
+          "Ollama v0.40.23"
+        ],
+        "cluster_score": 35
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-29T21:08:18.796734Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models."
   }
 ]

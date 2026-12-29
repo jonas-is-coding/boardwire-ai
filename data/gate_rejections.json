@@ -1,14 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-02T22:41:31.722662Z",
-    "stage": "review",
-    "title": "LangChain v1.7.9",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.9",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.7.9'"
-    ]
-  },
-  {
     "rejected_at": "2026-11-02T22:41:31.911008Z",
     "stage": "review",
     "title": "Astra can read and write weights to improve Qwen",
@@ -2002,6 +1993,17 @@
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-29T21:08:18.880329Z",
+    "stage": "review",
+    "title": "LangChain v1.9.6",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.9.6'"
     ]
   }
 ]
