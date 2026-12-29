@@ -1,35 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-02T20:16:29.091508Z",
-    "stage": "review",
-    "title": "The AI cost of JavaScript frameworks",
-    "link": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-02T20:16:29.267743Z",
-    "stage": "review",
-    "title": "Fair use benefits everyone",
-    "link": "https://openai.com/index/fair-use-benefits-everyone",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-02T20:16:29.444569Z",
-    "stage": "review",
-    "title": "max-sixty/worktrunk — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-    "link": "https://github.com/max-sixty/worktrunk",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-11-02T22:41:31.722662Z",
     "stage": "review",
     "title": "LangChain v1.7.9",
@@ -2001,6 +1971,37 @@
       "Post is empty",
       "Post lacks a clear claim or insight",
       "Version-only release without concrete capability: 'LangChain v1.9.7'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-29T17:53:25.881388Z",
+    "stage": "review",
+    "title": "LangChain v1.9.8",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight",
+      "Version-only release without concrete capability: 'LangChain v1.9.8'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-29T17:53:26.079988Z",
+    "stage": "review",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-29T17:53:26.277526Z",
+    "stage": "review",
+    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
     ]
   }
 ]

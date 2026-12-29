@@ -20870,12 +20870,12 @@
   },
   {
     "id": "ff912c19e43f",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-28T20:44:23.961491Z",
+    "status": "approved",
+    "created_at": "2026-12-29T17:53:24.609120Z",
     "score": 85,
-    "reason": "High GitHub engagement (873 stars); ships open-source WeChat client with CLI and AI agent APIs.",
-    "proposed_post": "agent-wechat launched on GitHub with 873 stars, providing a desktop, CLI, and API-accessible WeChat client designed for AI agents. Deploy this to integrate WeChat workflows directly into your agentic pipelines without brittle scraping.",
-    "source_angle": "Open source WeChat client with AI agent API",
+    "reason": "Passed Ships Test: open-source WeChat client with API and CLI support for AI agents.",
+    "proposed_post": "agent-wechat shipped an open-source WeChat desktop client with CLI and AI agent APIs. You can now wire AI agents directly into WeChat workflows without reverse-engineering auth flows.",
+    "source_angle": "Open source WeChat client with AI agent APIs",
     "source_item": {
       "title": "thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "source": "GitHub Trending",
@@ -20907,10 +20907,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-28T23:43:19.904508Z",
-    "defer_count": 2,
-    "original_score": 85,
-    "original_reason": "High GitHub engagement (873 stars); ships open-source WeChat client with CLI and AI agent APIs."
+    "breaking": false,
+    "reactivated_at": "2026-12-29T17:53:24.609120Z"
   },
   {
     "id": "5eb9961a9903",
@@ -20954,5 +20952,48 @@
     "breaking": false,
     "claire_note": "@Chloe Ti angolo hat gerade FastAPI-Support für MCP gedroppt, powered by FastMCP. Damit kannst du bestehende FastAPI-Endpunkte mit minimalem Boilerplate in LLM-Tools verwandeln. Wenn du heute einen Agenten bauen willst, der direkt auf deine API-Routen zugreifen kann, ohne extra Middleware zu schreiben, solltest du dir das ansehen.",
     "chloe_note": "Das hat den Ships Test bestanden. Tiangolo liefert hier sauberen Code mit minimalem Boilerplate, mit dem Entwickler bestehende Endpunkte direkt in LLM-Tools verwandeln können. Geht heute so raus in den Feed."
+  },
+  {
+    "id": "6dcf5a8158f4",
+    "status": "approved",
+    "created_at": "2026-12-29T17:53:08.406015Z",
+    "score": 82,
+    "reason": "Open source Rust/Bevy engine for AI-generated React/TS media rendering. Passes Ships Test.",
+    "proposed_post": "shinyobjectz released RAEA: an open-source Rust and Bevy engine rendering AI-generated video, 3D, and games from React and TypeScript on local GPUs. Clone the repo to test local programmatic generation pipelines without cloud API lock-in.",
+    "source_angle": "Open source tool launch",
+    "source_item": {
+      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/shinyobjectz/raea",
+      "source_tier": 2,
+      "engagement_score": 222.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +222 stars. Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\n[Cluster context: 1 sources, engagement 222, common terms: what, rendered, anything, videos, tell.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 222,
+        "common_terms": [
+          "what",
+          "rendered",
+          "anything",
+          "videos",
+          "tell",
+          "+222",
+          "gpu.",
+          "bevy"
+        ],
+        "cluster_summary": "1 sources, engagement 222. Common terms: what, rendered, anything, videos. Lead: shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "breaking": false,
+    "claire_note": "Aus *GitHub Trending* ist ein starker Kandidat reingekommen: *shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.*.\nRelevanz fuer Builder: Open source Rust/Bevy engine for AI-generated React/TS media rendering. Passes Ships Test.\n_Score: 82_",
+    "chloe_note": "Das Ding geht durch. Ein lokales Rust/Bevy-Setup fuer KI-generiertes Media-Rendering ueber React und TypeScript liefert Entwicklern echten Code zum Clonen und Deployen statt nur vager Ankündigungen."
   }
 ]
