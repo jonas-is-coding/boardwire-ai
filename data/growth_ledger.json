@@ -2510,6 +2510,30 @@
         "follows @ai2.bsky.social"
       ],
       "followed_at": "2026-12-28T18:11:39.194726Z"
+    },
+    "did:plc:qomkdnxrqw3gkbytdxea5z65": {
+      "handle": "druce.ai",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5szhazhxt2z",
+      "channel": "seed_followers",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @rasbt.bsky.social"
+      ],
+      "followed_at": "2026-12-29T15:57:54.718903Z"
+    },
+    "did:plc:b4yiv6eqbix2blhrt5tdrw46": {
+      "handle": "calebsponheim.com",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5szil3ps52o",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@dorialexander.bsky.social follows"
+      ],
+      "followed_at": "2026-12-29T15:58:38.827808Z"
     }
   },
   "runs": [
@@ -3473,6 +3497,22 @@
       ],
       "started_at": "2026-12-28T18:10:45.620541Z",
       "finished_at": "2026-12-28T18:11:39.197118Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 2,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "druce.ai",
+        "calebsponheim.com"
+      ],
+      "started_at": "2026-12-29T15:57:54.408541Z",
+      "finished_at": "2026-12-29T15:58:38.831416Z"
     }
   ],
   "pinned_thread": {
