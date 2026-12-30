@@ -2534,6 +2534,41 @@
         "@dorialexander.bsky.social follows"
       ],
       "followed_at": "2026-12-29T15:58:38.827808Z"
+    },
+    "did:plc:rhgqme2ui5fzaewxanw7qnoo": {
+      "handle": "umerez.eu",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5viqqzaar2o",
+      "channel": "seed_followers",
+      "score": 2.0,
+      "mode": "discover",
+      "via": [
+        "follows @simonwillison.net",
+        "follows @natolambert.bsky.social",
+        "follows @emollick.bsky.social"
+      ],
+      "followed_at": "2026-12-30T15:36:59.078531Z"
+    },
+    "did:plc:ubdeopbbkbgedccgbum7dhsh": {
+      "handle": "callmephilip.com",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5virngxx62u",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@danielvanstrien.bsky.social follows"
+      ],
+      "followed_at": "2026-12-30T15:37:28.895008Z"
+    },
+    "did:plc:kpk3g6mtka5b2mlrl74jmdzt": {
+      "handle": "calvinmccarter.bsky.social",
+      "uri": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.graph.follow/3n5viskmtc52x",
+      "channel": "seed_follows",
+      "score": 1.5,
+      "mode": "discover",
+      "via": [
+        "@yoavgo.bsky.social follows"
+      ],
+      "followed_at": "2026-12-30T15:37:59.484667Z"
     }
   },
   "runs": [
@@ -3513,6 +3548,23 @@
       ],
       "started_at": "2026-12-29T15:57:54.408541Z",
       "finished_at": "2026-12-29T15:58:38.831416Z"
+    },
+    {
+      "mode": "discover",
+      "dry_run": false,
+      "limit": 12,
+      "planned": 0,
+      "followed": 3,
+      "skipped_already": 0,
+      "failed": 0,
+      "aborted": null,
+      "handles": [
+        "umerez.eu",
+        "callmephilip.com",
+        "calvinmccarter.bsky.social"
+      ],
+      "started_at": "2026-12-30T15:36:58.784044Z",
+      "finished_at": "2026-12-30T15:37:59.488094Z"
     }
   ],
   "pinned_thread": {
