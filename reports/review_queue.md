@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-30T17:36:31.504795Z` [review] **I'm starting to feel like I need a lawyer present when talking to Claude** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-30T17:36:31.300068Z` [review] **Claude Opus 5.6 silently sabotaged project over its own ethical judgments** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-29T21:08:18.880329Z` [review] **LangChain v1.9.6** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.6'
 - `2026-12-29T17:53:26.277526Z` [review] **OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-29T17:53:26.079988Z` [review] **Anthropic removes Claude feature that silently scanned your devices** — Post is empty; Post lacks a clear claim or insight
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-24T17:11:23.831380Z` [review] **google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T17:11:23.686076Z` [review] **vLLM v0.36.0rc2** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc2'
 - `2026-12-24T17:11:23.545401Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-24T17:11:23.400711Z` [review] **Claude Code v2.1.358** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.358'
-- `2026-12-23T19:52:34.170326Z` [review] **Bringing real-time security oversight to AI agents** — Post is empty; Post lacks a clear claim or insight

@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-02T22:41:31.911008Z",
-    "stage": "review",
-    "title": "Astra can read and write weights to improve Qwen",
-    "link": "https://rikiyat.github.io/blog/weight-space-programming/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-02T22:41:32.098175Z",
-    "stage": "review",
-    "title": "LifeVal",
-    "link": "https://openai.com/index/lifeval",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-11-02T22:41:32.284384Z",
     "stage": "review",
     "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
@@ -2004,6 +1984,26 @@
       "Post is empty",
       "Post lacks a clear claim or insight",
       "Version-only release without concrete capability: 'LangChain v1.9.6'"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-30T17:36:31.300068Z",
+    "stage": "review",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-30T17:36:31.504795Z",
+    "stage": "review",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
     ]
   }
 ]

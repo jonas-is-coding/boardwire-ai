@@ -20786,12 +20786,12 @@
   },
   {
     "id": "b26b3295f3ac",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-27T22:38:27.291757Z",
+    "status": "approved",
+    "created_at": "2026-12-30T17:36:30.643828Z",
     "score": 85,
-    "reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license.",
-    "proposed_post": "sergebulaev released 12 open-source Claude Code skills for LinkedIn post generation and feed analysis. Drop these into your terminal to automate content pipelines without touching the web UI.",
-    "source_angle": "GitHub Trending open-source Claude Code skills",
+    "reason": "Open-source Claude Code skills released with MIT license. High GitHub engagement.",
+    "proposed_post": "sergebulaev released 12 open-source Claude Code and Codex skills for LinkedIn automation under an MIT license. Drop these into your local environment to automate feed analysis and drafting directly via Claude CLI.",
+    "source_angle": "Open-source Claude Code skills",
     "source_item": {
       "title": "sergebulaev/linkedin-skills — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publ",
       "source": "GitHub Trending",
@@ -20823,10 +20823,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-29T21:08:18.511180Z",
-    "defer_count": 3,
-    "original_score": 85,
-    "original_reason": "Passed Ships Test: 12 open-source Claude Code skills for LinkedIn automation released with MIT license."
+    "breaking": false,
+    "reactivated_at": "2026-12-30T17:36:30.643828Z"
   },
   {
     "id": "a72375be3325",
@@ -21000,12 +20998,12 @@
   },
   {
     "id": "9754923edc31",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-29T21:07:53.399436Z",
-    "score": 90,
-    "reason": "Passed Ships Test: open-source model weights available with extreme performance metrics.",
-    "proposed_post": "Marlin-4B is out at 2.6 GB, hitting 115 tokens/sec while beating Mistral 24B and Gemma 12B. Drop this into local inference pipelines for faster, cheaper edge deployment.",
-    "source_angle": "High throughput local model weights",
+    "status": "approved",
+    "created_at": "2026-12-30T17:36:30.418238Z",
+    "score": 95,
+    "reason": "Passed Ships Test: open-weights 4B model available with 115T/s throughput beating larger models.",
+    "proposed_post": "Marlin-4B is out at 2.6GB, delivering 115T/s and outperforming Mistral 24B and Gemma 12B. Drop this into local pipelines where memory and throughput are constrained.",
+    "source_angle": "Open-weights model release and performance benchmark",
     "source_item": {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "source": "HackerNews",
@@ -21037,10 +21035,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-29T21:08:18.604639Z",
-    "defer_count": 1,
-    "original_score": 90,
-    "original_reason": "Passed Ships Test: open-source model weights available with extreme performance metrics."
+    "breaking": true,
+    "reactivated_at": "2026-12-30T17:36:30.418238Z"
   },
   {
     "id": "64b6ebcead7c",
@@ -21081,8 +21077,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-29T21:08:18.702789Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-30T17:36:30.869912Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Open source check tool with high HN engagement (1312 score) for verifying Claude Desktop's hidden device check."
   },
@@ -21130,8 +21126,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-29T21:08:18.796734Z",
-    "defer_count": 1,
+    "deferred_at": "2026-12-30T17:36:31.096756Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models."
   }
