@@ -1,25 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-02T22:41:32.284384Z",
-    "stage": "review",
-    "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-    "link": "https://momentic.ai/",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-03T17:44:28.142979Z",
-    "stage": "review",
-    "title": "Claude Code v2.1.317",
-    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
     "rejected_at": "2026-11-03T17:44:28.318967Z",
     "stage": "review",
     "title": "Ollama v0.40.14",
@@ -2001,6 +1981,26 @@
     "stage": "review",
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-30T20:38:56.896827Z",
+    "stage": "review",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-30T20:38:57.019229Z",
+    "stage": "review",
+    "title": "LangChain v1.8.11",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"

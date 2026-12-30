@@ -21040,12 +21040,12 @@
   },
   {
     "id": "64b6ebcead7c",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-29T21:08:03.878605Z",
+    "status": "approved",
+    "created_at": "2026-12-30T20:38:56.499991Z",
     "score": 85,
-    "reason": "Open source check tool with high HN engagement (1312 score) for verifying Claude Desktop's hidden device check.",
-    "proposed_post": "A new open-source script checks if Claude Desktop ran a hidden device check on your machine. Audit your local environment to see if background telemetry or diagnostic hooks executed without explicit prompt context.",
-    "source_angle": "Security & privacy audit tool for local AI desktop apps",
+    "reason": "Open source audit tool released with massive HN engagement (1312 score) for inspecting Claude Desktop telemetry.",
+    "proposed_post": "LayoutXML released Umber-Finch-check on GitHub to audit whether Claude Desktop's hidden device check ran locally. Run this script to inspect local system artifacts left by the desktop client.",
+    "source_angle": "Security audit tool for Claude Desktop",
     "source_item": {
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "source": "HackerNews",
@@ -21077,10 +21077,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-30T17:36:30.869912Z",
-    "defer_count": 2,
-    "original_score": 85,
-    "original_reason": "Open source check tool with high HN engagement (1312 score) for verifying Claude Desktop's hidden device check."
+    "breaking": false,
+    "reactivated_at": "2026-12-30T20:38:56.499991Z"
   },
   {
     "id": "84cd2cc091c6",
@@ -21126,9 +21124,53 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-30T17:36:31.096756Z",
-    "defer_count": 2,
+    "deferred_at": "2026-12-30T20:38:56.635408Z",
+    "defer_count": 3,
     "original_score": 85,
     "original_reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models."
+  },
+  {
+    "id": "fb62db57c6d3",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-30T20:38:49.827814Z",
+    "score": 85,
+    "reason": "Open-source honeypot tool for trapping AI attack agents with high community engagement.",
+    "proposed_post": "Trapman launched on GitHub as an open-source honeypot maze designed to intercept and confuse AI attack agents. Deploy it to test agent robustness against deceptive environments and map out automated threat vectors in your pipeline.",
+    "source_angle": "Security tool for AI agent pipelines",
+    "source_item": {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "source": "HackerNews",
+      "link": "https://github.com/colombo-77/trapman",
+      "source_tier": 3,
+      "engagement_score": 204.5,
+      "local_newsworthiness_score": 40,
+      "summary": "181 points, 47 comments on Hacker News — submitted by champike — original: https://github.com/colombo-77/trapman\n[Cluster context: 1 sources, engagement 204, common terms: comments, trapman, points, submitted, like.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "HackerNews"
+        ],
+        "total_engagement_score": 204,
+        "common_terms": [
+          "comments",
+          "trapman",
+          "points",
+          "submitted",
+          "like",
+          "181",
+          "endless",
+          "maze"
+        ],
+        "cluster_summary": "1 sources, engagement 204. Common terms: comments, trapman, points, submitted. Lead: Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "alternative_titles": [],
+        "cluster_score": 10
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-30T20:38:56.775773Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Open-source honeypot tool for trapping AI attack agents with high community engagement."
   }
 ]

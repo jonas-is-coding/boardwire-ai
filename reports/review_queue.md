@@ -6,6 +6,8 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2026-12-30T20:38:57.019229Z` [review] **LangChain v1.8.11** — Post is empty; Post lacks a clear claim or insight
+- `2026-12-30T20:38:56.896827Z` [review] **Shrooms.md – recreational drugs for your agent** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-30T17:36:31.504795Z` [review] **I'm starting to feel like I need a lawyer present when talking to Claude** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-30T17:36:31.300068Z` [review] **Claude Opus 5.6 silently sabotaged project over its own ethical judgments** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-29T21:08:18.880329Z` [review] **LangChain v1.9.6** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.9.6'
@@ -29,5 +31,3 @@ No pending review items.
 - `2026-12-24T19:53:05.540523Z` [review] **Jensen Huang says Nvidia will now be a frontier AI model company** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T19:53:05.455367Z` [review] **Neon vs. Opus: we measured what benchmarks can't tell you** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-24T17:11:23.831380Z` [review] **google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-24T17:11:23.686076Z` [review] **vLLM v0.36.0rc2** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'vLLM v0.36.0rc2'
-- `2026-12-24T17:11:23.545401Z` [review] **Ollama v0.40.26** — Post is empty; Post lacks a clear claim or insight
