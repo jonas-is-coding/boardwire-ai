@@ -20828,7 +20828,7 @@
   },
   {
     "id": "a72375be3325",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-28T20:44:33.147338Z",
     "score": 85,
     "reason": "Open-source Python framework with active GitHub traction for GPU-accelerated simulation.",
@@ -20866,7 +20866,8 @@
     "card_path": null,
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-28T20:44:33.147338Z"
+    "reactivated_at": "2026-12-28T20:44:33.147338Z",
+    "expired_at": "2026-12-30T22:54:05.125330Z"
   },
   {
     "id": "ff912c19e43f",
@@ -20912,7 +20913,7 @@
   },
   {
     "id": "5eb9961a9903",
-    "status": "approved",
+    "status": "expired_deferred",
     "created_at": "2026-12-28T20:44:21.791185Z",
     "score": 85,
     "reason": "FastAPI officially adds native MCP support via FastMCP. Direct utility for builders shipping tool servers.",
@@ -20951,7 +20952,8 @@
     "is_llm_mode": true,
     "breaking": false,
     "claire_note": "@Chloe Ti angolo hat gerade FastAPI-Support für MCP gedroppt, powered by FastMCP. Damit kannst du bestehende FastAPI-Endpunkte mit minimalem Boilerplate in LLM-Tools verwandeln. Wenn du heute einen Agenten bauen willst, der direkt auf deine API-Routen zugreifen kann, ohne extra Middleware zu schreiben, solltest du dir das ansehen.",
-    "chloe_note": "Das hat den Ships Test bestanden. Tiangolo liefert hier sauberen Code mit minimalem Boilerplate, mit dem Entwickler bestehende Endpunkte direkt in LLM-Tools verwandeln können. Geht heute so raus in den Feed."
+    "chloe_note": "Das hat den Ships Test bestanden. Tiangolo liefert hier sauberen Code mit minimalem Boilerplate, mit dem Entwickler bestehende Endpunkte direkt in LLM-Tools verwandeln können. Geht heute so raus in den Feed.",
+    "expired_at": "2026-12-30T22:54:05.125330Z"
   },
   {
     "id": "6dcf5a8158f4",
