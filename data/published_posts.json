@@ -3703,5 +3703,29 @@
     "published_weekday": "Thursday",
     "composer_version": "2",
     "card_variant": "editorial_release"
+  },
+  {
+    "id": "64b6ebcead7c",
+    "published_at": "2026-12-31T17:47:06.571746Z",
+    "platform": "bluesky",
+    "post": "Audit tools expose Claude Desktop hidden telemetry check.\n\nUmber-Finch-check scans local system for Claude Desktop telemetry artifacts, GitHub repo.\n\n#OpenSource #ClaudeCode #Anthropic",
+    "source_link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source_title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "score": 85,
+    "reason": "Open source audit tool released with massive HN engagement (1312 score) for inspecting Claude Desktop telemetry.",
+    "card_path": "generated/cards/64b6ebcead7c.png",
+    "article_path": "/home/runner/work/boardwire-ai/boardwire-ai/articles/2026-12-30-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-64b6ebcead7c.md",
+    "external_id": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.feed.post/3n5yaijhbmd2r",
+    "url": "at://did:plc:e4wr5lkpn63w5hy6iisnauqu/app.bsky.feed.post/3n5yaijhbmd2r",
+    "format_variant": "plain",
+    "hashtags_used": [
+      "#OpenSource",
+      "#ClaudeCode",
+      "#Anthropic"
+    ],
+    "published_hour_utc": 17,
+    "published_weekday": "Thursday",
+    "composer_version": "2",
+    "card_variant": "editorial_repo"
   }
 ]

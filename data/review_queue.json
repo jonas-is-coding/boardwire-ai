@@ -21042,11 +21042,11 @@
   },
   {
     "id": "64b6ebcead7c",
-    "status": "approved",
+    "status": "published_dry_run",
     "created_at": "2026-12-30T20:38:56.499991Z",
     "score": 85,
     "reason": "Open source audit tool released with massive HN engagement (1312 score) for inspecting Claude Desktop telemetry.",
-    "proposed_post": "LayoutXML released Umber-Finch-check on GitHub to audit whether Claude Desktop's hidden device check ran locally. Run this script to inspect local system artifacts left by the desktop client.",
+    "proposed_post": "Audit tools expose Claude Desktop hidden telemetry check.\n\nUmber-Finch-check scans local system for Claude Desktop telemetry artifacts, GitHub repo.\n\n#OpenSource #ClaudeCode #Anthropic",
     "source_angle": "Security audit tool for Claude Desktop",
     "source_item": {
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
@@ -21077,10 +21077,29 @@
         "cluster_score": 20
       }
     },
-    "card_path": null,
+    "card_path": "generated/cards/64b6ebcead7c.png",
     "is_llm_mode": true,
     "breaking": false,
-    "reactivated_at": "2026-12-30T20:38:56.499991Z"
+    "reactivated_at": "2026-12-30T20:38:56.499991Z",
+    "sarah_package": {
+      "title": "Audit tools expose Claude Desktop hidden telemetry check.",
+      "subtitle": "Umber-Finch-check scans local system for Claude Desktop telemetry artifacts, GitHub repo.",
+      "description": "LayoutXML's Umber-Finch-check audits Claude Desktop's hidden device check by examining leftover files on the host. Open source on GitHub.",
+      "hashtags": [
+        "#OpenSource",
+        "#ClaudeCode",
+        "#Anthropic"
+      ],
+      "question": "Has anyone validated Claude Desktop telemetry on their machines?",
+      "card_stat": "",
+      "card_claim": "Local script reveals hidden Claude telemetry",
+      "card_context": "open source · scans local artifacts · verifies hidden device check"
+    },
+    "composer_version": "2",
+    "card_layout": "repo",
+    "card_variant": "editorial_repo",
+    "article_path": "/home/runner/work/boardwire-ai/boardwire-ai/articles/2026-12-30-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer-64b6ebcead7c.md",
+    "published_at": "2026-12-31T17:47:06.571746Z"
   },
   {
     "id": "84cd2cc091c6",
