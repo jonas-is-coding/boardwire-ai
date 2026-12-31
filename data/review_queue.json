@@ -21233,5 +21233,48 @@
     "defer_count": 1,
     "original_score": 82,
     "original_reason": "Open source workflow orchestration engine for AI agents is available to deploy immediately."
+  },
+  {
+    "id": "c39ecae621b3",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-31T20:50:49.808562Z",
+    "score": 85,
+    "reason": "Ships open-source resource discovery tools for connecting agents to open data.",
+    "proposed_post": "Agentic Resource Discovery 1.0 and Banyan launched on Hugging Face. Use this open resource to connect autonomous agents directly to open data sources in production today.",
+    "source_angle": "Open data integration for agents",
+    "source_item": {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face Blog",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_tier": 2,
+      "engagement_score": 0.0,
+      "local_newsworthiness_score": 10,
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\n[Cluster context: 1 sources, engagement 0, common terms: agentic, discovery, connecting, 1.0, banyan.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "Hugging Face Blog"
+        ],
+        "total_engagement_score": 0,
+        "common_terms": [
+          "agentic",
+          "discovery",
+          "connecting",
+          "1.0",
+          "banyan",
+          "world",
+          "resource"
+        ],
+        "cluster_summary": "1 sources, engagement 0. Common terms: agentic, discovery, connecting, 1.0. Lead: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-31T20:50:57.186317Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Ships open-source resource discovery tools for connecting agents to open data."
   }
 ]
