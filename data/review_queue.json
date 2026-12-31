@@ -21103,12 +21103,12 @@
   },
   {
     "id": "84cd2cc091c6",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-29T21:08:09.451169Z",
-    "score": 85,
-    "reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models.",
-    "proposed_post": "Ollama added local support for Ai2's MolmoWeb2 open browser agent family (2B to 27B sizes). Run `ollama pull molmoweb2:9b` to test vision-based web task automation locally.",
-    "source_angle": "Ollama release adding browser agent support",
+    "status": "approved",
+    "created_at": "2026-12-31T17:49:45.104423Z",
+    "score": 90,
+    "reason": "Ollama v0.40.24 shipped with native support for Ai2 MolmoWeb2 local browser agent models.",
+    "proposed_post": "Ollama v0.40.24 dropped with native local support for Ai2 MolmoWeb2 browser agent models. Run complex visual web agents locally without external API dependencies.",
+    "source_angle": "Local model runtime update",
     "source_item": {
       "title": "Ollama v0.40.24",
       "source": "Ollama Releases",
@@ -21145,19 +21145,17 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-30T20:38:56.635408Z",
-    "defer_count": 3,
-    "original_score": 85,
-    "original_reason": "Ollama v0.40.24 released with local support for Ai2 MolmoWeb2 browser agent models."
+    "breaking": false,
+    "reactivated_at": "2026-12-31T17:49:45.104423Z"
   },
   {
     "id": "fb62db57c6d3",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-30T20:38:49.827814Z",
+    "status": "approved",
+    "created_at": "2026-12-31T17:49:45.241646Z",
     "score": 85,
-    "reason": "Open-source honeypot tool for trapping AI attack agents with high community engagement.",
-    "proposed_post": "Trapman launched on GitHub as an open-source honeypot maze designed to intercept and confuse AI attack agents. Deploy it to test agent robustness against deceptive environments and map out automated threat vectors in your pipeline.",
-    "source_angle": "Security tool for AI agent pipelines",
+    "reason": "Open-source honeypot tool for trapping AI agents. Public GitHub repo with high engagement.",
+    "proposed_post": "Trapman is a new open-source honeypot tool designed to trap AI attack agents in endless mazes. Deploy it to test agent resilience against automated extraction and prompt injection probes.",
+    "source_angle": "Open-source security tool release",
     "source_item": {
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "source": "HackerNews",
@@ -21189,9 +21187,51 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-30T20:38:56.775773Z",
+    "breaking": false,
+    "reactivated_at": "2026-12-31T17:49:45.241646Z"
+  },
+  {
+    "id": "f696769ff5b5",
+    "status": "deferred_due_to_cap",
+    "created_at": "2026-12-31T17:49:37.971168Z",
+    "score": 82,
+    "reason": "Open source workflow orchestration engine for AI agents is available to deploy immediately.",
+    "proposed_post": "Hatchet v0.x is available as an open-source orchestration engine designed for background tasks and durable AI agent workflows. Use it to handle retries and state management for multi-step agent pipelines without rolling custom infrastructure.",
+    "source_angle": "Open-source agent orchestration",
+    "source_item": {
+      "title": "hatchet-dev/hatchet — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "source": "GitHub Trending",
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "source_tier": 2,
+      "engagement_score": 22.0,
+      "local_newsworthiness_score": 0,
+      "summary": "Trending on GitHub today: +22 stars. 🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n[Cluster context: 1 sources, engagement 22, common terms: hatchet-dev/hatchet, +22, github, workflows, orchestration.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 22,
+        "common_terms": [
+          "hatchet-dev/hatchet",
+          "+22",
+          "github",
+          "workflows",
+          "orchestration",
+          "engine",
+          "tasks",
+          "background"
+        ],
+        "cluster_summary": "1 sources, engagement 22. Common terms: hatchet-dev/hatchet, +22, github, workflows. Lead: hatchet-dev/hatchet — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "alternative_titles": [],
+        "cluster_score": 15
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2026-12-31T17:49:45.380825Z",
     "defer_count": 1,
-    "original_score": 85,
-    "original_reason": "Open-source honeypot tool for trapping AI attack agents with high community engagement."
+    "original_score": 82,
+    "original_reason": "Open source workflow orchestration engine for AI agents is available to deploy immediately."
   }
 ]

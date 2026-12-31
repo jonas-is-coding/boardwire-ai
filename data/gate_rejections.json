@@ -1,34 +1,5 @@
 [
   {
-    "rejected_at": "2026-11-03T17:44:28.318967Z",
-    "stage": "review",
-    "title": "Ollama v0.40.14",
-    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.14",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-03T17:44:28.497989Z",
-    "stage": "review",
-    "title": "LangChain v1.4.8",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.8",
-    "reasons": [
-      "Post is empty",
-      "Post lacks a clear claim or insight"
-    ]
-  },
-  {
-    "rejected_at": "2026-11-03T20:29:27.271247Z",
-    "stage": "review",
-    "title": "LangChain v1.7.4",
-    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.4",
-    "reasons": [
-      "Version-only release without concrete capability: 'LangChain v1.7.4'"
-    ]
-  },
-  {
     "rejected_at": "2026-11-03T20:29:27.652869Z",
     "stage": "review",
     "title": "Octomind – open-source AI harness that saves your tokens, static rust",
@@ -2001,6 +1972,36 @@
     "stage": "review",
     "title": "LangChain v1.8.11",
     "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-31T17:49:45.503790Z",
+    "stage": "review",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-31T17:49:45.625401Z",
+    "stage": "review",
+    "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+    "link": "https://news.ycombinator.com/item?id=51130664",
+    "reasons": [
+      "Post is empty",
+      "Post lacks a clear claim or insight"
+    ]
+  },
+  {
+    "rejected_at": "2026-12-31T17:49:45.754439Z",
+    "stage": "review",
+    "title": "Servers v2.10.0",
+    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
     "reasons": [
       "Post is empty",
       "Post lacks a clear claim or insight"
