@@ -1,10 +1,10 @@
 # Boardwire Engagement Report
 
-Generated: `2026-12-30T11:26:14.326240Z`
+Generated: `2026-12-31T11:44:16.546268Z`
 
 ## Account
 
-- @boardwire.bsky.social: **46** followers (1d: +1, 7d: +0) · following 207 · posts 81 · snapshots 102 · as of `2026-12-30T11:26:03.951170Z`
+- @boardwire.bsky.social: **46** followers (1d: +0, 7d: +0) · following 210 · posts 81 · snapshots 103 · as of `2026-12-31T11:44:10.887743Z`
 
 ## Summary
 
@@ -1073,7 +1073,7 @@ Generated: `2026-12-30T11:26:14.326240Z`
    > Proxy reliability improves with Claude Code 2.1.266 fix. Claude Code 2.1.266 stops forced gateway sign‑in when CLAUDE_CODE_USE_GATEWAY lacks…
 
 196. **0 pts** — Anthropic Python SDK v2.25.0
-   likes 0 · reposts 0 · replies 0 · quotes 0 · age 138h · score 85
+   likes 0 · reposts 0 · replies 0 · quotes 0 · age 163h · score 85
    https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0
    > Anthropic adds stream resumption and timeout controls to Python SDK. Python SDK v2.25.0 enables beta resumption flag for uninterrupted tool……
 
