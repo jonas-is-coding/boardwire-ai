@@ -21196,12 +21196,12 @@
   },
   {
     "id": "f696769ff5b5",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-31T17:49:37.971168Z",
-    "score": 82,
-    "reason": "Open source workflow orchestration engine for AI agents is available to deploy immediately.",
-    "proposed_post": "Hatchet v0.x is available as an open-source orchestration engine designed for background tasks and durable AI agent workflows. Use it to handle retries and state management for multi-step agent pipelines without rolling custom infrastructure.",
-    "source_angle": "Open-source agent orchestration",
+    "status": "approved",
+    "created_at": "2027-01-01T18:06:12.656202Z",
+    "score": 85,
+    "reason": "Open-source durable workflow engine ships immediately for agent orchestration.",
+    "proposed_post": "Hatchet released its open-source workflow orchestration engine for background tasks and AI agents. Use it to manage stateful, durable agent loops and retries in production today.",
+    "source_angle": "Infrastructure tool release for agent orchestration",
     "source_item": {
       "title": "hatchet-dev/hatchet — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "source": "GitHub Trending",
@@ -21233,19 +21233,17 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-31T17:49:45.380825Z",
-    "defer_count": 1,
-    "original_score": 82,
-    "original_reason": "Open source workflow orchestration engine for AI agents is available to deploy immediately."
+    "breaking": false,
+    "reactivated_at": "2027-01-01T18:06:12.656202Z"
   },
   {
     "id": "c39ecae621b3",
-    "status": "deferred_due_to_cap",
-    "created_at": "2026-12-31T20:50:49.808562Z",
-    "score": 85,
-    "reason": "Ships open-source resource discovery tools for connecting agents to open data.",
-    "proposed_post": "Agentic Resource Discovery 1.0 and Banyan launched on Hugging Face. Use this open resource to connect autonomous agents directly to open data sources in production today.",
-    "source_angle": "Open data integration for agents",
+    "status": "approved",
+    "created_at": "2027-01-01T18:06:12.468092Z",
+    "score": 82,
+    "reason": "Ships open-source resource discovery tools for agentic data access.",
+    "proposed_post": "Hugging Face released Agentic Resource Discovery 1.0 and Banyan open-source tools. You can now integrate structured open data discovery directly into your agent pipelines.",
+    "source_angle": "Open-source agent data connectors",
     "source_item": {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "source": "Hugging Face Blog",
@@ -21276,9 +21274,95 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2026-12-31T20:50:57.186317Z",
+    "breaking": false,
+    "reactivated_at": "2027-01-01T18:06:12.468092Z"
+  },
+  {
+    "id": "0f1b931c1039",
+    "status": "deferred_due_to_cap",
+    "created_at": "2027-01-01T18:06:09.015985Z",
+    "score": 85,
+    "reason": "Open-source framework with reusable CI templates for evaluating AI agent skills and plugins.",
+    "proposed_post": "NVIDIA released SkillEvaluator: an open-source framework for testing AI agent skills with security scanning, quality gates, and CI templates. Drop this into your repo to test how new plugins impact agent behavior before shipping.",
+    "source_angle": "NVIDIA OSS agent evaluation framework with CI templates",
+    "source_item": {
+      "title": "NVIDIA/SkillEvaluator — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evalu",
+      "source": "GitHub Trending",
+      "link": "https://github.com/NVIDIA/SkillEvaluator",
+      "source_tier": 2,
+      "engagement_score": 153.0,
+      "local_newsworthiness_score": 55,
+      "summary": "Trending on GitHub today: +153 stars. Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.\n[Cluster context: 1 sources, engagement 153, common terms: +153, compatibility, any, evaluation, github.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 153,
+        "common_terms": [
+          "+153",
+          "compatibility",
+          "any",
+          "evaluation",
+          "github",
+          "checks",
+          "gates",
+          "scanning"
+        ],
+        "cluster_summary": "1 sources, engagement 153. Common terms: +153, compatibility, any, evaluation. Lead: NVIDIA/SkillEvaluator — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security sca",
+        "alternative_titles": [],
+        "cluster_score": 45
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2027-01-01T18:06:12.851106Z",
     "defer_count": 1,
     "original_score": 85,
-    "original_reason": "Ships open-source resource discovery tools for connecting agents to open data."
+    "original_reason": "Open-source framework with reusable CI templates for evaluating AI agent skills and plugins."
+  },
+  {
+    "id": "0be643887715",
+    "status": "deferred_due_to_cap",
+    "created_at": "2027-01-01T18:06:10.771408Z",
+    "score": 85,
+    "reason": "Passed Ships Test: native Go desktop app with built-in MCP and SSH/SFTP available on GitHub.",
+    "proposed_post": "t8y2 released Motty: a native Go desktop app combining SSH, SFTP, VNC, and an MCP assistant in one window without a webview. Drop this into your workflow to manage remote servers and local AI tools from a single interface.",
+    "source_angle": "Open-source developer tool launch",
+    "source_item": {
+      "title": "t8y2/motty — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "source": "GitHub Trending",
+      "link": "https://github.com/t8y2/motty",
+      "source_tier": 2,
+      "engagement_score": 160.0,
+      "local_newsworthiness_score": 55,
+      "summary": "Trending on GitHub today: +160 stars. SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\n[Cluster context: 1 sources, engagement 160, common terms: t8y2/motty, window, ssh, sftp, github.]",
+      "cluster_context": {
+        "source_count": 1,
+        "sources": [
+          "GitHub Trending"
+        ],
+        "total_engagement_score": 160,
+        "common_terms": [
+          "t8y2/motty",
+          "window",
+          "ssh",
+          "sftp",
+          "github",
+          "runs",
+          "docker.",
+          "trending"
+        ],
+        "cluster_summary": "1 sources, engagement 160. Common terms: t8y2/motty, window, ssh, sftp. Lead: t8y2/motty — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no",
+        "alternative_titles": [],
+        "cluster_score": 25
+      }
+    },
+    "card_path": null,
+    "is_llm_mode": true,
+    "deferred_at": "2027-01-01T18:06:13.041013Z",
+    "defer_count": 1,
+    "original_score": 85,
+    "original_reason": "Passed Ships Test: native Go desktop app with built-in MCP and SSH/SFTP available on GitHub."
   }
 ]

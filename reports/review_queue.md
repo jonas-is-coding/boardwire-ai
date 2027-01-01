@@ -6,6 +6,7 @@ No pending review items.
 
 ## Gate rejections (last 25)
 
+- `2027-01-01T18:06:13.206758Z` [review] **DavidHDev/react-bits — The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-31T20:50:57.659000Z` [review] **California outlaws free AI tools that won't tag your pictures** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-31T20:50:57.539245Z` [review] **Request Your Claude Data** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-31T20:50:57.417073Z` [review] **Claude is refusing to do a ton of math now** — Post is empty; Post lacks a clear claim or insight
@@ -30,4 +31,3 @@ No pending review items.
 - `2026-12-27T22:38:36.375220Z` [review] **yushui2022/Moltskin-Browser — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).** — Post is empty; Post lacks a clear claim or insight
 - `2026-12-25T19:41:22.792848Z` [review] **Claude Code v2.1.357** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'Claude Code v2.1.357'
 - `2026-12-25T19:41:22.595964Z` [review] **Adding segmentation and text-free pointing to vLLM for Molmo 3** — Post is empty; Post lacks a clear claim or insight
-- `2026-12-25T19:41:22.392839Z` [review] **LangChain v1.7.1** — Post is empty; Post lacks a clear claim or insight; Version-only release without concrete capability: 'LangChain v1.7.1'
