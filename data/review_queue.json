@@ -21316,8 +21316,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2027-01-01T18:06:12.851106Z",
-    "defer_count": 1,
+    "deferred_at": "2027-01-01T21:14:35.482412Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Open-source framework with reusable CI templates for evaluating AI agent skills and plugins."
   },
@@ -21360,8 +21360,8 @@
     },
     "card_path": null,
     "is_llm_mode": true,
-    "deferred_at": "2027-01-01T18:06:13.041013Z",
-    "defer_count": 1,
+    "deferred_at": "2027-01-01T21:14:35.630534Z",
+    "defer_count": 2,
     "original_score": 85,
     "original_reason": "Passed Ships Test: native Go desktop app with built-in MCP and SSH/SFTP available on GitHub."
   }
