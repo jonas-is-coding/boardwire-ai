@@ -1,10 +1,10 @@
 # Boardwire Engagement Report
 
-Generated: `2027-01-01T11:58:08.963981Z`
+Generated: `2027-01-02T10:58:27.854834Z`
 
 ## Account
 
-- @boardwire.bsky.social: **47** followers (1d: +1, 7d: +2) · following 212 · posts 82 · snapshots 104 · as of `2027-01-01T11:58:02.661997Z`
+- @boardwire.bsky.social: **46** followers (1d: +0, 7d: +1) · following 213 · posts 82 · snapshots 105 · as of `2027-01-02T10:58:21.478672Z`
 
 ## Summary
 
@@ -62,7 +62,7 @@ Generated: `2027-01-01T11:58:08.963981Z`
 ## Engagement by card variant
 
 - editorial_release: avg **0.6** (n=26)
-- editorial_repo: avg **1.1** (n=17)
+- editorial_repo: avg **1.2** (n=17)
 - editorial_security: insufficient data (n<5, have 3)
 - editorial_stat: avg **0.7** (n=10)
 
@@ -78,7 +78,7 @@ Generated: `2027-01-01T11:58:08.963981Z`
 - #AIAgents #DevTools #OpenSource: insufficient data (n<5, have 1)
 - #AIAgents #InfoSec #LLM: insufficient data (n<5, have 1)
 - #Anthropic #ClaudeCode #LLM: avg **0.4** (n=12)
-- #Anthropic #ClaudeCode #OpenSource: avg **0.6** (n=13)
+- #Anthropic #ClaudeCode #OpenSource: avg **0.7** (n=13)
 - #DevTools #LLM: insufficient data (n<5, have 1)
 - #HuggingFace #OpenSource #OpenWeights: insufficient data (n<5, have 3)
 - #InfoSec #LLM: insufficient data (n<5, have 1)
@@ -132,55 +132,55 @@ Generated: `2027-01-01T11:58:08.963981Z`
    https://github.com/anthropics/claude-code/releases/tag/v2.1.232
    > Claude Code turns subagents into core primitives. v2.1.232 enables forked subagents with full prompt cache and background execution by defau…
 
-8. **3 pts** — harry0703/MoneyPrinterTurbo — 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.
+8. **4 pts** — Check if Claude Desktop's hidden device check ran on your computer
+   likes 4 · reposts 0 · replies 0 · quotes 0 · age 41h · score 85
+   https://github.com/LayoutXML/Umber-Finch-check
+   > Audit tools expose Claude Desktop hidden telemetry check. Umber-Finch-check scans local system for Claude Desktop telemetry artifacts, GitHu…
+
+9. **3 pts** — harry0703/MoneyPrinterTurbo — 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.
    likes 1 · reposts 0 · replies 0 · quotes 1 · age 347h · score 105
    https://github.com/harry0703/MoneyPrinterTurbo
    > MoneyPrinterTurbo turns text-to-video into a local primitive. harry0703/MoneyPrinterTurbo generates high-definition short videos in one clic…
 
-9. **3 pts** — Claude Code v2.1.175
+10. **3 pts** — Claude Code v2.1.175
    likes 2 · reposts 0 · replies 1 · quotes 0 · age 354h · score 90
    https://github.com/anthropics/claude-code/releases/tag/v2.1.175
    > Claude Code adds governance primitive for model allowlists. Claude Code v2.1.175 enforces `enforceAvailableModels` to lock model usage in CI…
 
-10. **3 pts** — jamiepine/voicebox — The open-source AI voice studio. Clone, dictate, create.
+11. **3 pts** — jamiepine/voicebox — The open-source AI voice studio. Clone, dictate, create.
    likes 2 · reposts 0 · replies 1 · quotes 0 · age 352h · score 90
    https://github.com/jamiepine/voicebox
    > Voice AI gets open-source studio infrastructure. jamiepine/voicebox offers voice cloning, dictation, and audio creation with +140 stars. Bui…
 
-11. **3 pts** — ZhuLinsen/daily_stock_analysis — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, aut
+12. **3 pts** — ZhuLinsen/daily_stock_analysis — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, aut
    likes 1 · reposts 0 · replies 0 · quotes 1 · age 355h · score 90
    https://github.com/ZhuLinsen/daily_stock_analysis
    > Stock analysis gets LLM infrastructure. ZhuLinsen/daily_stock_analysis adds real-time news and decision dashboard with +519 stars. Open-sour…
 
-12. **3 pts** — TencentCloud/TencentDB-Agent-Memory — TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline, with zero external API dependencies.
+13. **3 pts** — TencentCloud/TencentDB-Agent-Memory — TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline, with zero external API dependencies.
    likes 1 · reposts 1 · replies 0 · quotes 0 · age 156h · score 90
    https://github.com/TencentCloud/TencentDB-Agent-Memory
    > Agent memory is now a local primitive with zero external APIs. TencentDB-Agent-Memory ships a 4-tier pipeline for persistent agent state, Ap…
 
-13. **3 pts** — Show HN: I RL-trained an agent that trains models with RL (for –$1.3k)
+14. **3 pts** — Show HN: I RL-trained an agent that trains models with RL (for –$1.3k)
    likes 2 · reposts 0 · replies 1 · quotes 0 · age 12h · score 85
    https://github.com/Danau5tin/ai-trains-ai
    > Meta-learning agents now train models with RL for $1.3k. ai-trains-ai RL agent ships open code with cost-aware policy, running on standard G…
 
-14. **3 pts** — Benchmarking Opus 5 on SlopCodeBench
+15. **3 pts** — Benchmarking Opus 5 on SlopCodeBench
    likes 1 · reposts 1 · replies 0 · quotes 0 · age 346h · score 85
    https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-opus-5-on-slop-code-bench.md
    > Opus 5 performance benchmarked on SlopCodeBench. Detailed report shows Opus 5 coding… Anyone using Opus 5 for production code generation? #M…
 
-15. **3 pts** — LangChain v1.4.2
+16. **3 pts** — LangChain v1.4.2
    likes 1 · reposts 0 · replies 2 · quotes 0 · age 346h · score 90
    https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.4.2
    > LangChain fixes context errors. LangChain v1.4.2 handles ContextWindowExceededError, +0 stars. Anyone running this with OpenAI models? #Open…
 
-16. **3 pts** — google/ax — Google's open agentic orchestration runtime
+17. **3 pts** — google/ax — Google's open agentic orchestration runtime
    likes 2 · reposts 0 · replies 1 · quotes 0 · age 352h · score 95
    https://github.com/google/ax
    > Google launches open-agent orchestration runtime for AI agents. google/ax provides an Apache‑2.0 runtime with +2324★ on GitHub for multi‑age…
-
-17. **3 pts** — Check if Claude Desktop's hidden device check ran on your computer
-   likes 3 · reposts 0 · replies 0 · quotes 0 · age 18h · score 85
-   https://github.com/LayoutXML/Umber-Finch-check
-   > Audit tools expose Claude Desktop hidden telemetry check. Umber-Finch-check scans local system for Claude Desktop telemetry artifacts, GitHu…
 
 18. **2 pts** — chopratejas/headroom — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server.
    likes 2 · reposts 0 · replies 0 · quotes 0 · age 348h · score 95
@@ -1078,7 +1078,7 @@ Generated: `2027-01-01T11:58:08.963981Z`
    > Proxy reliability improves with Claude Code 2.1.266 fix. Claude Code 2.1.266 stops forced gateway sign‑in when CLAUDE_CODE_USE_GATEWAY lacks…
 
 197. **0 pts** — Anthropic Python SDK v2.25.0
-   likes 0 · reposts 0 · replies 0 · quotes 0 · age 187h · score 85
+   likes 0 · reposts 0 · replies 0 · quotes 0 · age 210h · score 85
    https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0
    > Anthropic adds stream resumption and timeout controls to Python SDK. Python SDK v2.25.0 enables beta resumption flag for uninterrupted tool……
 
